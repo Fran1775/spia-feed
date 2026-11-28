@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T22:07:01",
+ "generated_at": "2026-11-28T22:37:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -35,13 +35,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 220,
+   "chiusi": 221,
    "aperti": 15,
-   "pnl": -205.29,
-   "rend_medio_pct": -4.67,
+   "pnl": -206.05,
+   "rend_medio_pct": -4.66,
    "t": -0.94,
-   "rend40_pct": -1.46,
-   "t40": -0.12
+   "rend40_pct": -1.52,
+   "t40": -0.13
   },
   {
    "id": "84fb9952fb",
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "924891e0f0",
+   "market_nome": "San Salvador: Luis Carlos Alvarez vs Lucas Da Silva",
+   "side": "Y",
+   "entry_price": 0.8,
+   "importo": 20.0,
+   "opened": "2026-11-28T22:11:19"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "San Salvador: Luis Carlos Alvarez vs Lucas Da Silva",
@@ -389,14 +397,6 @@
    "opened": "2026-11-27T23:21:55"
   },
   {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
-   "side": "Y",
-   "entry_price": 0.79,
-   "importo": 20.0,
-   "opened": "2026-11-27T21:59:23"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will PP win the most seats in the 2026 Spanish general election?",
    "side": "Y",
@@ -486,6 +486,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "924891e0f0",
+   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+   "side": "Y",
+   "entry_price": 0.79,
+   "exit_price": 0.76,
+   "pnl": -0.7595,
+   "closed": "2026-11-28T22:11:18",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Real Madrid CF win on 2026-11-28?",
@@ -875,16 +885,6 @@
    "pnl": -1.0526,
    "closed": "2026-11-28T05:53:22",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Warriors vs. Trail Blazers: O/U 217.5",
-   "side": "N",
-   "entry_price": 0.51,
-   "exit_price": 1.0,
-   "pnl": 19.2157,
-   "closed": "2026-11-28T05:36:12",
-   "motivo": "risoluzione"
   }
  ]
 }
