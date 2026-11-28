@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T19:37:01",
+ "generated_at": "2026-11-28T20:07:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 75,
+   "chiusi": 76,
    "aperti": 15,
-   "pnl": 47.85,
-   "rend_medio_pct": 3.19,
-   "t": 0.31,
-   "rend40_pct": 7.44,
-   "t40": 0.62
+   "pnl": 57.67,
+   "rend_medio_pct": 3.79,
+   "t": 0.37,
+   "rend40_pct": 8.55,
+   "t40": 0.71
   },
   {
    "id": "a042d572b3",
@@ -74,16 +74,32 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 265,
+   "chiusi": 266,
    "aperti": 15,
-   "pnl": 10.6,
-   "rend_medio_pct": 0.2,
-   "t": 0.03,
-   "rend40_pct": 6.64,
-   "t40": 0.42
+   "pnl": 19.98,
+   "rend_medio_pct": 0.38,
+   "t": 0.06,
+   "rend40_pct": 8.22,
+   "t40": 0.52
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Real Madrid CF win on 2026-11-28?",
+   "side": "Y",
+   "entry_price": 0.87,
+   "importo": 20.0,
+   "opened": "2026-11-28T19:40:06"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
+   "side": "N",
+   "entry_price": 0.44,
+   "importo": 20.0,
+   "opened": "2026-11-28T19:40:06"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
@@ -173,14 +189,6 @@
    "opened": "2026-11-28T17:06:54"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Club Atlético de Madrid win on 2026-11-28?",
-   "side": "Y",
-   "entry_price": 0.67,
-   "importo": 20.0,
-   "opened": "2026-11-28T16:50:23"
-  },
-  {
    "rule_id": "924891e0f0",
    "market_nome": "International League T20: Desert Vipers vs Mi Emirates",
    "side": "N",
@@ -227,14 +235,6 @@
    "entry_price": 0.39,
    "importo": 20.0,
    "opened": "2026-11-28T07:18:30"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Club Atlético de Madrid win on 2026-11-28?",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 20.0,
-   "opened": "2026-11-28T06:27:34"
   },
   {
    "rule_id": "924891e0f0",
@@ -494,6 +494,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Club Atlético de Madrid win on 2026-11-28?",
+   "side": "Y",
+   "entry_price": 0.67,
+   "exit_price": 0.999,
+   "pnl": 9.8208,
+   "closed": "2026-11-28T19:40:06",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Club Atlético de Madrid win on 2026-11-28?",
+   "side": "Y",
+   "entry_price": 0.68,
+   "exit_price": 0.999,
+   "pnl": 9.3824,
+   "closed": "2026-11-28T19:40:05",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "924891e0f0",
    "market_nome": "Counter-Strike: Hype Tech vs BakS eSports (BO3) - CCT Europe Series #15 Group Stage",
@@ -873,26 +893,6 @@
    "pnl": -1.9048,
    "closed": "2026-11-28T04:43:22",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Grizzlies vs. Timberwolves",
-   "side": "Y",
-   "entry_price": 0.42,
-   "exit_price": 0.991,
-   "pnl": 27.1904,
-   "closed": "2026-11-28T03:34:37",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Grizzlies vs. Timberwolves",
-   "side": "Y",
-   "entry_price": 0.42,
-   "exit_price": 0.991,
-   "pnl": 27.1904,
-   "closed": "2026-11-28T03:34:37",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
