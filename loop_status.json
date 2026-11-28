@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T20:37:01",
+ "generated_at": "2026-11-28T21:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -35,13 +35,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 219,
+   "chiusi": 220,
    "aperti": 15,
-   "pnl": -219.77,
-   "rend_medio_pct": -5.02,
-   "t": -1.01,
-   "rend40_pct": -3.65,
-   "t40": -0.31
+   "pnl": -205.29,
+   "rend_medio_pct": -4.67,
+   "t": -0.94,
+   "rend40_pct": -1.46,
+   "t40": -0.12
   },
   {
    "id": "84fb9952fb",
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "924891e0f0",
+   "market_nome": "Pacers vs. Bulls",
+   "side": "Y",
+   "entry_price": 0.55,
+   "importo": 20.0,
+   "opened": "2026-11-28T21:05:26"
+  },
   {
    "rule_id": "924891e0f0",
    "market_nome": "Spread: Penguins (-1.5)",
@@ -131,14 +139,6 @@
    "entry_price": 0.22,
    "importo": 20.0,
    "opened": "2026-11-28T17:42:16"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Illinois vs. Northwestern: O/U 49.5",
-   "side": "N",
-   "entry_price": 0.58,
-   "importo": 20.0,
-   "opened": "2026-11-28T17:24:27"
   },
   {
    "rule_id": "924891e0f0",
@@ -494,6 +494,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "924891e0f0",
+   "market_nome": "Illinois vs. Northwestern: O/U 49.5",
+   "side": "N",
+   "entry_price": 0.58,
+   "exit_price": 1.0,
+   "pnl": 14.4828,
+   "closed": "2026-11-28T21:05:26",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "924891e0f0",
    "market_nome": "International League T20: Desert Vipers vs Mi Emirates",
@@ -882,16 +892,6 @@
    "exit_price": 0.999,
    "pnl": 21.625,
    "closed": "2026-11-28T05:00:45",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Mavericks vs. Suns",
-   "side": "Y",
-   "entry_price": 0.43,
-   "exit_price": 0.999,
-   "pnl": 26.4651,
-   "closed": "2026-11-28T04:43:24",
    "motivo": "prezzo a fine corsa"
   }
  ]
