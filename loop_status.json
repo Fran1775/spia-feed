@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T20:07:02",
+ "generated_at": "2026-11-28T20:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -35,13 +35,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 217,
+   "chiusi": 219,
    "aperti": 15,
-   "pnl": -257.98,
-   "rend_medio_pct": -5.94,
-   "t": -1.23,
-   "rend40_pct": -11.38,
-   "t40": -1.23
+   "pnl": -219.77,
+   "rend_medio_pct": -5.02,
+   "t": -1.01,
+   "rend40_pct": -3.65,
+   "t40": -0.31
   },
   {
    "id": "84fb9952fb",
@@ -85,6 +85,22 @@
  ],
  "aperte": [
   {
+   "rule_id": "924891e0f0",
+   "market_nome": "Spread: Penguins (-1.5)",
+   "side": "N",
+   "entry_price": 0.67,
+   "importo": 20.0,
+   "opened": "2026-11-28T20:31:07"
+  },
+  {
+   "rule_id": "924891e0f0",
+   "market_nome": "Spread: 49ers (-2.5)",
+   "side": "N",
+   "entry_price": 0.58,
+   "importo": 20.0,
+   "opened": "2026-11-28T20:31:06"
+  },
+  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Real Madrid CF win on 2026-11-28?",
    "side": "Y",
@@ -115,14 +131,6 @@
    "entry_price": 0.22,
    "importo": 20.0,
    "opened": "2026-11-28T17:42:16"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Illinois vs. Northwestern: O/U 47.5",
-   "side": "N",
-   "entry_price": 0.52,
-   "importo": 20.0,
-   "opened": "2026-11-28T17:24:27"
   },
   {
    "rule_id": "924891e0f0",
@@ -187,14 +195,6 @@
    "entry_price": 0.744,
    "importo": 20.0,
    "opened": "2026-11-28T17:06:54"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "International League T20: Desert Vipers vs Mi Emirates",
-   "side": "N",
-   "entry_price": 0.257,
-   "importo": 20.0,
-   "opened": "2026-11-28T16:50:23"
   },
   {
    "rule_id": "924891e0f0",
@@ -494,6 +494,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "924891e0f0",
+   "market_nome": "International League T20: Desert Vipers vs Mi Emirates",
+   "side": "N",
+   "entry_price": 0.257,
+   "exit_price": 1.0,
+   "pnl": 57.821,
+   "closed": "2026-11-28T20:31:06",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "924891e0f0",
+   "market_nome": "Illinois vs. Northwestern: O/U 47.5",
+   "side": "N",
+   "entry_price": 0.52,
+   "exit_price": 0.01,
+   "pnl": -19.6154,
+   "closed": "2026-11-28T20:31:06",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Club Atlético de Madrid win on 2026-11-28?",
@@ -873,26 +893,6 @@
    "pnl": 26.4651,
    "closed": "2026-11-28T04:43:24",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Mavericks vs. Suns",
-   "side": "N",
-   "entry_price": 0.58,
-   "exit_price": 0.01,
-   "pnl": -19.6552,
-   "closed": "2026-11-28T04:43:23",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Jon Ossoff Democratic nomination odds leader on December 31?",
-   "side": "N",
-   "entry_price": 0.21,
-   "exit_price": 0.19,
-   "pnl": -1.9048,
-   "closed": "2026-11-28T04:43:22",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
