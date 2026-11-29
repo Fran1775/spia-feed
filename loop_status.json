@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T07:07:01",
+ "generated_at": "2026-11-29T07:37:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 277,
+   "chiusi": 278,
    "aperti": 15,
-   "pnl": 156.85,
+   "pnl": 157.37,
    "rend_medio_pct": 2.83,
    "t": 0.41,
-   "rend40_pct": 20.98,
-   "t40": 1.05
+   "rend40_pct": 23.54,
+   "t40": 1.19
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will AFC Bournemouth win on 2026-11-29?",
+   "side": "Y",
+   "entry_price": 0.4,
+   "importo": 20.0,
+   "opened": "2026-11-29T07:24:00"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn B300 rental price in December 2026 be above $11.50?",
@@ -301,14 +309,6 @@
    "opened": "2026-11-28T07:35:18"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $9.20?",
-   "side": "N",
-   "entry_price": 0.39,
-   "importo": 20.0,
-   "opened": "2026-11-28T07:18:30"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will an open-source model be ranked #1 on Arena by June 30, 2027?",
    "side": "Y",
@@ -430,6 +430,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $9.20?",
+   "side": "N",
+   "entry_price": 0.39,
+   "exit_price": 0.4,
+   "pnl": 0.5128,
+   "closed": "2026-11-29T07:23:59",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "924891e0f0",
    "market_nome": "Will Greens win the third-most seats in the next Victorian state election?",
@@ -817,16 +827,6 @@
    "entry_price": 0.67,
    "exit_price": 0.999,
    "pnl": 9.8208,
-   "closed": "2026-11-28T17:06:54",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the price of Bitcoin be above $60,000 on November 28?",
-   "side": "N",
-   "entry_price": 0.53,
-   "exit_price": 0.999,
-   "pnl": 17.6981,
    "closed": "2026-11-28T17:06:54",
    "motivo": "prezzo a fine corsa"
   }
