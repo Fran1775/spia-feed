@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:07:01",
+ "generated_at": "2026-11-29T06:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -35,13 +35,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 227,
-   "aperti": 10,
-   "pnl": -199.47,
-   "rend_medio_pct": -4.39,
-   "t": -0.91,
-   "rend40_pct": 5.23,
-   "t40": 0.44
+   "chiusi": 229,
+   "aperti": 8,
+   "pnl": -217.46,
+   "rend_medio_pct": -4.75,
+   "t": -0.98,
+   "rend40_pct": 5.56,
+   "t40": 0.47
   },
   {
    "id": "84fb9952fb",
@@ -309,22 +309,6 @@
    "opened": "2026-11-28T07:18:30"
   },
   {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will Greens win the third-most seats in the next Victorian state election?",
-   "side": "Y",
-   "entry_price": 0.583,
-   "importo": 20.0,
-   "opened": "2026-11-28T06:27:34"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will Bitcoin dip to $57,500 in November?",
-   "side": "Y",
-   "entry_price": 0.33,
-   "importo": 20.0,
-   "opened": "2026-11-28T06:10:55"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will an open-source model be ranked #1 on Arena by June 30, 2027?",
    "side": "Y",
@@ -446,6 +430,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "924891e0f0",
+   "market_nome": "Will Greens win the third-most seats in the next Victorian state election?",
+   "side": "Y",
+   "entry_price": 0.583,
+   "exit_price": 0.041,
+   "pnl": -18.5935,
+   "closed": "2026-11-29T06:31:28",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "924891e0f0",
+   "market_nome": "Will Bitcoin dip to $57,500 in November?",
+   "side": "Y",
+   "entry_price": 0.33,
+   "exit_price": 0.34,
+   "pnl": 0.6061,
+   "closed": "2026-11-29T06:13:47",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "924891e0f0",
    "market_nome": "Seahawks vs. 49ers",
@@ -824,26 +828,6 @@
    "exit_price": 0.999,
    "pnl": 17.6981,
    "closed": "2026-11-28T17:06:54",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will the price of Bitcoin be above $60,000 on November 28?",
-   "side": "N",
-   "entry_price": 0.59,
-   "exit_price": 0.999,
-   "pnl": 13.8644,
-   "closed": "2026-11-28T17:06:53",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Elon Musk post 90-114 tweets from November 26 to November 28, 2026?",
-   "side": "N",
-   "entry_price": 0.634,
-   "exit_price": 0.999,
-   "pnl": 11.5142,
-   "closed": "2026-11-28T17:06:53",
    "motivo": "prezzo a fine corsa"
   }
  ]
