@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T03:37:01",
+ "generated_at": "2026-11-29T04:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -35,13 +35,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 224,
-   "aperti": 13,
-   "pnl": -210.86,
-   "rend_medio_pct": -4.71,
-   "t": -0.96,
-   "rend40_pct": 0.96,
-   "t40": 0.08
+   "chiusi": 225,
+   "aperti": 12,
+   "pnl": -197.53,
+   "rend_medio_pct": -4.39,
+   "t": -0.9,
+   "rend40_pct": 2.9,
+   "t40": 0.24
   },
   {
    "id": "84fb9952fb",
@@ -147,14 +147,6 @@
    "entry_price": 0.23,
    "importo": 20.0,
    "opened": "2026-11-29T02:43:48"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Spread: Bulls (-2.5)",
-   "side": "N",
-   "entry_price": 0.6,
-   "importo": 20.0,
-   "opened": "2026-11-28T23:35:00"
   },
   {
    "rule_id": "84fb9952fb",
@@ -470,6 +462,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "924891e0f0",
+   "market_nome": "Spread: Bulls (-2.5)",
+   "side": "N",
+   "entry_price": 0.6,
+   "exit_price": 1.0,
+   "pnl": 13.3333,
+   "closed": "2026-11-29T03:52:48",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "924891e0f0",
    "market_nome": "Pacers vs. Bulls",
@@ -858,16 +860,6 @@
    "exit_price": 0.003,
    "pnl": -19.9221,
    "closed": "2026-11-28T10:40:41",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Chiang Wan-an win the next Taipei Mayor election?",
-   "side": "Y",
-   "entry_price": 0.61,
-   "exit_price": 0.99,
-   "pnl": 12.459,
-   "closed": "2026-11-28T10:40:40",
    "motivo": "prezzo a fine corsa"
   }
  ]
