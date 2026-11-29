@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T17:37:01",
+ "generated_at": "2026-11-29T18:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -35,13 +35,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 235,
-   "aperti": 2,
-   "pnl": -242.83,
-   "rend_medio_pct": -5.17,
-   "t": -1.1,
-   "rend40_pct": -2.4,
-   "t40": -0.22
+   "chiusi": 236,
+   "aperti": 1,
+   "pnl": -193.37,
+   "rend_medio_pct": -4.1,
+   "t": -0.85,
+   "rend40_pct": 3.94,
+   "t40": 0.32
   },
   {
    "id": "84fb9952fb",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 284,
+   "chiusi": 285,
    "aperti": 15,
-   "pnl": 208.1,
-   "rend_medio_pct": 3.66,
-   "t": 0.54,
-   "rend40_pct": 26.57,
-   "t40": 1.41
+   "pnl": 208.98,
+   "rend_medio_pct": 3.67,
+   "t": 0.55,
+   "rend40_pct": 24.18,
+   "t40": 1.29
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Gukesh Dommaraju win the 2026 World Chess Championship?",
+   "side": "Y",
+   "entry_price": 0.13,
+   "importo": 20.0,
+   "opened": "2026-11-29T17:49:01"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Dejan Šoškić be the next Prime Minister of Serbia?",
@@ -237,22 +245,6 @@
    "opened": "2026-11-28T19:40:06"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 20.0,
-   "opened": "2026-11-28T17:42:16"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will Labor win the second-most seats in the next Victorian state election?",
-   "side": "N",
-   "entry_price": 0.22,
-   "importo": 20.0,
-   "opened": "2026-11-28T17:42:16"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $12.50?",
    "side": "Y",
@@ -374,6 +366,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+   "side": "Y",
+   "entry_price": 0.68,
+   "exit_price": 0.71,
+   "pnl": 0.8824,
+   "closed": "2026-11-29T17:49:00",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "924891e0f0",
+   "market_nome": "Will Labor win the second-most seats in the next Victorian state election?",
+   "side": "N",
+   "entry_price": 0.22,
+   "exit_price": 0.764,
+   "pnl": 49.4546,
+   "closed": "2026-11-29T17:49:00",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "924891e0f0",
    "market_nome": "Will Astralis qualify to Stage 3 at PGL Major Singapore 2026?",
@@ -753,26 +765,6 @@
    "pnl": -19.954,
    "closed": "2026-11-28T21:54:49",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "2a906fe26e",
-   "market_nome": "Will Real Madrid CF win on 2026-11-28?",
-   "side": "Y",
-   "entry_price": 0.88,
-   "exit_price": 0.002,
-   "pnl": -19.9545,
-   "closed": "2026-11-28T21:54:47",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Illinois vs. Northwestern: O/U 49.5",
-   "side": "N",
-   "entry_price": 0.58,
-   "exit_price": 1.0,
-   "pnl": 14.4828,
-   "closed": "2026-11-28T21:05:26",
-   "motivo": "risoluzione"
   }
  ]
 }
