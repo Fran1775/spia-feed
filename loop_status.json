@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T05:37:01",
+ "generated_at": "2026-11-29T06:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -35,13 +35,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 225,
-   "aperti": 12,
-   "pnl": -197.53,
+   "chiusi": 227,
+   "aperti": 10,
+   "pnl": -199.47,
    "rend_medio_pct": -4.39,
-   "t": -0.9,
-   "rend40_pct": 2.9,
-   "t40": 0.24
+   "t": -0.91,
+   "rend40_pct": 5.23,
+   "t40": 0.44
   },
   {
    "id": "84fb9952fb",
@@ -325,22 +325,6 @@
    "opened": "2026-11-28T06:10:55"
   },
   {
-   "rule_id": "924891e0f0",
-   "market_nome": "Seahawks vs. 49ers",
-   "side": "Y",
-   "entry_price": 0.53,
-   "importo": 20.0,
-   "opened": "2026-11-28T05:53:23"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $9.20?",
-   "side": "Y",
-   "entry_price": 0.64,
-   "importo": 20.0,
-   "opened": "2026-11-28T05:36:12"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will an open-source model be ranked #1 on Arena by June 30, 2027?",
    "side": "Y",
@@ -462,6 +446,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "924891e0f0",
+   "market_nome": "Seahawks vs. 49ers",
+   "side": "Y",
+   "entry_price": 0.53,
+   "exit_price": 0.52,
+   "pnl": -0.3774,
+   "closed": "2026-11-29T05:56:09",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "924891e0f0",
+   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $9.20?",
+   "side": "Y",
+   "entry_price": 0.64,
+   "exit_price": 0.59,
+   "pnl": -1.5625,
+   "closed": "2026-11-29T05:38:18",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Greens win the third-most seats in the next Victorian state election?",
@@ -841,26 +845,6 @@
    "pnl": 11.5142,
    "closed": "2026-11-28T17:06:53",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Manchester United FC win on 2026-11-28?",
-   "side": "Y",
-   "entry_price": 0.42,
-   "exit_price": 0.01,
-   "pnl": -19.5238,
-   "closed": "2026-11-28T16:50:23",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Counter-Strike: 9INE vs Revise (BO3) - Exort Fiesta Playoffs",
-   "side": "N",
-   "entry_price": 0.5,
-   "exit_price": 0.49,
-   "pnl": -0.4,
-   "closed": "2026-11-28T16:50:22",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
