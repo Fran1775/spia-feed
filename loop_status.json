@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T20:07:01",
+ "generated_at": "2026-11-29T20:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 80,
+   "chiusi": 81,
    "aperti": 15,
-   "pnl": 15.74,
-   "rend_medio_pct": 0.98,
-   "t": 0.1,
-   "rend40_pct": 7.28,
-   "t40": 0.6
+   "pnl": 22.27,
+   "rend_medio_pct": 1.37,
+   "t": 0.14,
+   "rend40_pct": 6.06,
+   "t40": 0.5
   },
   {
    "id": "a042d572b3",
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
+   "side": "Y",
+   "entry_price": 0.89,
+   "importo": 20.0,
+   "opened": "2026-11-29T20:24:34"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Kimberly Powell announced resignation or removal by December 31, 2026?",
@@ -310,14 +318,6 @@
   },
   {
    "rule_id": "84fb9952fb",
-   "market_nome": "Will PP win the most seats in the 2026 Spanish general election?",
-   "side": "Y",
-   "entry_price": 0.75,
-   "importo": 20.0,
-   "opened": "2026-11-27T08:03:15"
-  },
-  {
-   "rule_id": "84fb9952fb",
    "market_nome": "Will AI solve P versus NP in 2026?",
    "side": "Y",
    "entry_price": 0.151,
@@ -366,6 +366,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will PP win the most seats in the 2026 Spanish general election?",
+   "side": "Y",
+   "entry_price": 0.75,
+   "exit_price": 0.995,
+   "pnl": 6.5334,
+   "closed": "2026-11-29T20:24:33",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
@@ -755,16 +765,6 @@
    "pnl": -0.7595,
    "closed": "2026-11-28T22:11:18",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Real Madrid CF win on 2026-11-28?",
-   "side": "N",
-   "entry_price": 0.15,
-   "exit_price": 0.991,
-   "pnl": 112.1333,
-   "closed": "2026-11-28T21:54:49",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
