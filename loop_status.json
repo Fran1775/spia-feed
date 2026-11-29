@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T02:37:01",
+ "generated_at": "2026-11-29T03:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,40 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 268,
+   "chiusi": 271,
    "aperti": 15,
-   "pnl": 113.11,
-   "rend_medio_pct": 2.11,
-   "t": 0.3,
-   "rend40_pct": 22.72,
-   "t40": 1.09
+   "pnl": 110.32,
+   "rend_medio_pct": 2.04,
+   "t": 0.29,
+   "rend40_pct": 23.34,
+   "t40": 1.13
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H100 rental price in March 2027 be above $2.80?",
+   "side": "N",
+   "entry_price": 0.43,
+   "importo": 20.0,
+   "opened": "2026-11-29T03:01:09"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will FC Barcelona win on 2026-11-29?",
+   "side": "Y",
+   "entry_price": 0.82,
+   "importo": 20.0,
+   "opened": "2026-11-29T02:43:48"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+   "side": "N",
+   "entry_price": 0.23,
+   "importo": 20.0,
+   "opened": "2026-11-29T02:43:48"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Pacers vs. Bulls",
@@ -357,34 +381,10 @@
    "opened": "2026-11-28T03:00:28"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Spread: 49ers (-2.5)",
-   "side": "N",
-   "entry_price": 0.58,
-   "importo": 20.0,
-   "opened": "2026-11-28T03:00:28"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
-   "side": "N",
-   "entry_price": 0.5,
-   "importo": 20.0,
-   "opened": "2026-11-28T02:42:55"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
    "side": "Y",
    "entry_price": 0.62,
-   "importo": 20.0,
-   "opened": "2026-11-28T02:42:54"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
-   "side": "N",
-   "entry_price": 0.39,
    "importo": 20.0,
    "opened": "2026-11-28T02:42:54"
   },
@@ -486,6 +486,36 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Spread: 49ers (-2.5)",
+   "side": "N",
+   "entry_price": 0.58,
+   "exit_price": 0.57,
+   "pnl": -0.3448,
+   "closed": "2026-11-29T03:01:06",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
+   "side": "N",
+   "entry_price": 0.39,
+   "exit_price": 0.35,
+   "pnl": -2.0513,
+   "closed": "2026-11-29T02:43:45",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
+   "side": "N",
+   "entry_price": 0.5,
+   "exit_price": 0.49,
+   "pnl": -0.4,
+   "closed": "2026-11-29T02:43:45",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "San Salvador: Luis Carlos Alvarez vs Lucas Da Silva",
@@ -854,36 +884,6 @@
    "exit_price": 0.73,
    "pnl": -0.5333,
    "closed": "2026-11-28T07:01:36",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
-   "side": "N",
-   "entry_price": 0.64,
-   "exit_price": 0.57,
-   "pnl": -2.1875,
-   "closed": "2026-11-28T07:01:36",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will PP win the most seats in the 2026 Spanish general election?",
-   "side": "N",
-   "entry_price": 0.26,
-   "exit_price": 0.26,
-   "pnl": 0.0,
-   "closed": "2026-11-28T06:27:33",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will Ethereum reach $1,800 November 23-29?",
-   "side": "Y",
-   "entry_price": 0.47,
-   "exit_price": 0.04,
-   "pnl": -18.2979,
-   "closed": "2026-11-28T06:27:33",
    "motivo": "uscita a tempo 24h"
   }
  ]
