@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T17:07:01",
+ "generated_at": "2026-11-29T17:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -35,13 +35,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 231,
-   "aperti": 6,
-   "pnl": -219.93,
-   "rend_medio_pct": -4.76,
-   "t": -1.0,
-   "rend40_pct": 1.4,
-   "t40": 0.12
+   "chiusi": 235,
+   "aperti": 2,
+   "pnl": -242.83,
+   "rend_medio_pct": -5.17,
+   "t": -1.1,
+   "rend40_pct": -2.4,
+   "t40": -0.22
   },
   {
    "id": "84fb9952fb",
@@ -74,16 +74,32 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 282,
+   "chiusi": 284,
    "aperti": 15,
-   "pnl": 206.03,
-   "rend_medio_pct": 3.65,
+   "pnl": 208.1,
+   "rend_medio_pct": 3.66,
    "t": 0.54,
-   "rend40_pct": 30.99,
-   "t40": 1.59
+   "rend40_pct": 26.57,
+   "t40": 1.41
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Dejan Šoškić be the next Prime Minister of Serbia?",
+   "side": "N",
+   "entry_price": 0.578,
+   "importo": 20.0,
+   "opened": "2026-11-29T17:14:36"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H200 rental price in March 2027 be above $5.00?",
+   "side": "N",
+   "entry_price": 0.26,
+   "importo": 20.0,
+   "opened": "2026-11-29T17:14:36"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Miloš Pavlović (former dean of FDU) be the next Prime Minister of Serbia?",
@@ -237,54 +253,6 @@
    "opened": "2026-11-28T17:42:16"
   },
   {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will Astralis qualify to Stage 3 at PGL Major Singapore 2026?",
-   "side": "Y",
-   "entry_price": 0.81,
-   "importo": 20.0,
-   "opened": "2026-11-28T17:24:27"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
-   "side": "Y",
-   "entry_price": 0.749,
-   "importo": 20.0,
-   "opened": "2026-11-28T17:06:55"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will Elon Musk post 280-299 tweets from November 24 to December 1, 2026?",
-   "side": "Y",
-   "entry_price": 0.22,
-   "importo": 20.0,
-   "opened": "2026-11-28T17:06:55"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
-   "side": "Y",
-   "entry_price": 0.69,
-   "importo": 20.0,
-   "opened": "2026-11-28T17:06:54"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Russia military action against an EU country by December 31, 2026?",
-   "side": "Y",
-   "entry_price": 0.275,
-   "importo": 20.0,
-   "opened": "2026-11-28T17:06:54"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Russia military action against an EU country by December 31, 2026?",
-   "side": "N",
-   "entry_price": 0.744,
-   "importo": 20.0,
-   "opened": "2026-11-28T17:06:54"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $12.50?",
    "side": "Y",
@@ -406,6 +374,66 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "924891e0f0",
+   "market_nome": "Will Astralis qualify to Stage 3 at PGL Major Singapore 2026?",
+   "side": "Y",
+   "entry_price": 0.81,
+   "exit_price": 0.473,
+   "pnl": -8.321,
+   "closed": "2026-11-29T17:31:41",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
+   "side": "Y",
+   "entry_price": 0.69,
+   "exit_price": 0.66,
+   "pnl": -0.8696,
+   "closed": "2026-11-29T17:14:35",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "924891e0f0",
+   "market_nome": "Russia military action against an EU country by December 31, 2026?",
+   "side": "Y",
+   "entry_price": 0.275,
+   "exit_price": 0.135,
+   "pnl": -10.1818,
+   "closed": "2026-11-29T17:14:35",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Russia military action against an EU country by December 31, 2026?",
+   "side": "N",
+   "entry_price": 0.744,
+   "exit_price": 0.853,
+   "pnl": 2.9301,
+   "closed": "2026-11-29T17:14:35",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "924891e0f0",
+   "market_nome": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
+   "side": "Y",
+   "entry_price": 0.749,
+   "exit_price": 0.38,
+   "pnl": -9.8531,
+   "closed": "2026-11-29T17:14:35",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "924891e0f0",
+   "market_nome": "Will Elon Musk post 280-299 tweets from November 24 to December 1, 2026?",
+   "side": "Y",
+   "entry_price": 0.22,
+   "exit_price": 0.28,
+   "pnl": 5.4545,
+   "closed": "2026-11-29T17:14:35",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will FC Barcelona win on 2026-11-29?",
@@ -745,66 +773,6 @@
    "pnl": 14.4828,
    "closed": "2026-11-28T21:05:26",
    "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "International League T20: Desert Vipers vs Mi Emirates",
-   "side": "N",
-   "entry_price": 0.257,
-   "exit_price": 1.0,
-   "pnl": 57.821,
-   "closed": "2026-11-28T20:31:06",
-   "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Illinois vs. Northwestern: O/U 47.5",
-   "side": "N",
-   "entry_price": 0.52,
-   "exit_price": 0.01,
-   "pnl": -19.6154,
-   "closed": "2026-11-28T20:31:06",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Club Atlético de Madrid win on 2026-11-28?",
-   "side": "Y",
-   "entry_price": 0.67,
-   "exit_price": 0.999,
-   "pnl": 9.8208,
-   "closed": "2026-11-28T19:40:06",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Club Atlético de Madrid win on 2026-11-28?",
-   "side": "Y",
-   "entry_price": 0.68,
-   "exit_price": 0.999,
-   "pnl": 9.3824,
-   "closed": "2026-11-28T19:40:05",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Counter-Strike: Hype Tech vs BakS eSports (BO3) - CCT Europe Series #15 Group Stage",
-   "side": "Y",
-   "entry_price": 0.75,
-   "exit_price": 0.93,
-   "pnl": 4.8,
-   "closed": "2026-11-28T17:42:16",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Anthropic's valuation hit (LOW) $800B by December 31?",
-   "side": "Y",
-   "entry_price": 0.199,
-   "exit_price": 0.17,
-   "pnl": -2.9146,
-   "closed": "2026-11-28T17:42:15",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
