@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T23:07:01",
+ "generated_at": "2026-11-29T23:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 286,
+   "chiusi": 287,
    "aperti": 15,
-   "pnl": 205.8,
-   "rend_medio_pct": 3.6,
-   "t": 0.54,
-   "rend40_pct": 22.12,
-   "t40": 1.18
+   "pnl": 217.26,
+   "rend_medio_pct": 3.78,
+   "t": 0.57,
+   "rend40_pct": 26.03,
+   "t40": 1.4
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H100 rental price in March 2027 be above $3.00?",
+   "side": "N",
+   "entry_price": 0.51,
+   "importo": 20.0,
+   "opened": "2026-11-29T23:16:34"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
@@ -179,14 +187,6 @@
    "entry_price": 0.82,
    "importo": 20.0,
    "opened": "2026-11-29T04:44:34"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Patriots vs. Chargers",
-   "side": "Y",
-   "entry_price": 0.63,
-   "importo": 20.0,
-   "opened": "2026-11-29T03:35:32"
   },
   {
    "rule_id": "a042d572b3",
@@ -350,6 +350,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Patriots vs. Chargers",
+   "side": "Y",
+   "entry_price": 0.63,
+   "exit_price": 0.991,
+   "pnl": 11.4603,
+   "closed": "2026-11-29T23:16:33",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "2a906fe26e",
    "market_nome": "Israel x Iran ceasefire continues through November 30?",
@@ -739,16 +749,6 @@
    "pnl": -0.4,
    "closed": "2026-11-29T02:43:45",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "San Salvador: Luis Carlos Alvarez vs Lucas Da Silva",
-   "side": "N",
-   "entry_price": 0.2,
-   "exit_price": 0.01,
-   "pnl": -19.0,
-   "closed": "2026-11-28T23:35:00",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
