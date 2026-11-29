@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T21:07:01",
+ "generated_at": "2026-11-29T21:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -14,13 +14,13 @@
     "pmax": 0.95,
     "pmin": 0.8
    },
-   "chiusi": 222,
-   "aperti": 4,
-   "pnl": -113.98,
-   "rend_medio_pct": -2.57,
+   "chiusi": 223,
+   "aperti": 3,
+   "pnl": -113.14,
+   "rend_medio_pct": -2.54,
    "t": -0.94,
-   "rend40_pct": -7.4,
-   "t40": -1.01
+   "rend40_pct": -7.64,
+   "t40": -1.04
   },
   {
    "id": "924891e0f0",
@@ -334,14 +334,6 @@
   },
   {
    "rule_id": "2a906fe26e",
-   "market_nome": "Israel x Iran ceasefire continues through November 30?",
-   "side": "Y",
-   "entry_price": 0.95,
-   "importo": 20.0,
-   "opened": "2026-11-26T21:49:14"
-  },
-  {
-   "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
    "entry_price": 0.89,
@@ -358,6 +350,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "2a906fe26e",
+   "market_nome": "Israel x Iran ceasefire continues through November 30?",
+   "side": "Y",
+   "entry_price": 0.95,
+   "exit_price": 0.99,
+   "pnl": 0.8421,
+   "closed": "2026-11-29T21:33:09",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "924891e0f0",
    "market_nome": "Spread: 49ers (-2.5)",
@@ -745,16 +747,6 @@
    "entry_price": 0.2,
    "exit_price": 0.01,
    "pnl": -19.0,
-   "closed": "2026-11-28T23:35:00",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "San Salvador: Luis Carlos Alvarez vs Lucas Da Silva",
-   "side": "Y",
-   "entry_price": 0.8,
-   "exit_price": 0.999,
-   "pnl": 4.975,
    "closed": "2026-11-28T23:35:00",
    "motivo": "prezzo a fine corsa"
   }
