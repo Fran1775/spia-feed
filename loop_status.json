@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T04:37:01",
+ "generated_at": "2026-11-29T05:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 78,
+   "chiusi": 80,
    "aperti": 15,
-   "pnl": 31.44,
-   "rend_medio_pct": 2.02,
-   "t": 0.2,
-   "rend40_pct": 7.15,
-   "t40": 0.58
+   "pnl": 15.74,
+   "rend_medio_pct": 0.98,
+   "t": 0.1,
+   "rend40_pct": 7.28,
+   "t40": 0.6
   },
   {
    "id": "a042d572b3",
@@ -74,16 +74,40 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 275,
+   "chiusi": 276,
    "aperti": 15,
-   "pnl": 131.8,
-   "rend_medio_pct": 2.4,
+   "pnl": 132.96,
+   "rend_medio_pct": 2.41,
    "t": 0.35,
-   "rend40_pct": 19.36,
-   "t40": 0.97
+   "rend40_pct": 19.64,
+   "t40": 0.99
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+   "side": "Y",
+   "entry_price": 0.7,
+   "importo": 20.0,
+   "opened": "2026-11-29T05:02:10"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
+   "side": "Y",
+   "entry_price": 0.68,
+   "importo": 20.0,
+   "opened": "2026-11-29T04:44:34"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+   "side": "Y",
+   "entry_price": 0.82,
+   "importo": 20.0,
+   "opened": "2026-11-29T04:44:34"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Patriots vs. Chargers",
@@ -341,14 +365,6 @@
    "opened": "2026-11-28T04:43:24"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B200 rental price in January 2027 be above $8.50?",
-   "side": "Y",
-   "entry_price": 0.69,
-   "importo": 20.0,
-   "opened": "2026-11-28T04:43:24"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Spread: 49ers (-2.5)",
    "side": "Y",
@@ -437,22 +453,6 @@
    "opened": "2026-11-26T05:16:00"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Bitcoin reach $62,500 in November?",
-   "side": "Y",
-   "entry_price": 0.66,
-   "importo": 20.0,
-   "opened": "2026-11-26T04:58:59"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Google have the best AI model at the end of December 2026?",
-   "side": "Y",
-   "entry_price": 0.79,
-   "importo": 20.0,
-   "opened": "2026-11-26T04:42:05"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will the Fear & Greed Index be 24 or below on November 27?",
    "side": "Y",
@@ -462,6 +462,36 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Bitcoin reach $62,500 in November?",
+   "side": "Y",
+   "entry_price": 0.66,
+   "exit_price": 0.15,
+   "pnl": -15.4546,
+   "closed": "2026-11-29T05:02:08",
+   "motivo": "uscita a tempo 72h"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Google have the best AI model at the end of December 2026?",
+   "side": "Y",
+   "entry_price": 0.79,
+   "exit_price": 0.78,
+   "pnl": -0.2531,
+   "closed": "2026-11-29T04:44:33",
+   "motivo": "uscita a tempo 72h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn B200 rental price in January 2027 be above $8.50?",
+   "side": "Y",
+   "entry_price": 0.69,
+   "exit_price": 0.73,
+   "pnl": 1.1594,
+   "closed": "2026-11-29T04:44:33",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "924891e0f0",
    "market_nome": "Spread: Bulls (-2.5)",
@@ -831,36 +861,6 @@
    "pnl": 0.0,
    "closed": "2026-11-28T14:18:03",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Lee Shu-chuan win the next New Taipei Mayor election?",
-   "side": "Y",
-   "entry_price": 0.4,
-   "exit_price": 0.99,
-   "pnl": 29.5,
-   "closed": "2026-11-28T11:30:54",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "2a906fe26e",
-   "market_nome": "Will Chen Ting-fei win the next Tainan Mayor election?",
-   "side": "Y",
-   "entry_price": 0.923,
-   "exit_price": 0.99,
-   "pnl": 1.4518,
-   "closed": "2026-11-28T11:14:04",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Johnny Chiang win the next Taichung Mayor election?",
-   "side": "Y",
-   "entry_price": 0.77,
-   "exit_price": 0.003,
-   "pnl": -19.9221,
-   "closed": "2026-11-28T10:40:41",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
