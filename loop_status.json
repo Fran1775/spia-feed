@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T15:37:01",
+ "generated_at": "2026-11-29T16:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,31 +74,31 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 279,
+   "chiusi": 281,
    "aperti": 15,
-   "pnl": 158.0,
-   "rend_medio_pct": 2.83,
-   "t": 0.41,
-   "rend40_pct": 20.81,
-   "t40": 1.06
+   "pnl": 201.82,
+   "rend_medio_pct": 3.59,
+   "t": 0.53,
+   "rend40_pct": 31.29,
+   "t40": 1.61
   }
  ],
  "aperte": [
   {
    "rule_id": "a042d572b3",
-   "market_nome": "Crystal Palace FC vs. Hull City AFC: O/U 2.5",
-   "side": "Y",
-   "entry_price": 0.59,
+   "market_nome": "Will the average Ornn B300 rental price in March 2027 be above $9.00?",
+   "side": "N",
+   "entry_price": 0.19,
    "importo": 20.0,
-   "opened": "2026-11-29T10:54:40"
+   "opened": "2026-11-29T16:05:41"
   },
   {
    "rule_id": "a042d572b3",
-   "market_nome": "Will AFC Bournemouth win on 2026-11-29?",
+   "market_nome": "Will the average Ornn B200 rental price in February 2027 be above $8.00?",
    "side": "Y",
-   "entry_price": 0.4,
+   "entry_price": 0.72,
    "importo": 20.0,
-   "opened": "2026-11-29T07:24:00"
+   "opened": "2026-11-29T16:05:41"
   },
   {
    "rule_id": "a042d572b3",
@@ -414,6 +414,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will AFC Bournemouth win on 2026-11-29?",
+   "side": "Y",
+   "entry_price": 0.4,
+   "exit_price": 0.999,
+   "pnl": 29.95,
+   "closed": "2026-11-29T16:05:41",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Crystal Palace FC vs. Hull City AFC: O/U 2.5",
+   "side": "Y",
+   "entry_price": 0.59,
+   "exit_price": 0.999,
+   "pnl": 13.8644,
+   "closed": "2026-11-29T16:05:41",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "924891e0f0",
    "market_nome": "Will FK Zemun vs. FK Radnicki 1923 Kragujevac end in a draw?",
@@ -791,26 +811,6 @@
    "entry_price": 0.786,
    "exit_price": 0.794,
    "pnl": 0.2036,
-   "closed": "2026-11-28T17:24:26",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "FC Dordrecht vs. Vitesse Arnhem: O/U 0.5",
-   "side": "N",
-   "entry_price": 0.48,
-   "exit_price": 0.47,
-   "pnl": -0.4167,
-   "closed": "2026-11-28T17:24:26",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will New Zealand win?",
-   "side": "N",
-   "entry_price": 0.76,
-   "exit_price": 0.47,
-   "pnl": -7.6316,
    "closed": "2026-11-28T17:24:26",
    "motivo": "uscita a tempo 24h"
   }
