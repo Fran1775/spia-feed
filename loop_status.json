@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T16:37:01",
+ "generated_at": "2026-11-29T17:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -14,13 +14,13 @@
     "pmax": 0.95,
     "pmin": 0.8
    },
-   "chiusi": 221,
-   "aperti": 5,
-   "pnl": -118.5,
-   "rend_medio_pct": -2.68,
-   "t": -0.98,
-   "rend40_pct": -7.78,
-   "t40": -1.07
+   "chiusi": 222,
+   "aperti": 4,
+   "pnl": -113.98,
+   "rend_medio_pct": -2.57,
+   "t": -0.94,
+   "rend40_pct": -7.4,
+   "t40": -1.01
   },
   {
    "id": "924891e0f0",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 281,
+   "chiusi": 282,
    "aperti": 15,
-   "pnl": 201.82,
-   "rend_medio_pct": 3.59,
-   "t": 0.53,
-   "rend40_pct": 31.29,
-   "t40": 1.61
+   "pnl": 206.03,
+   "rend_medio_pct": 3.65,
+   "t": 0.54,
+   "rend40_pct": 30.99,
+   "t40": 1.59
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Miloš Pavlović (former dean of FDU) be the next Prime Minister of Serbia?",
+   "side": "Y",
+   "entry_price": 0.134,
+   "importo": 20.0,
+   "opened": "2026-11-29T16:57:37"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn B300 rental price in March 2027 be above $9.00?",
@@ -179,14 +187,6 @@
    "entry_price": 0.43,
    "importo": 20.0,
    "opened": "2026-11-29T03:01:09"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will FC Barcelona win on 2026-11-29?",
-   "side": "Y",
-   "entry_price": 0.82,
-   "importo": 20.0,
-   "opened": "2026-11-29T02:43:48"
   },
   {
    "rule_id": "a042d572b3",
@@ -390,14 +390,6 @@
   },
   {
    "rule_id": "2a906fe26e",
-   "market_nome": "Will FC Barcelona win on 2026-11-29?",
-   "side": "Y",
-   "entry_price": 0.81,
-   "importo": 20.0,
-   "opened": "2026-11-26T08:10:56"
-  },
-  {
-   "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
    "entry_price": 0.89,
@@ -414,6 +406,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will FC Barcelona win on 2026-11-29?",
+   "side": "Y",
+   "entry_price": 0.82,
+   "exit_price": 0.993,
+   "pnl": 4.2195,
+   "closed": "2026-11-29T16:57:36",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "2a906fe26e",
+   "market_nome": "Will FC Barcelona win on 2026-11-29?",
+   "side": "Y",
+   "entry_price": 0.81,
+   "exit_price": 0.993,
+   "pnl": 4.5186,
+   "closed": "2026-11-29T16:57:35",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will AFC Bournemouth win on 2026-11-29?",
@@ -792,26 +804,6 @@
    "exit_price": 0.17,
    "pnl": -2.9146,
    "closed": "2026-11-28T17:42:15",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will Kuomintang (KMT) win the most head of local government elections in the 2026 Taiwan local elections?",
-   "side": "Y",
-   "entry_price": 0.82,
-   "exit_price": 0.985,
-   "pnl": 4.0243,
-   "closed": "2026-11-28T17:24:27",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will the US federal government take a stake in NVIDIA Corporation?",
-   "side": "N",
-   "entry_price": 0.786,
-   "exit_price": 0.794,
-   "pnl": 0.2036,
-   "closed": "2026-11-28T17:24:26",
    "motivo": "uscita a tempo 24h"
   }
  ]
