@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T17:37:01",
+ "generated_at": "2026-11-30T18:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 299,
+   "chiusi": 300,
    "aperti": 13,
-   "pnl": 193.79,
-   "rend_medio_pct": 3.24,
-   "t": 0.51,
-   "rend40_pct": 22.59,
-   "t40": 1.42
+   "pnl": 181.48,
+   "rend_medio_pct": 3.02,
+   "t": 0.47,
+   "rend40_pct": 23.5,
+   "t40": 1.49
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Elon Musk post 300-319 tweets from November 24 to December 1, 2026?",
+   "side": "Y",
+   "entry_price": 0.163,
+   "importo": 20.0,
+   "opened": "2026-11-30T17:56:15"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Next Israeli government formed by February 28, 2027?",
@@ -221,14 +229,6 @@
    "opened": "2026-11-29T19:50:04"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Gukesh Dommaraju win the 2026 World Chess Championship?",
-   "side": "Y",
-   "entry_price": 0.13,
-   "importo": 20.0,
-   "opened": "2026-11-29T17:49:01"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
    "side": "Y",
@@ -318,6 +318,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Gukesh Dommaraju win the 2026 World Chess Championship?",
+   "side": "Y",
+   "entry_price": 0.13,
+   "exit_price": 0.05,
+   "pnl": -12.3077,
+   "closed": "2026-11-30T17:56:14",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Dejan Šoškić be the next Prime Minister of Serbia?",
@@ -706,16 +716,6 @@
    "exit_price": 0.4,
    "pnl": 0.5128,
    "closed": "2026-11-29T07:23:59",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will Greens win the third-most seats in the next Victorian state election?",
-   "side": "Y",
-   "entry_price": 0.583,
-   "exit_price": 0.041,
-   "pnl": -18.5935,
-   "closed": "2026-11-29T06:31:28",
    "motivo": "uscita a tempo 24h"
   }
  ]
