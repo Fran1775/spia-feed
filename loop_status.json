@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T16:37:01",
+ "generated_at": "2026-11-30T17:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 296,
+   "chiusi": 297,
    "aperti": 13,
-   "pnl": 206.01,
-   "rend_medio_pct": 3.48,
-   "t": 0.54,
-   "rend40_pct": 21.62,
-   "t40": 1.35
+   "pnl": 195.71,
+   "rend_medio_pct": 3.29,
+   "t": 0.51,
+   "rend40_pct": 22.76,
+   "t40": 1.43
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+   "side": "N",
+   "entry_price": 0.29,
+   "importo": 20.0,
+   "opened": "2026-11-30T16:47:20"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H100 rental price in March 2027 be above $3.40?",
@@ -221,14 +229,6 @@
    "opened": "2026-11-29T17:14:36"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Miloš Pavlović (former dean of FDU) be the next Prime Minister of Serbia?",
-   "side": "Y",
-   "entry_price": 0.134,
-   "importo": 20.0,
-   "opened": "2026-11-29T16:57:37"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
    "side": "Y",
@@ -318,6 +318,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Miloš Pavlović (former dean of FDU) be the next Prime Minister of Serbia?",
+   "side": "Y",
+   "entry_price": 0.134,
+   "exit_price": 0.065,
+   "pnl": -10.2985,
+   "closed": "2026-11-30T17:04:38",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn B300 rental price in March 2027 be above $9.00?",
@@ -706,16 +716,6 @@
    "exit_price": 0.52,
    "pnl": -0.3774,
    "closed": "2026-11-29T05:56:09",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $9.20?",
-   "side": "Y",
-   "entry_price": 0.64,
-   "exit_price": 0.59,
-   "pnl": -1.5625,
-   "closed": "2026-11-29T05:38:18",
    "motivo": "uscita a tempo 24h"
   }
  ]
