@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T04:37:01",
+ "generated_at": "2026-11-30T05:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 83,
+   "chiusi": 84,
    "aperti": 15,
-   "pnl": 29.11,
-   "rend_medio_pct": 1.75,
+   "pnl": 29.63,
+   "rend_medio_pct": 1.76,
    "t": 0.18,
-   "rend40_pct": 4.28,
-   "t40": 0.34
+   "rend40_pct": 4.71,
+   "t40": 0.38
   },
   {
    "id": "a042d572b3",
@@ -74,16 +74,32 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 292,
+   "chiusi": 293,
    "aperti": 15,
-   "pnl": 204.42,
+   "pnl": 204.91,
    "rend_medio_pct": 3.5,
-   "t": 0.53,
-   "rend40_pct": 30.04,
-   "t40": 1.66
+   "t": 0.54,
+   "rend40_pct": 26.7,
+   "t40": 1.49
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Erling Haaland rank in Google’s Top 5 Most Searched People of 2026?",
+   "side": "Y",
+   "entry_price": 0.55,
+   "importo": 20.0,
+   "opened": "2026-11-30T05:06:17"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Gukesh Dommaraju win the 2026 World Chess Championship?",
+   "side": "Y",
+   "entry_price": 0.13,
+   "importo": 20.0,
+   "opened": "2026-11-30T04:49:54"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
@@ -237,14 +253,6 @@
    "opened": "2026-11-29T04:44:34"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-   "side": "Y",
-   "entry_price": 0.82,
-   "importo": 20.0,
-   "opened": "2026-11-29T04:44:34"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
    "side": "Y",
@@ -317,14 +325,6 @@
    "opened": "2026-11-27T06:21:35"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-   "side": "Y",
-   "entry_price": 0.116,
-   "importo": 20.0,
-   "opened": "2026-11-27T04:39:18"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will the price of Bitcoin be above $56,000 on November 30?",
    "side": "Y",
@@ -350,6 +350,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+   "side": "Y",
+   "entry_price": 0.116,
+   "exit_price": 0.119,
+   "pnl": 0.5172,
+   "closed": "2026-11-30T04:49:53",
+   "motivo": "uscita a tempo 72h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+   "side": "Y",
+   "entry_price": 0.82,
+   "exit_price": 0.84,
+   "pnl": 0.4878,
+   "closed": "2026-11-30T04:49:53",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $8.80?",
@@ -729,26 +749,6 @@
    "pnl": -19.6364,
    "closed": "2026-11-29T03:35:31",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Pacers vs. Bulls",
-   "side": "N",
-   "entry_price": 0.45,
-   "exit_price": 0.999,
-   "pnl": 24.4,
-   "closed": "2026-11-29T03:35:31",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Seahawks vs. 49ers",
-   "side": "N",
-   "entry_price": 0.48,
-   "exit_price": 0.47,
-   "pnl": -0.4167,
-   "closed": "2026-11-29T03:35:30",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
