@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T05:37:01",
+ "generated_at": "2026-11-30T06:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 294,
-   "aperti": 14,
+   "aperti": 15,
    "pnl": 205.23,
    "rend_medio_pct": 3.49,
    "t": 0.54,
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.75?",
+   "side": "N",
+   "entry_price": 0.49,
+   "importo": 20.0,
+   "opened": "2026-11-30T05:40:58"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Erling Haaland rank in Google’s Top 5 Most Searched People of 2026?",
