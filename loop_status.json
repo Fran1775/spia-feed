@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T17:07:01",
+ "generated_at": "2026-11-30T17:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,32 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 297,
+   "chiusi": 299,
    "aperti": 13,
-   "pnl": 195.71,
-   "rend_medio_pct": 3.29,
+   "pnl": 193.79,
+   "rend_medio_pct": 3.24,
    "t": 0.51,
-   "rend40_pct": 22.76,
-   "t40": 1.43
+   "rend40_pct": 22.59,
+   "t40": 1.42
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Next Israeli government formed by February 28, 2027?",
+   "side": "Y",
+   "entry_price": 0.89,
+   "importo": 20.0,
+   "opened": "2026-11-30T17:21:35"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will AFC Bournemouth win on 2026-12-02?",
+   "side": "Y",
+   "entry_price": 0.45,
+   "importo": 20.0,
+   "opened": "2026-11-30T17:21:35"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
@@ -213,22 +229,6 @@
    "opened": "2026-11-29T17:49:01"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Dejan Šoškić be the next Prime Minister of Serbia?",
-   "side": "N",
-   "entry_price": 0.578,
-   "importo": 20.0,
-   "opened": "2026-11-29T17:14:36"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H200 rental price in March 2027 be above $5.00?",
-   "side": "N",
-   "entry_price": 0.26,
-   "importo": 20.0,
-   "opened": "2026-11-29T17:14:36"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
    "side": "Y",
@@ -318,6 +318,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Dejan Šoškić be the next Prime Minister of Serbia?",
+   "side": "N",
+   "entry_price": 0.578,
+   "exit_price": 0.567,
+   "pnl": -0.3806,
+   "closed": "2026-11-30T17:21:33",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H200 rental price in March 2027 be above $5.00?",
+   "side": "N",
+   "entry_price": 0.26,
+   "exit_price": 0.24,
+   "pnl": -1.5385,
+   "closed": "2026-11-30T17:21:33",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Miloš Pavlović (former dean of FDU) be the next Prime Minister of Serbia?",
@@ -696,26 +716,6 @@
    "exit_price": 0.041,
    "pnl": -18.5935,
    "closed": "2026-11-29T06:31:28",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will Bitcoin dip to $57,500 in November?",
-   "side": "Y",
-   "entry_price": 0.33,
-   "exit_price": 0.34,
-   "pnl": 0.6061,
-   "closed": "2026-11-29T06:13:47",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Seahawks vs. 49ers",
-   "side": "Y",
-   "entry_price": 0.53,
-   "exit_price": 0.52,
-   "pnl": -0.3774,
-   "closed": "2026-11-29T05:56:09",
    "motivo": "uscita a tempo 24h"
   }
  ]
