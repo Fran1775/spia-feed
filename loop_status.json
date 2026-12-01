@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T14:07:01",
+ "generated_at": "2026-12-01T14:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 91,
+   "chiusi": 92,
    "aperti": 15,
-   "pnl": 11.22,
-   "rend_medio_pct": 0.62,
-   "t": 0.07,
-   "rend40_pct": 4.03,
-   "t40": 0.34
+   "pnl": -8.45,
+   "rend_medio_pct": -0.46,
+   "t": -0.05,
+   "rend40_pct": 4.07,
+   "t40": 0.35
   },
   {
    "id": "a042d572b3",
@@ -74,16 +74,32 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 309,
+   "chiusi": 310,
    "aperti": 15,
-   "pnl": 174.05,
-   "rend_medio_pct": 2.82,
-   "t": 0.45,
-   "rend40_pct": 7.87,
-   "t40": 1.22
+   "pnl": 155.28,
+   "rend_medio_pct": 2.5,
+   "t": 0.41,
+   "rend40_pct": 5.58,
+   "t40": 0.8
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "AI bubble burst in 2026?",
+   "side": "Y",
+   "entry_price": 0.109,
+   "importo": 20.0,
+   "opened": "2026-12-01T14:30:34"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H100 rental price in June 2027 be above $3.80?",
+   "side": "N",
+   "entry_price": 0.72,
+   "importo": 20.0,
+   "opened": "2026-12-01T14:30:34"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H100 rental price in June 2027 be above $3.80?",
@@ -166,14 +182,6 @@
   },
   {
    "rule_id": "84fb9952fb",
-   "market_nome": "Will Elon Musk post 300-319 tweets from November 24 to December 1, 2026?",
-   "side": "Y",
-   "entry_price": 0.613,
-   "importo": 20.0,
-   "opened": "2026-12-01T03:08:57"
-  },
-  {
-   "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $11.50?",
    "side": "Y",
    "entry_price": 0.41,
@@ -219,14 +227,6 @@
    "entry_price": 0.51,
    "importo": 20.0,
    "opened": "2026-11-30T20:11:46"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Elon Musk post 300-319 tweets from November 24 to December 1, 2026?",
-   "side": "Y",
-   "entry_price": 0.163,
-   "importo": 20.0,
-   "opened": "2026-11-30T17:56:15"
   },
   {
    "rule_id": "a042d572b3",
@@ -334,6 +334,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Elon Musk post 300-319 tweets from November 24 to December 1, 2026?",
+   "side": "Y",
+   "entry_price": 0.613,
+   "exit_price": 0.01,
+   "pnl": -19.6737,
+   "closed": "2026-12-01T14:30:33",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Elon Musk post 300-319 tweets from November 24 to December 1, 2026?",
+   "side": "Y",
+   "entry_price": 0.163,
+   "exit_price": 0.01,
+   "pnl": -18.773,
+   "closed": "2026-12-01T14:30:32",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $12.50?",
@@ -713,26 +733,6 @@
    "pnl": 6.5334,
    "closed": "2026-11-29T20:24:33",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
-   "side": "N",
-   "entry_price": 0.44,
-   "exit_price": 0.37,
-   "pnl": -3.1818,
-   "closed": "2026-11-29T19:50:03",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
-   "side": "Y",
-   "entry_price": 0.68,
-   "exit_price": 0.71,
-   "pnl": 0.8824,
-   "closed": "2026-11-29T17:49:00",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
