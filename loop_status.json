@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:37:01",
+ "generated_at": "2026-12-01T21:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,32 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 315,
+   "chiusi": 317,
    "aperti": 15,
-   "pnl": 138.43,
-   "rend_medio_pct": 2.2,
+   "pnl": 138.09,
+   "rend_medio_pct": 2.18,
    "t": 0.36,
-   "rend40_pct": 0.83,
-   "t40": 0.12
+   "rend40_pct": -2.35,
+   "t40": -0.39
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Elon Musk post 300-319 tweets from November 27 to December 4, 2026?",
+   "side": "Y",
+   "entry_price": 0.144,
+   "importo": 20.0,
+   "opened": "2026-12-01T20:43:25"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
+   "side": "Y",
+   "entry_price": 0.19,
+   "importo": 20.0,
+   "opened": "2026-12-01T20:43:25"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Another NVIDIA board member announced resignation or removal by December 31, 2026?",
@@ -237,22 +253,6 @@
    "opened": "2026-11-30T23:30:33"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
-   "side": "N",
-   "entry_price": 0.5,
-   "importo": 20.0,
-   "opened": "2026-11-30T20:28:15"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $11.50?",
-   "side": "N",
-   "entry_price": 0.6,
-   "importo": 20.0,
-   "opened": "2026-11-30T20:28:14"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H100 rental price in March 2027 be above $3.40?",
    "side": "Y",
@@ -334,6 +334,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
+   "side": "N",
+   "entry_price": 0.5,
+   "exit_price": 0.5,
+   "pnl": 0.0,
+   "closed": "2026-12-01T20:43:24",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $11.50?",
+   "side": "N",
+   "entry_price": 0.6,
+   "exit_price": 0.59,
+   "pnl": -0.3334,
+   "closed": "2026-12-01T20:43:23",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "AI labs announce 1 Millennium solution in 2026?",
@@ -713,26 +733,6 @@
    "pnl": -1.3954,
    "closed": "2026-11-30T03:11:19",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
-   "side": "N",
-   "entry_price": 0.23,
-   "exit_price": 0.16,
-   "pnl": -6.087,
-   "closed": "2026-11-30T02:54:53",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Spread: 49ers (-2.5)",
-   "side": "Y",
-   "entry_price": 0.43,
-   "exit_price": 0.999,
-   "pnl": 26.4651,
-   "closed": "2026-11-30T00:57:25",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
