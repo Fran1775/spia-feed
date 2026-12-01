@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T21:37:01",
+ "generated_at": "2026-12-01T22:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 92,
+   "chiusi": 93,
    "aperti": 15,
    "pnl": -8.45,
-   "rend_medio_pct": -0.46,
+   "rend_medio_pct": -0.45,
    "t": -0.05,
-   "rend40_pct": 4.07,
-   "t40": 0.35
+   "rend40_pct": 6.51,
+   "t40": 0.57
   },
   {
    "id": "a042d572b3",
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the RSA-2048 challenge number be factored by December 31, 2027?",
+   "side": "Y",
+   "entry_price": 0.17,
+   "importo": 20.0,
+   "opened": "2026-12-01T22:06:46"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Elon Musk post 300-319 tweets from November 27 to December 4, 2026?",
@@ -317,14 +325,6 @@
    "opened": "2026-11-29T03:18:18"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
-   "side": "Y",
-   "entry_price": 0.65,
-   "importo": 20.0,
-   "opened": "2026-11-28T21:54:49"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
+   "side": "Y",
+   "entry_price": 0.65,
+   "exit_price": 0.65,
+   "pnl": 0.0,
+   "closed": "2026-12-01T22:06:44",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
@@ -722,16 +732,6 @@
    "exit_price": 0.36,
    "pnl": -3.2558,
    "closed": "2026-11-30T03:44:26",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H100 rental price in March 2027 be above $2.80?",
-   "side": "N",
-   "entry_price": 0.43,
-   "exit_price": 0.4,
-   "pnl": -1.3954,
-   "closed": "2026-11-30T03:11:19",
    "motivo": "uscita a tempo 24h"
   }
  ]
