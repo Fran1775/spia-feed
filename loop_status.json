@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:37:01",
+ "generated_at": "2026-12-01T11:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 90,
+   "chiusi": 91,
    "aperti": 15,
-   "pnl": 13.36,
-   "rend_medio_pct": 0.74,
-   "t": 0.08,
-   "rend40_pct": 4.08,
-   "t40": 0.35
+   "pnl": 11.22,
+   "rend_medio_pct": 0.62,
+   "t": 0.07,
+   "rend40_pct": 4.03,
+   "t40": 0.34
   },
   {
    "id": "a042d572b3",
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H100 rental price in June 2027 be above $3.80?",
+   "side": "Y",
+   "entry_price": 0.29,
+   "importo": 20.0,
+   "opened": "2026-12-01T10:42:15"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn B200 rental price in January 2027 be above $9.50?",
@@ -317,14 +325,6 @@
    "opened": "2026-11-28T21:54:49"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $12.50?",
-   "side": "Y",
-   "entry_price": 0.28,
-   "importo": 20.0,
-   "opened": "2026-11-28T10:40:41"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $12.50?",
+   "side": "Y",
+   "entry_price": 0.28,
+   "exit_price": 0.25,
+   "pnl": -2.1428,
+   "closed": "2026-12-01T10:42:12",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.75?",
@@ -721,16 +731,6 @@
    "entry_price": 0.68,
    "exit_price": 0.71,
    "pnl": 0.8824,
-   "closed": "2026-11-29T17:49:00",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will Labor win the second-most seats in the next Victorian state election?",
-   "side": "N",
-   "entry_price": 0.22,
-   "exit_price": 0.764,
-   "pnl": 49.4546,
    "closed": "2026-11-29T17:49:00",
    "motivo": "uscita a tempo 24h"
   }
