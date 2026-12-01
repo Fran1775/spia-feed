@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T03:37:01",
+ "generated_at": "2026-12-01T04:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,40 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 303,
-   "aperti": 15,
-   "pnl": 177.76,
-   "rend_medio_pct": 2.93,
-   "t": 0.46,
-   "rend40_pct": 22.74,
-   "t40": 1.47
+   "chiusi": 307,
+   "aperti": 14,
+   "pnl": 171.33,
+   "rend_medio_pct": 2.79,
+   "t": 0.45,
+   "rend40_pct": 4.9,
+   "t40": 0.7
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Lindsay Clancy be the #1 searched person on Google this year?",
+   "side": "N",
+   "entry_price": 0.63,
+   "importo": 20.0,
+   "opened": "2026-12-01T04:01:17"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn B300 rental price in March 2027 be above $11.00?",
+   "side": "N",
+   "entry_price": 0.52,
+   "importo": 20.0,
+   "opened": "2026-12-01T04:01:17"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Elon Musk post 320-339 tweets from November 24 to December 1, 2026?",
+   "side": "N",
+   "entry_price": 0.696,
+   "importo": 20.0,
+   "opened": "2026-12-01T03:43:49"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Benjamin Netanyahu be the next leader out before 2027?",
@@ -213,38 +237,6 @@
    "opened": "2026-11-30T04:49:54"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
-   "side": "N",
-   "entry_price": 0.4,
-   "importo": 20.0,
-   "opened": "2026-11-30T04:00:58"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H200 rental price in March 2027 be above $7.00?",
-   "side": "Y",
-   "entry_price": 0.41,
-   "importo": 20.0,
-   "opened": "2026-11-30T03:44:27"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H100 rental price in March 2027 be above $3.40?",
-   "side": "Y",
-   "entry_price": 0.32,
-   "importo": 20.0,
-   "opened": "2026-11-30T03:44:26"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Amazon (AMZN) get a credit rating downgrade before 2028?",
-   "side": "Y",
-   "entry_price": 0.27,
-   "importo": 20.0,
-   "opened": "2026-11-30T03:27:54"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn B300 rental price in December 2026 be above $12.00?",
    "side": "Y",
@@ -334,6 +326,46 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H100 rental price in March 2027 be above $3.40?",
+   "side": "Y",
+   "entry_price": 0.32,
+   "exit_price": 0.3,
+   "pnl": -1.25,
+   "closed": "2026-12-01T04:01:15",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H200 rental price in March 2027 be above $7.00?",
+   "side": "Y",
+   "entry_price": 0.41,
+   "exit_price": 0.39,
+   "pnl": -0.9756,
+   "closed": "2026-12-01T04:01:15",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
+   "side": "N",
+   "entry_price": 0.4,
+   "exit_price": 0.39,
+   "pnl": -0.5,
+   "closed": "2026-12-01T04:01:15",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Amazon (AMZN) get a credit rating downgrade before 2028?",
+   "side": "Y",
+   "entry_price": 0.27,
+   "exit_price": 0.22,
+   "pnl": -3.7037,
+   "closed": "2026-12-01T03:43:48",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn H100 rental price in March 2027 be above $2.60?",
@@ -693,46 +725,6 @@
    "pnl": 2.9301,
    "closed": "2026-11-29T17:14:35",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
-   "side": "Y",
-   "entry_price": 0.749,
-   "exit_price": 0.38,
-   "pnl": -9.8531,
-   "closed": "2026-11-29T17:14:35",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Will Elon Musk post 280-299 tweets from November 24 to December 1, 2026?",
-   "side": "Y",
-   "entry_price": 0.22,
-   "exit_price": 0.28,
-   "pnl": 5.4545,
-   "closed": "2026-11-29T17:14:35",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will FC Barcelona win on 2026-11-29?",
-   "side": "Y",
-   "entry_price": 0.82,
-   "exit_price": 0.993,
-   "pnl": 4.2195,
-   "closed": "2026-11-29T16:57:36",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "2a906fe26e",
-   "market_nome": "Will FC Barcelona win on 2026-11-29?",
-   "side": "Y",
-   "entry_price": 0.81,
-   "exit_price": 0.993,
-   "pnl": 4.5186,
-   "closed": "2026-11-29T16:57:35",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
