@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T05:07:01",
+ "generated_at": "2026-12-01T05:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 89,
+   "chiusi": 90,
    "aperti": 15,
-   "pnl": 19.68,
-   "rend_medio_pct": 1.11,
-   "t": 0.12,
-   "rend40_pct": 4.96,
-   "t40": 0.42
+   "pnl": 13.36,
+   "rend_medio_pct": 0.74,
+   "t": 0.08,
+   "rend40_pct": 4.08,
+   "t40": 0.35
   },
   {
    "id": "a042d572b3",
@@ -74,16 +74,40 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 307,
-   "aperti": 14,
-   "pnl": 171.33,
-   "rend_medio_pct": 2.79,
+   "chiusi": 308,
+   "aperti": 15,
+   "pnl": 172.42,
+   "rend_medio_pct": 2.8,
    "t": 0.45,
-   "rend40_pct": 4.9,
-   "t40": 0.7
+   "rend40_pct": 7.41,
+   "t40": 1.14
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn B300 rental price in February 2027 be above $12.00?",
+   "side": "Y",
+   "entry_price": 0.32,
+   "importo": 20.0,
+   "opened": "2026-12-01T05:30:28"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn B300 rental price in February 2027 be above $12.00?",
+   "side": "N",
+   "entry_price": 0.69,
+   "importo": 20.0,
+   "opened": "2026-12-01T05:11:18"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Raphaël Glucksmann be on the ballot for the 2027 French presidential election?",
+   "side": "N",
+   "entry_price": 0.29,
+   "importo": 20.0,
+   "opened": "2026-12-01T05:11:18"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
@@ -229,14 +253,6 @@
    "opened": "2026-11-30T05:40:58"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Erling Haaland rank in Google’s Top 5 Most Searched People of 2026?",
-   "side": "Y",
-   "entry_price": 0.55,
-   "importo": 20.0,
-   "opened": "2026-11-30T05:06:17"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Gukesh Dommaraju win the 2026 World Chess Championship?",
    "side": "Y",
@@ -309,14 +325,6 @@
    "opened": "2026-11-28T10:40:41"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will an open-source model be ranked #1 on Arena by June 30, 2027?",
-   "side": "Y",
-   "entry_price": 0.19,
-   "importo": 20.0,
-   "opened": "2026-11-28T05:18:34"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -326,6 +334,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will an open-source model be ranked #1 on Arena by June 30, 2027?",
+   "side": "Y",
+   "entry_price": 0.19,
+   "exit_price": 0.13,
+   "pnl": -6.3158,
+   "closed": "2026-12-01T05:30:27",
+   "motivo": "uscita a tempo 72h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Erling Haaland rank in Google’s Top 5 Most Searched People of 2026?",
+   "side": "Y",
+   "entry_price": 0.55,
+   "exit_price": 0.58,
+   "pnl": 1.0909,
+   "closed": "2026-12-01T05:11:17",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn B200 rental price in January 2027 be above $8.50?",
@@ -704,26 +732,6 @@
    "exit_price": 0.473,
    "pnl": -8.321,
    "closed": "2026-11-29T17:31:41",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
-   "side": "Y",
-   "entry_price": 0.69,
-   "exit_price": 0.66,
-   "pnl": -0.8696,
-   "closed": "2026-11-29T17:14:35",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "924891e0f0",
-   "market_nome": "Russia military action against an EU country by December 31, 2026?",
-   "side": "Y",
-   "entry_price": 0.275,
-   "exit_price": 0.135,
-   "pnl": -10.1818,
-   "closed": "2026-11-29T17:14:35",
    "motivo": "uscita a tempo 24h"
   }
  ]
