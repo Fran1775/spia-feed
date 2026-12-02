@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:37:01",
+ "generated_at": "2026-12-02T16:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 327,
+   "chiusi": 328,
    "aperti": 15,
-   "pnl": 140.89,
-   "rend_medio_pct": 2.15,
-   "t": 0.37,
-   "rend40_pct": -9.55,
-   "t40": -1.61
+   "pnl": 137.36,
+   "rend_medio_pct": 2.09,
+   "t": 0.36,
+   "rend40_pct": -9.23,
+   "t40": -1.56
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Jugoslav Gašić be the next Prime Minister of Serbia?",
+   "side": "N",
+   "entry_price": 0.74,
+   "importo": 20.0,
+   "opened": "2026-12-02T15:56:22"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Newcastle United FC win on 2026-12-02?",
@@ -229,14 +237,6 @@
    "opened": "2026-12-01T17:04:02"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the RSA-2048 challenge number be factored by December 31, 2027?",
-   "side": "Y",
-   "entry_price": 0.17,
-   "importo": 20.0,
-   "opened": "2026-12-01T15:56:08"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "AI bubble burst in 2026?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the RSA-2048 challenge number be factored by December 31, 2027?",
+   "side": "Y",
+   "entry_price": 0.17,
+   "exit_price": 0.14,
+   "pnl": -3.5294,
+   "closed": "2026-12-02T15:56:22",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn H100 rental price in June 2027 be above $3.80?",
@@ -722,16 +732,6 @@
    "exit_price": 0.05,
    "pnl": -12.3077,
    "closed": "2026-11-30T17:56:14",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Dejan Šoškić be the next Prime Minister of Serbia?",
-   "side": "N",
-   "entry_price": 0.578,
-   "exit_price": 0.567,
-   "pnl": -0.3806,
-   "closed": "2026-11-30T17:21:33",
    "motivo": "uscita a tempo 24h"
   }
  ]
