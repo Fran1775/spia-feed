@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T21:37:01",
+ "generated_at": "2026-12-02T22:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 335,
+   "chiusi": 336,
    "aperti": 15,
-   "pnl": 138.11,
-   "rend_medio_pct": 2.06,
-   "t": 0.36,
-   "rend40_pct": -8.52,
-   "t40": -1.39
+   "pnl": 156.58,
+   "rend_medio_pct": 2.33,
+   "t": 0.41,
+   "rend40_pct": -6.18,
+   "t40": -0.93
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Next Israeli government formed by December 15, 2026?",
+   "side": "N",
+   "entry_price": 0.62,
+   "importo": 20.0,
+   "opened": "2026-12-02T21:52:35"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Avengers: Doomsday be the top grossing movie of 2026?",
@@ -203,14 +211,6 @@
    "entry_price": 0.5,
    "importo": 20.0,
    "opened": "2026-12-02T04:48:52"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Nottingham Forest FC win on 2026-12-02?",
-   "side": "N",
-   "entry_price": 0.52,
-   "importo": 20.0,
-   "opened": "2026-12-02T04:15:05"
   },
   {
    "rule_id": "a042d572b3",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Nottingham Forest FC win on 2026-12-02?",
+   "side": "N",
+   "entry_price": 0.52,
+   "exit_price": 1.0,
+   "pnl": 18.4615,
+   "closed": "2026-12-02T21:52:34",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Elon Musk post 300-319 tweets from November 27 to December 4, 2026?",
@@ -721,16 +731,6 @@
    "entry_price": 0.41,
    "exit_price": 0.39,
    "pnl": -0.9756,
-   "closed": "2026-12-01T04:01:15",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
-   "side": "N",
-   "entry_price": 0.4,
-   "exit_price": 0.39,
-   "pnl": -0.5,
    "closed": "2026-12-01T04:01:15",
    "motivo": "uscita a tempo 24h"
   }
