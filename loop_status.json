@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:37:01",
+ "generated_at": "2026-12-02T21:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,32 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 333,
+   "chiusi": 335,
    "aperti": 15,
-   "pnl": 148.06,
-   "rend_medio_pct": 2.22,
-   "t": 0.38,
-   "rend40_pct": -7.11,
-   "t40": -1.17
+   "pnl": 138.11,
+   "rend_medio_pct": 2.06,
+   "t": 0.36,
+   "rend40_pct": -8.52,
+   "t40": -1.39
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+   "side": "Y",
+   "entry_price": 0.2,
+   "importo": 20.0,
+   "opened": "2026-12-02T20:45:49"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will NVIDIA (NVDA) get a credit rating downgrade before 2028?",
+   "side": "Y",
+   "entry_price": 0.54,
+   "importo": 20.0,
+   "opened": "2026-12-02T20:45:49"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
@@ -229,22 +245,6 @@
    "opened": "2026-12-01T22:06:46"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Elon Musk post 300-319 tweets from November 27 to December 4, 2026?",
-   "side": "Y",
-   "entry_price": 0.144,
-   "importo": 20.0,
-   "opened": "2026-12-01T20:43:25"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
-   "side": "Y",
-   "entry_price": 0.19,
-   "importo": 20.0,
-   "opened": "2026-12-01T20:43:25"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "AI bubble burst in 2026?",
    "side": "Y",
@@ -334,6 +334,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Elon Musk post 300-319 tweets from November 27 to December 4, 2026?",
+   "side": "Y",
+   "entry_price": 0.144,
+   "exit_price": 0.08,
+   "pnl": -8.8889,
+   "closed": "2026-12-02T20:45:48",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
+   "side": "Y",
+   "entry_price": 0.19,
+   "exit_price": 0.18,
+   "pnl": -1.0526,
+   "closed": "2026-12-02T20:45:48",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Another NVIDIA board member announced resignation or removal by December 31, 2026?",
@@ -712,26 +732,6 @@
    "exit_price": 0.39,
    "pnl": -0.5,
    "closed": "2026-12-01T04:01:15",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Amazon (AMZN) get a credit rating downgrade before 2028?",
-   "side": "Y",
-   "entry_price": 0.27,
-   "exit_price": 0.22,
-   "pnl": -3.7037,
-   "closed": "2026-12-01T03:43:48",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H100 rental price in March 2027 be above $2.60?",
-   "side": "N",
-   "entry_price": 0.34,
-   "exit_price": 0.29,
-   "pnl": -2.9412,
-   "closed": "2026-12-01T03:08:56",
    "motivo": "uscita a tempo 24h"
   }
  ]
