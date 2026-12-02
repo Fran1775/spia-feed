@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T04:07:02",
+ "generated_at": "2026-12-02T04:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,32 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 320,
+   "chiusi": 322,
    "aperti": 15,
-   "pnl": 114.13,
-   "rend_medio_pct": 1.78,
+   "pnl": 114.06,
+   "rend_medio_pct": 1.77,
    "t": 0.3,
-   "rend40_pct": -9.23,
-   "t40": -1.77
+   "rend40_pct": -11.5,
+   "t40": -2.41
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Nottingham Forest FC win on 2026-12-02?",
+   "side": "N",
+   "entry_price": 0.52,
+   "importo": 20.0,
+   "opened": "2026-12-02T04:15:05"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will James Talarico be TIME Person of the Year 2026?",
+   "side": "Y",
+   "entry_price": 0.257,
+   "importo": 20.0,
+   "opened": "2026-12-02T04:15:05"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?",
@@ -237,22 +253,6 @@
    "opened": "2026-12-01T04:53:52"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Lindsay Clancy be the #1 searched person on Google this year?",
-   "side": "N",
-   "entry_price": 0.63,
-   "importo": 20.0,
-   "opened": "2026-12-01T04:01:17"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B300 rental price in March 2027 be above $11.00?",
-   "side": "N",
-   "entry_price": 0.52,
-   "importo": 20.0,
-   "opened": "2026-12-01T04:01:17"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $11.50?",
    "side": "Y",
@@ -334,6 +334,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Lindsay Clancy be the #1 searched person on Google this year?",
+   "side": "N",
+   "entry_price": 0.63,
+   "exit_price": 0.64,
+   "pnl": 0.3174,
+   "closed": "2026-12-02T04:15:03",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn B300 rental price in March 2027 be above $11.00?",
+   "side": "N",
+   "entry_price": 0.52,
+   "exit_price": 0.51,
+   "pnl": -0.3846,
+   "closed": "2026-12-02T04:15:03",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Benjamin Netanyahu be the next leader out before 2027?",
@@ -712,26 +732,6 @@
    "exit_price": 0.091,
    "pnl": -7.947,
    "closed": "2026-11-30T06:31:49",
-   "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B300 rental price in December 2026 be above $11.50?",
-   "side": "N",
-   "entry_price": 0.62,
-   "exit_price": 0.63,
-   "pnl": 0.3226,
-   "closed": "2026-11-30T05:23:47",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Bitcoin dip to $45,000 by December 31, 2026?",
-   "side": "Y",
-   "entry_price": 0.116,
-   "exit_price": 0.119,
-   "pnl": 0.5172,
-   "closed": "2026-11-30T04:49:53",
    "motivo": "uscita a tempo 72h"
   }
  ]
