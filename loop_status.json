@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:07:01",
+ "generated_at": "2026-12-02T20:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 96,
+   "chiusi": 97,
    "aperti": 15,
-   "pnl": -10.69,
-   "rend_medio_pct": -0.56,
-   "t": -0.07,
-   "rend40_pct": 4.88,
-   "t40": 0.43
+   "pnl": -9.34,
+   "rend_medio_pct": -0.48,
+   "t": -0.06,
+   "rend40_pct": 5.31,
+   "t40": 0.47
   },
   {
    "id": "a042d572b3",
@@ -74,16 +74,32 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 332,
+   "chiusi": 333,
    "aperti": 15,
-   "pnl": 147.78,
-   "rend_medio_pct": 2.23,
+   "pnl": 148.06,
+   "rend_medio_pct": 2.22,
    "t": 0.38,
-   "rend40_pct": -7.08,
+   "rend40_pct": -7.11,
    "t40": -1.17
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+   "side": "Y",
+   "entry_price": 0.65,
+   "importo": 20.0,
+   "opened": "2026-12-02T20:28:52"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Lightning vs. Canadiens",
+   "side": "Y",
+   "entry_price": 0.45,
+   "importo": 20.0,
+   "opened": "2026-12-02T20:28:52"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "P vs NP proven equal by end of 2027?",
@@ -229,14 +245,6 @@
    "opened": "2026-12-01T20:43:25"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Another NVIDIA board member announced resignation or removal by December 31, 2026?",
-   "side": "N",
-   "entry_price": 0.74,
-   "importo": 20.0,
-   "opened": "2026-12-01T20:26:56"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "AI bubble burst in 2026?",
    "side": "Y",
@@ -317,14 +325,6 @@
    "opened": "2026-11-30T00:40:36"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
-   "side": "Y",
-   "entry_price": 0.89,
-   "importo": 20.0,
-   "opened": "2026-11-29T20:24:34"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -334,6 +334,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Another NVIDIA board member announced resignation or removal by December 31, 2026?",
+   "side": "N",
+   "entry_price": 0.74,
+   "exit_price": 0.75,
+   "pnl": 0.2703,
+   "closed": "2026-12-02T20:28:51",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
+   "side": "Y",
+   "entry_price": 0.89,
+   "exit_price": 0.95,
+   "pnl": 1.3483,
+   "closed": "2026-12-02T20:28:50",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Real Madrid CF win on 2026-12-02?",
@@ -713,26 +733,6 @@
    "pnl": -2.9412,
    "closed": "2026-12-01T03:08:56",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
-   "side": "Y",
-   "entry_price": 0.51,
-   "exit_price": 0.54,
-   "pnl": 1.1765,
-   "closed": "2026-12-01T03:08:55",
-   "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
-   "side": "Y",
-   "entry_price": 0.62,
-   "exit_price": 0.68,
-   "pnl": 1.9355,
-   "closed": "2026-12-01T02:51:44",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
