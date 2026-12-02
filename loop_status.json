@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T04:37:01",
+ "generated_at": "2026-12-02T05:07:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 94,
+   "chiusi": 96,
    "aperti": 15,
-   "pnl": -7.75,
-   "rend_medio_pct": -0.41,
-   "t": -0.05,
-   "rend40_pct": 4.39,
-   "t40": 0.39
+   "pnl": -10.69,
+   "rend_medio_pct": -0.56,
+   "t": -0.07,
+   "rend40_pct": 4.88,
+   "t40": 0.43
   },
   {
    "id": "a042d572b3",
@@ -84,6 +84,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+   "side": "Y",
+   "entry_price": 0.8,
+   "importo": 20.0,
+   "opened": "2026-12-02T05:05:48"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
+   "side": "Y",
+   "entry_price": 0.5,
+   "importo": 20.0,
+   "opened": "2026-12-02T04:48:52"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Nottingham Forest FC win on 2026-12-02?",
@@ -309,22 +325,6 @@
    "opened": "2026-11-29T20:24:34"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
-   "side": "Y",
-   "entry_price": 0.7,
-   "importo": 20.0,
-   "opened": "2026-11-29T05:02:10"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 20.0,
-   "opened": "2026-11-29T04:44:34"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -334,6 +334,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+   "side": "Y",
+   "entry_price": 0.7,
+   "exit_price": 0.7,
+   "pnl": 0.0,
+   "closed": "2026-12-02T05:05:46",
+   "motivo": "uscita a tempo 72h"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
+   "side": "Y",
+   "entry_price": 0.68,
+   "exit_price": 0.58,
+   "pnl": -2.9412,
+   "closed": "2026-12-02T04:48:50",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Lindsay Clancy be the #1 searched person on Google this year?",
@@ -713,26 +733,6 @@
    "pnl": -19.9756,
    "closed": "2026-11-30T14:14:26",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "2a906fe26e",
-   "market_nome": "Will the price of Bitcoin be above $56,000 on November 30?",
-   "side": "Y",
-   "entry_price": 0.95,
-   "exit_price": 0.979,
-   "pnl": 0.6105,
-   "closed": "2026-11-30T13:22:55",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will AI solve P versus NP in 2026?",
-   "side": "Y",
-   "entry_price": 0.151,
-   "exit_price": 0.091,
-   "pnl": -7.947,
-   "closed": "2026-11-30T06:31:49",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
