@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:07:01",
+ "generated_at": "2026-12-02T22:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 336,
+   "chiusi": 337,
    "aperti": 15,
-   "pnl": 156.58,
-   "rend_medio_pct": 2.33,
-   "t": 0.41,
-   "rend40_pct": -6.18,
-   "t40": -0.93
+   "pnl": 136.91,
+   "rend_medio_pct": 2.03,
+   "t": 0.35,
+   "rend40_pct": -7.35,
+   "t40": -1.06
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Nuggets vs. 76ers",
+   "side": "Y",
+   "entry_price": 0.71,
+   "importo": 20.0,
+   "opened": "2026-12-02T22:26:03"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Next Israeli government formed by December 15, 2026?",
@@ -163,14 +171,6 @@
    "entry_price": 0.74,
    "importo": 20.0,
    "opened": "2026-12-02T15:56:22"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Newcastle United FC win on 2026-12-02?",
-   "side": "N",
-   "entry_price": 0.6,
-   "importo": 20.0,
-   "opened": "2026-12-02T14:31:53"
   },
   {
    "rule_id": "a042d572b3",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Newcastle United FC win on 2026-12-02?",
+   "side": "N",
+   "entry_price": 0.6,
+   "exit_price": 0.01,
+   "pnl": -19.6667,
+   "closed": "2026-12-02T22:26:03",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Nottingham Forest FC win on 2026-12-02?",
@@ -721,16 +731,6 @@
    "entry_price": 0.32,
    "exit_price": 0.3,
    "pnl": -1.25,
-   "closed": "2026-12-01T04:01:15",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H200 rental price in March 2027 be above $7.00?",
-   "side": "Y",
-   "entry_price": 0.41,
-   "exit_price": 0.39,
-   "pnl": -0.9756,
    "closed": "2026-12-01T04:01:15",
    "motivo": "uscita a tempo 24h"
   }
