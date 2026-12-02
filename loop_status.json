@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T03:07:01",
+ "generated_at": "2026-12-02T03:37:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 93,
+   "chiusi": 94,
    "aperti": 15,
-   "pnl": -8.45,
-   "rend_medio_pct": -0.45,
+   "pnl": -7.75,
+   "rend_medio_pct": -0.41,
    "t": -0.05,
-   "rend40_pct": 6.51,
-   "t40": 0.57
+   "rend40_pct": 4.39,
+   "t40": 0.39
   },
   {
    "id": "a042d572b3",
@@ -74,16 +74,32 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 319,
+   "chiusi": 320,
    "aperti": 15,
-   "pnl": 120.34,
-   "rend_medio_pct": 1.89,
-   "t": 0.31,
-   "rend40_pct": -4.71,
-   "t40": -0.72
+   "pnl": 114.13,
+   "rend_medio_pct": 1.78,
+   "t": 0.3,
+   "rend40_pct": -9.23,
+   "t40": -1.77
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?",
+   "side": "Y",
+   "entry_price": 0.37,
+   "importo": 20.0,
+   "opened": "2026-12-02T03:24:28"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?",
+   "side": "Y",
+   "entry_price": 0.37,
+   "importo": 20.0,
+   "opened": "2026-12-02T03:24:28"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Timberwolves vs. Trail Blazers",
@@ -237,14 +253,6 @@
    "opened": "2026-12-01T04:01:17"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Benjamin Netanyahu be the next leader out before 2027?",
-   "side": "N",
-   "entry_price": 0.29,
-   "importo": 20.0,
-   "opened": "2026-12-01T03:08:58"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $11.50?",
    "side": "Y",
@@ -317,14 +325,6 @@
    "opened": "2026-11-29T04:44:34"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
-   "side": "Y",
-   "entry_price": 0.57,
-   "importo": 20.0,
-   "opened": "2026-11-29T03:18:18"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -334,6 +334,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Benjamin Netanyahu be the next leader out before 2027?",
+   "side": "N",
+   "entry_price": 0.29,
+   "exit_price": 0.2,
+   "pnl": -6.2069,
+   "closed": "2026-12-02T03:24:27",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.50?",
+   "side": "Y",
+   "entry_price": 0.57,
+   "exit_price": 0.59,
+   "pnl": 0.7017,
+   "closed": "2026-12-02T03:24:26",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Pacers vs. Cavaliers",
@@ -713,26 +733,6 @@
    "pnl": 0.5172,
    "closed": "2026-11-30T04:49:53",
    "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-   "side": "Y",
-   "entry_price": 0.82,
-   "exit_price": 0.84,
-   "pnl": 0.4878,
-   "closed": "2026-11-30T04:49:53",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $8.80?",
-   "side": "N",
-   "entry_price": 0.28,
-   "exit_price": 0.27,
-   "pnl": -0.7143,
-   "closed": "2026-11-30T03:44:26",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
