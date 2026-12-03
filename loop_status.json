@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T00:37:01",
+ "generated_at": "2026-12-03T01:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 97,
+   "chiusi": 98,
    "aperti": 15,
-   "pnl": -9.34,
-   "rend_medio_pct": -0.48,
-   "t": -0.06,
-   "rend40_pct": 5.31,
-   "t40": 0.47
+   "pnl": -12.34,
+   "rend_medio_pct": -0.63,
+   "t": -0.08,
+   "rend40_pct": 4.7,
+   "t40": 0.42
   },
   {
    "id": "a042d572b3",
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $7.00?",
+   "side": "Y",
+   "entry_price": 0.38,
+   "importo": 20.0,
+   "opened": "2026-12-03T00:55:06"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Nuggets vs. 76ers",
@@ -317,14 +325,6 @@
    "opened": "2026-11-30T00:57:26"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn B200 rental price in January 2027 be above $9.00?",
-   "side": "Y",
-   "entry_price": 0.6,
-   "importo": 20.0,
-   "opened": "2026-11-30T00:40:36"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn B200 rental price in January 2027 be above $9.00?",
+   "side": "Y",
+   "entry_price": 0.6,
+   "exit_price": 0.51,
+   "pnl": -3.0,
+   "closed": "2026-12-03T00:55:04",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Newcastle United FC win on 2026-12-02?",
@@ -723,16 +733,6 @@
    "pnl": 1.1594,
    "closed": "2026-12-01T04:53:50",
    "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H100 rental price in March 2027 be above $3.40?",
-   "side": "Y",
-   "entry_price": 0.32,
-   "exit_price": 0.3,
-   "pnl": -1.25,
-   "closed": "2026-12-01T04:01:15",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
