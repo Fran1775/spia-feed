@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T20:37:01",
+ "generated_at": "2026-12-03T21:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,32 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 349,
+   "chiusi": 351,
    "aperti": 15,
-   "pnl": 127.26,
+   "pnl": 127.72,
    "rend_medio_pct": 1.82,
    "t": 0.33,
-   "rend40_pct": -5.85,
-   "t40": -0.74
+   "rend40_pct": -0.98,
+   "t40": -0.14
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "US imports Russian diesel by January 31?",
+   "side": "Y",
+   "entry_price": 0.11,
+   "importo": 20.0,
+   "opened": "2026-12-03T20:52:55"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "US x Iran Effective Ceasefire by December 31?",
+   "side": "Y",
+   "entry_price": 0.787,
+   "importo": 20.0,
+   "opened": "2026-12-03T20:52:54"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Chiefs vs. Rams: O/U 44.5",
@@ -221,22 +237,6 @@
    "opened": "2026-12-02T21:52:35"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-   "side": "Y",
-   "entry_price": 0.2,
-   "importo": 20.0,
-   "opened": "2026-12-02T20:45:49"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will NVIDIA (NVDA) get a credit rating downgrade before 2028?",
-   "side": "Y",
-   "entry_price": 0.54,
-   "importo": 20.0,
-   "opened": "2026-12-02T20:45:49"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
    "side": "Y",
@@ -334,6 +334,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+   "side": "Y",
+   "entry_price": 0.2,
+   "exit_price": 0.212,
+   "pnl": 1.2,
+   "closed": "2026-12-03T20:52:54",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will NVIDIA (NVDA) get a credit rating downgrade before 2028?",
+   "side": "Y",
+   "entry_price": 0.54,
+   "exit_price": 0.52,
+   "pnl": -0.7408,
+   "closed": "2026-12-03T20:52:54",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "P vs NP proven equal by end of 2027?",
@@ -713,26 +733,6 @@
    "pnl": 0.7017,
    "closed": "2026-12-02T03:24:26",
    "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Pacers vs. Cavaliers",
-   "side": "N",
-   "entry_price": 0.53,
-   "exit_price": 0.01,
-   "pnl": -19.6226,
-   "closed": "2026-12-02T02:33:19",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Next Israeli government formed by December 31, 2026?",
-   "side": "Y",
-   "entry_price": 0.75,
-   "exit_price": 0.82,
-   "pnl": 1.8667,
-   "closed": "2026-12-01T23:46:00",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
