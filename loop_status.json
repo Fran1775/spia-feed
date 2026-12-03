@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:07:01",
+ "generated_at": "2026-12-03T17:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 345,
+   "chiusi": 346,
    "aperti": 15,
-   "pnl": 138.1,
-   "rend_medio_pct": 2.0,
-   "t": 0.36,
-   "rend40_pct": -4.34,
-   "t40": -0.55
+   "pnl": 136.02,
+   "rend_medio_pct": 1.97,
+   "t": 0.35,
+   "rend40_pct": -4.48,
+   "t40": -0.57
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?",
+   "side": "N",
+   "entry_price": 0.64,
+   "importo": 20.0,
+   "opened": "2026-12-03T17:30:41"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $8.60?",
@@ -237,14 +245,6 @@
    "opened": "2026-12-02T17:55:04"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Elon Musk post 340-359 tweets from November 27 to December 4, 2026?",
-   "side": "N",
-   "entry_price": 0.728,
-   "importo": 20.0,
-   "opened": "2026-12-02T17:21:03"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Elon Musk post 340-359 tweets from November 27 to December 4, 2026?",
+   "side": "N",
+   "entry_price": 0.728,
+   "exit_price": 0.652,
+   "pnl": -2.0879,
+   "closed": "2026-12-03T17:30:40",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Jugoslav Gašić be the next Prime Minister of Serbia?",
@@ -722,16 +732,6 @@
    "exit_price": 0.59,
    "pnl": -0.3334,
    "closed": "2026-12-01T20:43:23",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "AI labs announce 1 Millennium solution in 2026?",
-   "side": "N",
-   "entry_price": 0.51,
-   "exit_price": 0.53,
-   "pnl": 0.7843,
-   "closed": "2026-12-01T20:26:55",
    "motivo": "uscita a tempo 24h"
   }
  ]
