@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T01:37:01",
+ "generated_at": "2026-12-03T02:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 337,
+   "chiusi": 338,
    "aperti": 15,
-   "pnl": 136.91,
-   "rend_medio_pct": 2.03,
-   "t": 0.35,
-   "rend40_pct": -7.35,
-   "t40": -1.06
+   "pnl": 116.96,
+   "rend_medio_pct": 1.73,
+   "t": 0.3,
+   "rend40_pct": -9.8,
+   "t40": -1.35
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+   "side": "Y",
+   "entry_price": 0.81,
+   "importo": 20.0,
+   "opened": "2026-12-03T02:02:40"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Avengers: Doomsday be the top grossing movie of 2026?",
@@ -99,14 +107,6 @@
    "entry_price": 0.38,
    "importo": 20.0,
    "opened": "2026-12-03T00:55:06"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Nuggets vs. 76ers",
-   "side": "Y",
-   "entry_price": 0.71,
-   "importo": 20.0,
-   "opened": "2026-12-02T22:26:03"
   },
   {
    "rule_id": "a042d572b3",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Nuggets vs. 76ers",
+   "side": "Y",
+   "entry_price": 0.71,
+   "exit_price": 0.002,
+   "pnl": -19.9437,
+   "closed": "2026-12-03T02:02:40",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn B300 rental price in December 2026 be above $12.00?",
@@ -723,16 +733,6 @@
    "pnl": -6.3158,
    "closed": "2026-12-01T05:30:27",
    "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Erling Haaland rank in Google’s Top 5 Most Searched People of 2026?",
-   "side": "Y",
-   "entry_price": 0.55,
-   "exit_price": 0.58,
-   "pnl": 1.0909,
-   "closed": "2026-12-01T05:11:17",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
