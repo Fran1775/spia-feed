@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T06:07:01",
+ "generated_at": "2026-12-03T06:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 100,
+   "chiusi": 101,
    "aperti": 15,
-   "pnl": -28.63,
-   "rend_medio_pct": -1.43,
-   "t": -0.18,
-   "rend40_pct": 2.53,
-   "t40": 0.22
+   "pnl": -30.51,
+   "rend_medio_pct": -1.51,
+   "t": -0.19,
+   "rend40_pct": 0.69,
+   "t40": 0.06
   },
   {
    "id": "a042d572b3",
@@ -74,16 +74,40 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 342,
+   "chiusi": 344,
    "aperti": 15,
-   "pnl": 137.92,
-   "rend_medio_pct": 2.02,
-   "t": 0.36,
-   "rend40_pct": -5.35,
-   "t40": -0.68
+   "pnl": 136.13,
+   "rend_medio_pct": 1.98,
+   "t": 0.35,
+   "rend40_pct": -4.74,
+   "t40": -0.6
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.10?",
+   "side": "N",
+   "entry_price": 0.6,
+   "importo": 20.0,
+   "opened": "2026-12-03T06:32:38"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+   "side": "Y",
+   "entry_price": 0.8,
+   "importo": 20.0,
+   "opened": "2026-12-03T06:32:37"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
+   "side": "N",
+   "entry_price": 0.34,
+   "importo": 20.0,
+   "opened": "2026-12-03T06:15:22"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will 4 Jensen Huang affairs be reported by December 31?",
@@ -221,22 +245,6 @@
    "opened": "2026-12-02T15:56:22"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will TIME’s 2026 Person of the Year fall under Iran / Middle East?",
-   "side": "Y",
-   "entry_price": 0.176,
-   "importo": 20.0,
-   "opened": "2026-12-02T06:31:48"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $7.00?",
-   "side": "N",
-   "entry_price": 0.65,
-   "importo": 20.0,
-   "opened": "2026-12-02T06:14:43"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
    "side": "Y",
@@ -317,14 +325,6 @@
    "opened": "2026-11-30T23:30:33"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H100 rental price in March 2027 be above $3.40?",
-   "side": "Y",
-   "entry_price": 0.32,
-   "importo": 20.0,
-   "opened": "2026-11-30T06:31:50"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -334,6 +334,36 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will TIME’s 2026 Person of the Year fall under Iran / Middle East?",
+   "side": "Y",
+   "entry_price": 0.176,
+   "exit_price": 0.163,
+   "pnl": -1.4773,
+   "closed": "2026-12-03T06:32:37",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H100 rental price in March 2027 be above $3.40?",
+   "side": "Y",
+   "entry_price": 0.32,
+   "exit_price": 0.29,
+   "pnl": -1.875,
+   "closed": "2026-12-03T06:32:36",
+   "motivo": "uscita a tempo 72h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $7.00?",
+   "side": "N",
+   "entry_price": 0.65,
+   "exit_price": 0.64,
+   "pnl": -0.3077,
+   "closed": "2026-12-03T06:15:22",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the RSA-2048 challenge number be factored by December 31, 2028?",
@@ -703,36 +733,6 @@
    "pnl": 0.4494,
    "closed": "2026-12-01T17:37:48",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will AFC Bournemouth win on 2026-12-02?",
-   "side": "Y",
-   "entry_price": 0.45,
-   "exit_price": 0.44,
-   "pnl": -0.4445,
-   "closed": "2026-12-01T17:37:48",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
-   "side": "N",
-   "entry_price": 0.29,
-   "exit_price": 0.32,
-   "pnl": 2.069,
-   "closed": "2026-12-01T17:04:00",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Elon Musk post 320-339 tweets from November 24 to December 1, 2026?",
-   "side": "N",
-   "entry_price": 0.696,
-   "exit_price": 0.01,
-   "pnl": -19.7126,
-   "closed": "2026-12-01T15:56:07",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
