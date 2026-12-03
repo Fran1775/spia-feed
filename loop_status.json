@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T05:07:02",
+ "generated_at": "2026-12-03T05:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 341,
+   "chiusi": 342,
    "aperti": 15,
-   "pnl": 138.18,
-   "rend_medio_pct": 2.03,
+   "pnl": 137.92,
+   "rend_medio_pct": 2.02,
    "t": 0.36,
-   "rend40_pct": -5.41,
-   "t40": -0.69
+   "rend40_pct": -5.35,
+   "t40": -0.68
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will 4 Jensen Huang affairs be reported by December 31?",
+   "side": "N",
+   "entry_price": 0.38,
+   "importo": 20.0,
+   "opened": "2026-12-03T05:23:08"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will a GPU compute futures contract trade on a US exchange by June 30, 2027?",
@@ -229,14 +237,6 @@
    "opened": "2026-12-02T06:14:43"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the RSA-2048 challenge number be factored by December 31, 2028?",
-   "side": "N",
-   "entry_price": 0.75,
-   "importo": 20.0,
-   "opened": "2026-12-02T05:22:53"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the RSA-2048 challenge number be factored by December 31, 2028?",
+   "side": "N",
+   "entry_price": 0.75,
+   "exit_price": 0.74,
+   "pnl": -0.2666,
+   "closed": "2026-12-03T05:23:07",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Gukesh Dommaraju win the 2026 World Chess Championship?",
@@ -722,16 +732,6 @@
    "exit_price": 0.01,
    "pnl": -19.7126,
    "closed": "2026-12-01T15:56:07",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Elon Musk post 300-319 tweets from November 24 to December 1, 2026?",
-   "side": "Y",
-   "entry_price": 0.613,
-   "exit_price": 0.01,
-   "pnl": -19.6737,
-   "closed": "2026-12-01T14:30:33",
    "motivo": "prezzo a fine corsa"
   }
  ]
