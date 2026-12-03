@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T19:37:01",
+ "generated_at": "2026-12-03T20:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 348,
+   "chiusi": 349,
    "aperti": 15,
-   "pnl": 133.92,
-   "rend_medio_pct": 1.92,
-   "t": 0.35,
-   "rend40_pct": -4.81,
-   "t40": -0.61
+   "pnl": 127.26,
+   "rend_medio_pct": 1.82,
+   "t": 0.33,
+   "rend40_pct": -5.85,
+   "t40": -0.74
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Chiefs vs. Rams: O/U 44.5",
+   "side": "N",
+   "entry_price": 0.56,
+   "importo": 20.0,
+   "opened": "2026-12-03T19:45:52"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Chiefs vs. Rams",
@@ -237,14 +245,6 @@
    "opened": "2026-12-02T20:28:52"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "P vs NP proven equal by end of 2027?",
-   "side": "Y",
-   "entry_price": 0.135,
-   "importo": 20.0,
-   "opened": "2026-12-02T19:37:42"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "P vs NP proven equal by end of 2027?",
+   "side": "Y",
+   "entry_price": 0.135,
+   "exit_price": 0.09,
+   "pnl": -6.6667,
+   "closed": "2026-12-03T19:45:51",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Elon Musk post 380-399 tweets from November 27 to December 4, 2026?",
@@ -723,16 +733,6 @@
    "pnl": 1.8667,
    "closed": "2026-12-01T23:46:00",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
-   "side": "Y",
-   "entry_price": 0.65,
-   "exit_price": 0.65,
-   "pnl": 0.0,
-   "closed": "2026-12-01T22:06:44",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
