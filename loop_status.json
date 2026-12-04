@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:07:01",
+ "generated_at": "2026-12-04T17:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 362,
+   "chiusi": 363,
    "aperti": 15,
-   "pnl": 101.45,
-   "rend_medio_pct": 1.4,
+   "pnl": 99.57,
+   "rend_medio_pct": 1.37,
    "t": 0.26,
-   "rend40_pct": -1.58,
-   "t40": -0.21
+   "rend40_pct": -1.67,
+   "t40": -0.22
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Wake Forest vs. Miami (FL)",
+   "side": "Y",
+   "entry_price": 0.42,
+   "importo": 20.0,
+   "opened": "2026-12-04T17:37:00"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Jensen Huang announced resignation or removal again by December 31, 2026?",
@@ -245,14 +253,6 @@
    "opened": "2026-12-03T18:04:02"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?",
-   "side": "N",
-   "entry_price": 0.64,
-   "importo": 20.0,
-   "opened": "2026-12-03T17:30:41"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?",
+   "side": "N",
+   "entry_price": 0.64,
+   "exit_price": 0.58,
+   "pnl": -1.875,
+   "closed": "2026-12-04T17:36:58",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $8.60?",
@@ -721,16 +731,6 @@
    "entry_price": 0.144,
    "exit_price": 0.08,
    "pnl": -8.8889,
-   "closed": "2026-12-02T20:45:48",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
-   "side": "Y",
-   "entry_price": 0.19,
-   "exit_price": 0.18,
-   "pnl": -1.0526,
    "closed": "2026-12-02T20:45:48",
    "motivo": "uscita a tempo 24h"
   }
