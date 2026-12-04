@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:37:01",
+ "generated_at": "2026-12-04T21:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 364,
-   "aperti": 15,
-   "pnl": 96.49,
-   "rend_medio_pct": 1.33,
-   "t": 0.25,
-   "rend40_pct": -1.79,
-   "t40": -0.24
+   "chiusi": 366,
+   "aperti": 14,
+   "pnl": 91.52,
+   "rend_medio_pct": 1.25,
+   "t": 0.24,
+   "rend40_pct": -6.24,
+   "t40": -0.95
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+   "side": "Y",
+   "entry_price": 0.43,
+   "importo": 20.0,
+   "opened": "2026-12-04T20:57:43"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Howard Lutnick out as Secretary of Commerce by December 31?",
@@ -237,22 +245,6 @@
    "opened": "2026-12-03T21:59:36"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "US imports Russian diesel by January 31?",
-   "side": "Y",
-   "entry_price": 0.11,
-   "importo": 20.0,
-   "opened": "2026-12-03T20:52:55"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "US x Iran Effective Ceasefire by December 31?",
-   "side": "Y",
-   "entry_price": 0.787,
-   "importo": 20.0,
-   "opened": "2026-12-03T20:52:54"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
    "side": "Y",
@@ -334,6 +326,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "US x Iran Effective Ceasefire by December 31?",
+   "side": "Y",
+   "entry_price": 0.787,
+   "exit_price": 0.806,
+   "pnl": 0.4829,
+   "closed": "2026-12-04T20:57:43",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "US imports Russian diesel by January 31?",
+   "side": "Y",
+   "entry_price": 0.11,
+   "exit_price": 0.08,
+   "pnl": -5.4545,
+   "closed": "2026-12-04T20:57:43",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
@@ -713,26 +725,6 @@
    "pnl": -3.0,
    "closed": "2026-12-03T00:55:04",
    "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Newcastle United FC win on 2026-12-02?",
-   "side": "N",
-   "entry_price": 0.6,
-   "exit_price": 0.01,
-   "pnl": -19.6667,
-   "closed": "2026-12-02T22:26:03",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Nottingham Forest FC win on 2026-12-02?",
-   "side": "N",
-   "entry_price": 0.52,
-   "exit_price": 1.0,
-   "pnl": 18.4615,
-   "closed": "2026-12-02T21:52:34",
-   "motivo": "risoluzione"
   }
  ]
 }
