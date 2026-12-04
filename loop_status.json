@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T23:37:01",
+ "generated_at": "2026-12-04T00:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 101,
+   "chiusi": 102,
    "aperti": 15,
-   "pnl": -30.51,
-   "rend_medio_pct": -1.51,
-   "t": -0.19,
-   "rend40_pct": 0.69,
-   "t40": 0.06
+   "pnl": -27.58,
+   "rend_medio_pct": -1.35,
+   "t": -0.17,
+   "rend40_pct": 0.22,
+   "t40": 0.02
   },
   {
    "id": "a042d572b3",
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Chiefs vs. Rams",
+   "side": "Y",
+   "entry_price": 0.51,
+   "importo": 20.0,
+   "opened": "2026-12-03T23:38:18"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Manchester United be relegated from the 2026-27 Premier League?",
@@ -317,14 +325,6 @@
    "opened": "2026-12-01T02:51:46"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Next Israeli government formed by December 31, 2026?",
-   "side": "Y",
-   "entry_price": 0.75,
-   "importo": 20.0,
-   "opened": "2026-11-30T23:30:33"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Next Israeli government formed by December 31, 2026?",
+   "side": "Y",
+   "entry_price": 0.75,
+   "exit_price": 0.86,
+   "pnl": 2.9334,
+   "closed": "2026-12-03T23:38:17",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Next Israeli government formed by December 15, 2026?",
@@ -722,16 +732,6 @@
    "exit_price": 0.51,
    "pnl": -0.3846,
    "closed": "2026-12-02T04:15:03",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Benjamin Netanyahu be the next leader out before 2027?",
-   "side": "N",
-   "entry_price": 0.29,
-   "exit_price": 0.2,
-   "pnl": -6.2069,
-   "closed": "2026-12-02T03:24:27",
    "motivo": "uscita a tempo 24h"
   }
  ]
