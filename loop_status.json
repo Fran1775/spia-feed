@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:07:01",
+ "generated_at": "2026-12-04T18:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 363,
-   "aperti": 15,
-   "pnl": 99.57,
-   "rend_medio_pct": 1.37,
-   "t": 0.26,
-   "rend40_pct": -1.67,
-   "t40": -0.22
+   "chiusi": 364,
+   "aperti": 14,
+   "pnl": 96.49,
+   "rend_medio_pct": 1.33,
+   "t": 0.25,
+   "rend40_pct": -1.79,
+   "t40": -0.24
   }
  ],
  "aperte": [
@@ -245,14 +245,6 @@
    "opened": "2026-12-03T20:52:54"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
-   "side": "Y",
-   "entry_price": 0.26,
-   "importo": 20.0,
-   "opened": "2026-12-03T18:04:02"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
    "side": "Y",
@@ -334,6 +326,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
+   "side": "Y",
+   "entry_price": 0.26,
+   "exit_price": 0.22,
+   "pnl": -3.0769,
+   "closed": "2026-12-04T18:10:29",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?",
@@ -723,16 +725,6 @@
    "pnl": 18.4615,
    "closed": "2026-12-02T21:52:34",
    "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Elon Musk post 300-319 tweets from November 27 to December 4, 2026?",
-   "side": "Y",
-   "entry_price": 0.144,
-   "exit_price": 0.08,
-   "pnl": -8.8889,
-   "closed": "2026-12-02T20:45:48",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
