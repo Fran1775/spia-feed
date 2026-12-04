@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T06:07:01",
+ "generated_at": "2026-12-04T06:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 359,
-   "aperti": 15,
-   "pnl": 105.83,
-   "rend_medio_pct": 1.47,
+   "chiusi": 360,
+   "aperti": 14,
+   "pnl": 104.07,
+   "rend_medio_pct": 1.45,
    "t": 0.27,
-   "rend40_pct": -1.81,
-   "t40": -0.24
+   "rend40_pct": -1.26,
+   "t40": -0.17
   }
  ],
  "aperte": [
@@ -237,14 +237,6 @@
    "opened": "2026-12-03T06:32:37"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
-   "side": "N",
-   "entry_price": 0.34,
-   "importo": 20.0,
-   "opened": "2026-12-03T06:15:22"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will a GPU compute futures contract trade on a US exchange by June 30, 2027?",
    "side": "Y",
@@ -334,6 +326,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
+   "side": "N",
+   "entry_price": 0.34,
+   "exit_price": 0.31,
+   "pnl": -1.7647,
+   "closed": "2026-12-04T06:16:10",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn B300 rental price in February 2027 be above $12.00?",
@@ -721,16 +723,6 @@
    "entry_price": 0.12,
    "exit_price": 0.11,
    "pnl": -1.6667,
-   "closed": "2026-12-02T17:55:02",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Variational launch a token by December 31, 2026?",
-   "side": "N",
-   "entry_price": 0.193,
-   "exit_price": 0.225,
-   "pnl": 3.3161,
    "closed": "2026-12-02T17:55:02",
    "motivo": "uscita a tempo 24h"
   }
