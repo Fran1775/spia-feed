@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T16:07:01",
+ "generated_at": "2026-12-04T16:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 361,
+   "chiusi": 362,
    "aperti": 15,
-   "pnl": 103.73,
-   "rend_medio_pct": 1.44,
-   "t": 0.27,
-   "rend40_pct": -1.34,
-   "t40": -0.18
+   "pnl": 101.45,
+   "rend_medio_pct": 1.4,
+   "t": 0.26,
+   "rend40_pct": -1.58,
+   "t40": -0.21
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+   "side": "N",
+   "entry_price": 0.886,
+   "importo": 20.0,
+   "opened": "2026-12-04T16:12:29"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Wake Forest vs. Miami (FL)",
@@ -245,14 +253,6 @@
    "opened": "2026-12-03T17:30:41"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $8.60?",
-   "side": "Y",
-   "entry_price": 0.7,
-   "importo": 20.0,
-   "opened": "2026-12-03T16:06:20"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $8.60?",
+   "side": "Y",
+   "entry_price": 0.7,
+   "exit_price": 0.62,
+   "pnl": -2.2857,
+   "closed": "2026-12-04T16:12:28",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "AI bubble burst in 2026?",
@@ -722,16 +732,6 @@
    "exit_price": 0.18,
    "pnl": -1.0526,
    "closed": "2026-12-02T20:45:48",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Another NVIDIA board member announced resignation or removal by December 31, 2026?",
-   "side": "N",
-   "entry_price": 0.74,
-   "exit_price": 0.75,
-   "pnl": 0.2703,
-   "closed": "2026-12-02T20:28:51",
    "motivo": "uscita a tempo 24h"
   }
  ]
