@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T06:37:01",
+ "generated_at": "2026-12-04T07:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 360,
+   "chiusi": 361,
    "aperti": 14,
-   "pnl": 104.07,
-   "rend_medio_pct": 1.45,
+   "pnl": 103.73,
+   "rend_medio_pct": 1.44,
    "t": 0.27,
-   "rend40_pct": -1.26,
-   "t40": -0.17
+   "rend40_pct": -1.34,
+   "t40": -0.18
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Predict.fun launch a token by December 31, 2026?",
+   "side": "N",
+   "entry_price": 0.373,
+   "importo": 20.0,
+   "opened": "2026-12-04T06:46:22"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $3.00?",
@@ -221,14 +229,6 @@
    "opened": "2026-12-03T16:06:20"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.10?",
-   "side": "N",
-   "entry_price": 0.6,
-   "importo": 20.0,
-   "opened": "2026-12-03T06:32:38"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
    "side": "Y",
@@ -326,6 +326,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.10?",
+   "side": "N",
+   "entry_price": 0.6,
+   "exit_price": 0.59,
+   "pnl": -0.3334,
+   "closed": "2026-12-04T06:46:22",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
@@ -715,16 +725,6 @@
    "pnl": 8.5428,
    "closed": "2026-12-02T19:37:41",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Iran full airspace closure by December 31?",
-   "side": "Y",
-   "entry_price": 0.12,
-   "exit_price": 0.11,
-   "pnl": -1.6667,
-   "closed": "2026-12-02T17:55:02",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
