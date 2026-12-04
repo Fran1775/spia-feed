@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T03:07:01",
+ "generated_at": "2026-12-04T03:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 353,
+   "chiusi": 354,
    "aperti": 15,
    "pnl": 116.01,
    "rend_medio_pct": 1.64,
    "t": 0.3,
-   "rend40_pct": -2.76,
-   "t40": -0.38
+   "rend40_pct": -2.7,
+   "t40": -0.37
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H200 rental price in February 2027 be above $7.00?",
+   "side": "N",
+   "entry_price": 0.65,
+   "importo": 20.0,
+   "opened": "2026-12-04T03:30:32"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Pete Hegseth leave the Trump administration before 2027?",
@@ -229,14 +237,6 @@
    "opened": "2026-12-03T03:42:45"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will a GPU compute futures contract trade on a US exchange by June 30, 2027?",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 20.0,
-   "opened": "2026-12-03T03:26:04"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Avengers: Doomsday be the top grossing movie of 2026?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will a GPU compute futures contract trade on a US exchange by June 30, 2027?",
+   "side": "Y",
+   "entry_price": 0.68,
+   "exit_price": 0.68,
+   "pnl": 0.0,
+   "closed": "2026-12-04T03:30:30",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $11.50?",
@@ -722,16 +732,6 @@
    "exit_price": 0.7,
    "pnl": 0.0,
    "closed": "2026-12-02T05:05:46",
-   "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
-   "side": "Y",
-   "entry_price": 0.68,
-   "exit_price": 0.58,
-   "pnl": -2.9412,
-   "closed": "2026-12-02T04:48:50",
    "motivo": "uscita a tempo 72h"
   }
  ]
