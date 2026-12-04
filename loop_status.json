@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T21:07:01",
+ "generated_at": "2026-12-04T21:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 366,
-   "aperti": 14,
+   "aperti": 15,
    "pnl": 91.52,
    "rend_medio_pct": 1.25,
    "t": 0.24,
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Spread: Liberty (-13.5)",
+   "side": "N",
+   "entry_price": 0.54,
+   "importo": 20.0,
+   "opened": "2026-12-04T21:14:11"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
