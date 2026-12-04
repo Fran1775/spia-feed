@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T04:07:01",
+ "generated_at": "2026-12-04T04:37:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 103,
+   "chiusi": 104,
    "aperti": 15,
-   "pnl": -27.09,
-   "rend_medio_pct": -1.31,
-   "t": -0.17,
-   "rend40_pct": 0.45,
-   "t40": 0.04
+   "pnl": -7.91,
+   "rend_medio_pct": -0.38,
+   "t": -0.05,
+   "rend40_pct": 5.32,
+   "t40": 0.48
   },
   {
    "id": "a042d572b3",
@@ -74,16 +74,40 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 356,
+   "chiusi": 358,
    "aperti": 15,
-   "pnl": 130.15,
-   "rend_medio_pct": 1.83,
-   "t": 0.33,
-   "rend40_pct": -0.99,
-   "t40": -0.13
+   "pnl": 110.57,
+   "rend_medio_pct": 1.54,
+   "t": 0.28,
+   "rend40_pct": -3.67,
+   "t40": -0.46
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will TIME’s 2026 Person of the Year fall under Iran / Middle East?",
+   "side": "Y",
+   "entry_price": 0.16,
+   "importo": 20.0,
+   "opened": "2026-12-04T04:20:14"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Netanyahu out by December 13, 2026?",
+   "side": "N",
+   "entry_price": 0.35,
+   "importo": 20.0,
+   "opened": "2026-12-04T04:20:14"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will TIME’s 2026 Person of the Year fall under Tech / AI / Space?",
+   "side": "N",
+   "entry_price": 0.91,
+   "importo": 20.0,
+   "opened": "2026-12-04T04:20:14"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Jensen Huang be the #1 searched person on Google this year?",
@@ -125,14 +149,6 @@
    "opened": "2026-12-04T02:08:26"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Chiefs vs. Rams",
-   "side": "Y",
-   "entry_price": 0.51,
-   "importo": 20.0,
-   "opened": "2026-12-03T23:38:18"
-  },
-  {
    "rule_id": "a042d572b3",
    "market_nome": "Will Manchester United be relegated from the 2026-27 Premier League?",
    "side": "N",
@@ -155,14 +171,6 @@
    "entry_price": 0.787,
    "importo": 20.0,
    "opened": "2026-12-03T20:52:54"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Chiefs vs. Rams",
-   "side": "N",
-   "entry_price": 0.48,
-   "importo": 20.0,
-   "opened": "2026-12-03T18:04:02"
   },
   {
    "rule_id": "a042d572b3",
@@ -227,14 +235,6 @@
    "entry_price": 0.68,
    "importo": 20.0,
    "opened": "2026-12-03T05:06:01"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Roy Cooper be TIME Person of the Year 2026?",
-   "side": "N",
-   "entry_price": 0.88,
-   "importo": 20.0,
-   "opened": "2026-12-03T04:16:08"
   },
   {
    "rule_id": "84fb9952fb",
@@ -334,6 +334,36 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Roy Cooper be TIME Person of the Year 2026?",
+   "side": "N",
+   "entry_price": 0.88,
+   "exit_price": 0.88,
+   "pnl": 0.0,
+   "closed": "2026-12-04T04:20:13",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Chiefs vs. Rams",
+   "side": "N",
+   "entry_price": 0.48,
+   "exit_price": 0.01,
+   "pnl": -19.5833,
+   "closed": "2026-12-04T04:20:13",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Chiefs vs. Rams",
+   "side": "Y",
+   "entry_price": 0.51,
+   "exit_price": 0.999,
+   "pnl": 19.1765,
+   "closed": "2026-12-04T04:20:13",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Chiefs vs. Rams: O/U 44.5",
@@ -702,36 +732,6 @@
    "exit_price": 0.7,
    "pnl": -0.5555,
    "closed": "2026-12-02T14:31:52",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Timberwolves vs. Trail Blazers",
-   "side": "Y",
-   "entry_price": 0.4,
-   "exit_price": 0.99,
-   "pnl": 29.5,
-   "closed": "2026-12-02T06:31:48",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B200 rental price in January 2027 be above $9.50?",
-   "side": "N",
-   "entry_price": 0.54,
-   "exit_price": 0.57,
-   "pnl": 1.1111,
-   "closed": "2026-12-02T06:14:43",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B300 rental price in February 2027 be above $12.00?",
-   "side": "N",
-   "entry_price": 0.69,
-   "exit_price": 0.65,
-   "pnl": -1.1594,
-   "closed": "2026-12-02T05:22:52",
    "motivo": "uscita a tempo 24h"
   }
  ]
