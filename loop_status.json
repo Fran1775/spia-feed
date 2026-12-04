@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:07:01",
+ "generated_at": "2026-12-04T14:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 107,
+   "chiusi": 108,
    "aperti": 15,
-   "pnl": -9.77,
-   "rend_medio_pct": -0.46,
-   "t": -0.06,
-   "rend40_pct": 6.03,
-   "t40": 0.56
+   "pnl": 10.23,
+   "rend_medio_pct": 0.47,
+   "t": 0.06,
+   "rend40_pct": 5.08,
+   "t40": 0.48
   },
   {
    "id": "a042d572b3",
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Wake Forest vs. Miami (FL)",
+   "side": "Y",
+   "entry_price": 0.42,
+   "importo": 20.0,
+   "opened": "2026-12-04T14:31:48"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the RSA-2048 challenge number be factored by December 31, 2028?",
@@ -317,14 +325,6 @@
    "opened": "2026-12-01T22:06:46"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "AI bubble burst in 2026?",
-   "side": "Y",
-   "entry_price": 0.109,
-   "importo": 20.0,
-   "opened": "2026-12-01T14:30:34"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "AI bubble burst in 2026?",
+   "side": "Y",
+   "entry_price": 0.109,
+   "exit_price": 0.218,
+   "pnl": 20.0,
+   "closed": "2026-12-04T14:31:46",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H100 rental price in June 2027 be above $3.80?",
@@ -723,16 +733,6 @@
    "pnl": 0.2703,
    "closed": "2026-12-02T20:28:51",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Javokhir Sindarov win the 2026 World Chess Championship?",
-   "side": "Y",
-   "entry_price": 0.89,
-   "exit_price": 0.95,
-   "pnl": 1.3483,
-   "closed": "2026-12-02T20:28:50",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
