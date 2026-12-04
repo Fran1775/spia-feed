@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T08:07:01",
+ "generated_at": "2026-12-04T08:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 361,
-   "aperti": 14,
+   "aperti": 15,
    "pnl": 103.73,
    "rend_medio_pct": 1.44,
    "t": 0.27,
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Netanyahu out by December 20, 2026?",
+   "side": "N",
+   "entry_price": 0.32,
+   "importo": 20.0,
+   "opened": "2026-12-04T08:08:29"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Predict.fun launch a token by December 31, 2026?",
