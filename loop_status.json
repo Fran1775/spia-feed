@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T05:37:01",
+ "generated_at": "2026-12-04T06:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 105,
+   "chiusi": 106,
    "aperti": 15,
-   "pnl": -10.26,
-   "rend_medio_pct": -0.49,
-   "t": -0.06,
-   "rend40_pct": 7.53,
-   "t40": 0.69
+   "pnl": -8.39,
+   "rend_medio_pct": -0.4,
+   "t": -0.05,
+   "rend40_pct": 7.73,
+   "t40": 0.71
   },
   {
    "id": "a042d572b3",
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 359,
-   "aperti": 14,
+   "aperti": 15,
    "pnl": 105.83,
    "rend_medio_pct": 1.47,
    "t": 0.27,
@@ -84,6 +84,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $3.00?",
+   "side": "Y",
+   "entry_price": 0.52,
+   "importo": 20.0,
+   "opened": "2026-12-04T05:59:24"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Manchester United be relegated from the 2026-27 Premier League?",
+   "side": "Y",
+   "entry_price": 0.21,
+   "importo": 20.0,
+   "opened": "2026-12-04T05:42:53"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $3.00?",
@@ -309,14 +325,6 @@
    "opened": "2026-12-01T10:42:15"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn B300 rental price in February 2027 be above $12.00?",
-   "side": "Y",
-   "entry_price": 0.32,
-   "importo": 20.0,
-   "opened": "2026-12-01T05:30:28"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -326,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn B300 rental price in February 2027 be above $12.00?",
+   "side": "Y",
+   "entry_price": 0.32,
+   "exit_price": 0.35,
+   "pnl": 1.875,
+   "closed": "2026-12-04T05:42:52",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will 4 Jensen Huang affairs be reported by December 31?",
@@ -714,16 +732,6 @@
    "exit_price": 0.225,
    "pnl": 3.3161,
    "closed": "2026-12-02T17:55:02",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Another NVIDIA board member announced resignation or removal by December 15, 2026?",
-   "side": "N",
-   "entry_price": 0.86,
-   "exit_price": 0.87,
-   "pnl": 0.2325,
-   "closed": "2026-12-02T17:21:02",
    "motivo": "uscita a tempo 24h"
   }
  ]
