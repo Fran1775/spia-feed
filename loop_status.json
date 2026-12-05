@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T04:07:01",
+ "generated_at": "2026-12-05T04:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 371,
-   "aperti": 15,
-   "pnl": 108.63,
-   "rend_medio_pct": 1.46,
-   "t": 0.28,
-   "rend40_pct": -3.83,
-   "t40": -0.56
+   "chiusi": 374,
+   "aperti": 12,
+   "pnl": 106.51,
+   "rend_medio_pct": 1.42,
+   "t": 0.27,
+   "rend40_pct": -4.08,
+   "t40": -0.61
   }
  ],
  "aperte": [
@@ -237,30 +237,6 @@
    "opened": "2026-12-04T04:20:14"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Netanyahu out by December 13, 2026?",
-   "side": "N",
-   "entry_price": 0.35,
-   "importo": 20.0,
-   "opened": "2026-12-04T04:20:14"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will TIME’s 2026 Person of the Year fall under Tech / AI / Space?",
-   "side": "N",
-   "entry_price": 0.91,
-   "importo": 20.0,
-   "opened": "2026-12-04T04:20:14"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Jensen Huang be the #1 searched person on Google this year?",
-   "side": "N",
-   "entry_price": 0.89,
-   "importo": 20.0,
-   "opened": "2026-12-04T04:03:38"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Pete Hegseth leave the Trump administration before 2027?",
    "side": "Y",
@@ -334,6 +310,36 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Netanyahu out by December 13, 2026?",
+   "side": "N",
+   "entry_price": 0.35,
+   "exit_price": 0.34,
+   "pnl": -0.5714,
+   "closed": "2026-12-05T04:25:26",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will TIME’s 2026 Person of the Year fall under Tech / AI / Space?",
+   "side": "N",
+   "entry_price": 0.91,
+   "exit_price": 0.86,
+   "pnl": -1.0989,
+   "closed": "2026-12-05T04:25:26",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Jensen Huang be the #1 searched person on Google this year?",
+   "side": "N",
+   "entry_price": 0.89,
+   "exit_price": 0.87,
+   "pnl": -0.4494,
+   "closed": "2026-12-05T04:08:41",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Vesna Spasojević Brkić be the next Prime Minister of Serbia?",
@@ -702,36 +708,6 @@
    "exit_price": 0.163,
    "pnl": -1.4773,
    "closed": "2026-12-03T06:32:37",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H100 rental price in March 2027 be above $3.40?",
-   "side": "Y",
-   "entry_price": 0.32,
-   "exit_price": 0.29,
-   "pnl": -1.875,
-   "closed": "2026-12-03T06:32:36",
-   "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $7.00?",
-   "side": "N",
-   "entry_price": 0.65,
-   "exit_price": 0.64,
-   "pnl": -0.3077,
-   "closed": "2026-12-03T06:15:22",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the RSA-2048 challenge number be factored by December 31, 2028?",
-   "side": "N",
-   "entry_price": 0.75,
-   "exit_price": 0.74,
-   "pnl": -0.2666,
-   "closed": "2026-12-03T05:23:07",
    "motivo": "uscita a tempo 24h"
   }
  ]
