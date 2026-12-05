@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T02:37:01",
+ "generated_at": "2026-12-05T03:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 368,
+   "chiusi": 369,
    "aperti": 15,
-   "pnl": 90.25,
-   "rend_medio_pct": 1.23,
-   "t": 0.23,
-   "rend40_pct": -5.89,
-   "t40": -0.9
+   "pnl": 107.29,
+   "rend_medio_pct": 1.45,
+   "t": 0.28,
+   "rend40_pct": -3.79,
+   "t40": -0.55
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Sanja Fric be the next Prime Minister of Serbia?",
+   "side": "N",
+   "entry_price": 0.784,
+   "importo": 20.0,
+   "opened": "2026-12-05T02:46:41"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Spread: Bengals (-6.5)",
@@ -107,14 +115,6 @@
    "entry_price": 0.43,
    "importo": 20.0,
    "opened": "2026-12-04T22:20:22"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Spread: Liberty (-13.5)",
-   "side": "N",
-   "entry_price": 0.54,
-   "importo": 20.0,
-   "opened": "2026-12-04T21:14:11"
   },
   {
    "rule_id": "a042d572b3",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Spread: Liberty (-13.5)",
+   "side": "N",
+   "entry_price": 0.54,
+   "exit_price": 1.0,
+   "pnl": 17.037,
+   "closed": "2026-12-05T02:46:40",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Pete Hegseth leave the Trump administration before 2027?",
@@ -723,16 +733,6 @@
    "pnl": 24.4,
    "closed": "2026-12-03T03:42:45",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?",
-   "side": "Y",
-   "entry_price": 0.37,
-   "exit_price": 0.35,
-   "pnl": -1.0811,
-   "closed": "2026-12-03T03:26:03",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
