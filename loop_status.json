@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T02:07:02",
+ "generated_at": "2026-12-05T02:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 367,
+   "chiusi": 368,
    "aperti": 15,
-   "pnl": 90.93,
-   "rend_medio_pct": 1.24,
+   "pnl": 90.25,
+   "rend_medio_pct": 1.23,
    "t": 0.23,
-   "rend40_pct": -6.25,
-   "t40": -0.96
+   "rend40_pct": -5.89,
+   "t40": -0.9
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Spread: Bengals (-6.5)",
+   "side": "N",
+   "entry_price": 0.45,
+   "importo": 20.0,
+   "opened": "2026-12-05T02:13:11"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Spread: Toledo (-7.5)",
@@ -253,14 +261,6 @@
    "opened": "2026-12-04T02:57:41"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Pete Hegseth leave the Trump administration before 2027?",
-   "side": "N",
-   "entry_price": 0.89,
-   "importo": 20.0,
-   "opened": "2026-12-04T02:08:26"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Pete Hegseth leave the Trump administration before 2027?",
+   "side": "N",
+   "entry_price": 0.89,
+   "exit_price": 0.86,
+   "pnl": -0.6742,
+   "closed": "2026-12-05T02:13:09",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the RSA-2048 challenge number be factored by December 31, 2027?",
@@ -723,16 +733,6 @@
    "pnl": -1.0811,
    "closed": "2026-12-03T03:26:03",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Nuggets vs. 76ers",
-   "side": "Y",
-   "entry_price": 0.71,
-   "exit_price": 0.002,
-   "pnl": -19.9437,
-   "closed": "2026-12-03T02:02:40",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
