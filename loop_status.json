@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T03:37:02",
+ "generated_at": "2026-12-05T04:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 370,
+   "chiusi": 371,
    "aperti": 15,
-   "pnl": 107.9,
+   "pnl": 108.63,
    "rend_medio_pct": 1.46,
    "t": 0.28,
-   "rend40_pct": -3.5,
-   "t40": -0.51
+   "rend40_pct": -3.83,
+   "t40": -0.56
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Jensen Huang announced resignation or removal again by June 30, 2027?",
+   "side": "N",
+   "entry_price": 0.56,
+   "importo": 20.0,
+   "opened": "2026-12-05T03:52:20"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Li Qiang be the next General Secretary of the Chinese Communist Party?",
@@ -253,14 +261,6 @@
    "opened": "2026-12-04T04:03:38"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Vesna Spasojević Brkić be the next Prime Minister of Serbia?",
-   "side": "Y",
-   "entry_price": 0.166,
-   "importo": 20.0,
-   "opened": "2026-12-04T03:46:58"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Pete Hegseth leave the Trump administration before 2027?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Vesna Spasojević Brkić be the next Prime Minister of Serbia?",
+   "side": "Y",
+   "entry_price": 0.166,
+   "exit_price": 0.172,
+   "pnl": 0.7229,
+   "closed": "2026-12-05T03:52:18",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?",
@@ -723,16 +733,6 @@
    "pnl": -0.2666,
    "closed": "2026-12-03T05:23:07",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Gukesh Dommaraju win the 2026 World Chess Championship?",
-   "side": "Y",
-   "entry_price": 0.13,
-   "exit_price": 0.053,
-   "pnl": -11.8462,
-   "closed": "2026-12-03T05:05:59",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
