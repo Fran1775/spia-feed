@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T05:37:01",
+ "generated_at": "2026-12-05T06:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 374,
-   "aperti": 15,
+   "chiusi": 375,
+   "aperti": 14,
    "pnl": 106.51,
    "rend_medio_pct": 1.42,
    "t": 0.27,
-   "rend40_pct": -4.08,
-   "t40": -0.61
+   "rend40_pct": -3.95,
+   "t40": -0.59
   }
  ],
  "aperte": [
@@ -245,14 +245,6 @@
    "opened": "2026-12-04T06:46:22"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $3.00?",
-   "side": "Y",
-   "entry_price": 0.52,
-   "importo": 20.0,
-   "opened": "2026-12-04T05:59:24"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Manchester United be relegated from the 2026-27 Premier League?",
    "side": "Y",
@@ -334,6 +326,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $3.00?",
+   "side": "Y",
+   "entry_price": 0.52,
+   "exit_price": 0.52,
+   "pnl": 0.0,
+   "closed": "2026-12-05T06:04:53",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
@@ -722,16 +724,6 @@
    "exit_price": 0.13,
    "pnl": -3.75,
    "closed": "2026-12-03T18:04:01",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Elon Musk post 340-359 tweets from November 27 to December 4, 2026?",
-   "side": "N",
-   "entry_price": 0.728,
-   "exit_price": 0.652,
-   "pnl": -2.0879,
-   "closed": "2026-12-03T17:30:40",
    "motivo": "uscita a tempo 24h"
   }
  ]
