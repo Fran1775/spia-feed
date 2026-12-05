@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T03:07:01",
+ "generated_at": "2026-12-05T03:37:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 109,
+   "chiusi": 110,
    "aperti": 15,
-   "pnl": 9.05,
-   "rend_medio_pct": 0.42,
+   "pnl": 7.43,
+   "rend_medio_pct": 0.34,
    "t": 0.05,
-   "rend40_pct": 1.54,
-   "t40": 0.15
+   "rend40_pct": -1.97,
+   "t40": -0.21
   },
   {
    "id": "a042d572b3",
@@ -74,16 +74,32 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 369,
+   "chiusi": 370,
    "aperti": 15,
-   "pnl": 107.29,
-   "rend_medio_pct": 1.45,
+   "pnl": 107.9,
+   "rend_medio_pct": 1.46,
    "t": 0.28,
-   "rend40_pct": -3.79,
-   "t40": -0.55
+   "rend40_pct": -3.5,
+   "t40": -0.51
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Li Qiang be the next General Secretary of the Chinese Communist Party?",
+   "side": "Y",
+   "entry_price": 0.111,
+   "importo": 20.0,
+   "opened": "2026-12-05T03:36:01"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Li Qiang be the next General Secretary of the Chinese Communist Party?",
+   "side": "Y",
+   "entry_price": 0.111,
+   "importo": 20.0,
+   "opened": "2026-12-05T03:36:01"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Sanja Fric be the next Prime Minister of Serbia?",
@@ -245,14 +261,6 @@
    "opened": "2026-12-04T03:46:58"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H200 rental price in February 2027 be above $7.00?",
-   "side": "N",
-   "entry_price": 0.65,
-   "importo": 20.0,
-   "opened": "2026-12-04T03:30:32"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Pete Hegseth leave the Trump administration before 2027?",
    "side": "Y",
@@ -317,14 +325,6 @@
    "opened": "2026-12-02T04:48:52"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?",
-   "side": "Y",
-   "entry_price": 0.37,
-   "importo": 20.0,
-   "opened": "2026-12-02T03:24:28"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -334,6 +334,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?",
+   "side": "Y",
+   "entry_price": 0.37,
+   "exit_price": 0.34,
+   "pnl": -1.6216,
+   "closed": "2026-12-05T03:35:59",
+   "motivo": "uscita a tempo 72h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H200 rental price in February 2027 be above $7.00?",
+   "side": "N",
+   "entry_price": 0.65,
+   "exit_price": 0.67,
+   "pnl": 0.6154,
+   "closed": "2026-12-05T03:35:59",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Spread: Liberty (-13.5)",
@@ -713,26 +733,6 @@
    "pnl": -11.8462,
    "closed": "2026-12-03T05:05:59",
    "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will James Talarico be TIME Person of the Year 2026?",
-   "side": "Y",
-   "entry_price": 0.257,
-   "exit_price": 0.23,
-   "pnl": -2.1012,
-   "closed": "2026-12-03T04:16:07",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Lightning vs. Canadiens",
-   "side": "Y",
-   "entry_price": 0.45,
-   "exit_price": 0.999,
-   "pnl": 24.4,
-   "closed": "2026-12-03T03:42:45",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
