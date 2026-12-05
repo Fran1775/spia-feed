@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T22:07:01",
+ "generated_at": "2026-12-05T22:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 386,
-   "aperti": 13,
+   "aperti": 15,
    "pnl": 65.06,
    "rend_medio_pct": 0.84,
    "t": 0.17,
@@ -84,6 +84,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Vitality Win the PGL Major Singapore 2026?",
+   "side": "N",
+   "entry_price": 0.7,
+   "importo": 20.0,
+   "opened": "2026-12-05T22:16:35"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Satoshi move any Bitcoin by December 31, 2027?",
+   "side": "Y",
+   "entry_price": 0.58,
+   "importo": 20.0,
+   "opened": "2026-12-05T22:16:34"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Bitcoin quantum-resistant upgrade activated by March 31, 2027?",
