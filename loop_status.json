@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T17:37:01",
+ "generated_at": "2026-12-05T18:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 378,
+   "chiusi": 379,
    "aperti": 15,
-   "pnl": 101.42,
-   "rend_medio_pct": 1.34,
-   "t": 0.26,
-   "rend40_pct": -1.94,
-   "t40": -0.36
+   "pnl": 103.8,
+   "rend_medio_pct": 1.37,
+   "t": 0.27,
+   "rend40_pct": -1.51,
+   "t40": -0.28
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "UFC Fight Night: Israel Adesanya vs. Roman Kopylov (Middleweight, Main Card)",
+   "side": "Y",
+   "entry_price": 0.59,
+   "importo": 20.0,
+   "opened": "2026-12-05T17:48:07"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Villarreal CF win on 2026-12-05?",
@@ -229,14 +237,6 @@
    "opened": "2026-12-04T19:01:09"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Wake Forest vs. Miami (FL)",
-   "side": "Y",
-   "entry_price": 0.42,
-   "importo": 20.0,
-   "opened": "2026-12-04T17:37:00"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Wake Forest vs. Miami (FL)",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Wake Forest vs. Miami (FL)",
+   "side": "Y",
+   "entry_price": 0.42,
+   "exit_price": 0.47,
+   "pnl": 2.3809,
+   "closed": "2026-12-05T17:48:06",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Jensen Huang announced resignation or removal again by December 31, 2026?",
@@ -721,16 +731,6 @@
    "entry_price": 0.2,
    "exit_price": 0.212,
    "pnl": 1.2,
-   "closed": "2026-12-03T20:52:54",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will NVIDIA (NVDA) get a credit rating downgrade before 2028?",
-   "side": "Y",
-   "entry_price": 0.54,
-   "exit_price": 0.52,
-   "pnl": -0.7408,
    "closed": "2026-12-03T20:52:54",
    "motivo": "uscita a tempo 24h"
   }
