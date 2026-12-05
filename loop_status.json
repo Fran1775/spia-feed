@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T20:37:01",
+ "generated_at": "2026-12-05T21:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 113,
+   "chiusi": 115,
    "aperti": 15,
-   "pnl": 2.61,
-   "rend_medio_pct": 0.12,
-   "t": 0.02,
-   "rend40_pct": -4.41,
-   "t40": -0.52
+   "pnl": 10.46,
+   "rend_medio_pct": 0.45,
+   "t": 0.06,
+   "rend40_pct": -4.67,
+   "t40": -0.55
   },
   {
    "id": "a042d572b3",
@@ -74,16 +74,40 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 381,
+   "chiusi": 382,
    "aperti": 15,
-   "pnl": 125.19,
-   "rend_medio_pct": 1.64,
-   "t": 0.32,
-   "rend40_pct": -1.62,
-   "t40": -0.31
+   "pnl": 105.42,
+   "rend_medio_pct": 1.38,
+   "t": 0.27,
+   "rend40_pct": -4.06,
+   "t40": -0.7
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Bitcoin quantum-resistant upgrade activated by June 30, 2027?",
+   "side": "Y",
+   "entry_price": 0.19,
+   "importo": 20.0,
+   "opened": "2026-12-05T20:52:50"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin quantum-resistant upgrade activated by June 30, 2027?",
+   "side": "N",
+   "entry_price": 0.82,
+   "importo": 20.0,
+   "opened": "2026-12-05T20:52:50"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Spread: Bengals (-6.5)",
+   "side": "Y",
+   "entry_price": 0.56,
+   "importo": 20.0,
+   "opened": "2026-12-05T20:52:50"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "UFC Fight Night: Israel Adesanya vs. Roman Kopylov (Middleweight, Main Card)",
@@ -230,30 +254,6 @@
   },
   {
    "rule_id": "84fb9952fb",
-   "market_nome": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
-   "side": "Y",
-   "entry_price": 0.43,
-   "importo": 20.0,
-   "opened": "2026-12-04T22:20:22"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
-   "side": "Y",
-   "entry_price": 0.43,
-   "importo": 20.0,
-   "opened": "2026-12-04T20:57:43"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Wake Forest vs. Miami (FL)",
-   "side": "Y",
-   "entry_price": 0.42,
-   "importo": 20.0,
-   "opened": "2026-12-04T14:31:48"
-  },
-  {
-   "rule_id": "84fb9952fb",
    "market_nome": "Will the RSA-2048 challenge number be factored by December 31, 2028?",
    "side": "Y",
    "entry_price": 0.24,
@@ -334,6 +334,36 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Wake Forest vs. Miami (FL)",
+   "side": "Y",
+   "entry_price": 0.42,
+   "exit_price": 1.0,
+   "pnl": 27.619,
+   "closed": "2026-12-05T20:52:49",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+   "side": "Y",
+   "entry_price": 0.43,
+   "exit_price": 0.005,
+   "pnl": -19.7674,
+   "closed": "2026-12-05T20:52:49",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+   "side": "Y",
+   "entry_price": 0.43,
+   "exit_price": 0.005,
+   "pnl": -19.7674,
+   "closed": "2026-12-05T20:52:49",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
@@ -702,36 +732,6 @@
    "exit_price": 0.15,
    "pnl": -1.25,
    "closed": "2026-12-04T03:46:56",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will a GPU compute futures contract trade on a US exchange by June 30, 2027?",
-   "side": "Y",
-   "entry_price": 0.68,
-   "exit_price": 0.68,
-   "pnl": 0.0,
-   "closed": "2026-12-04T03:30:30",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $11.50?",
-   "side": "Y",
-   "entry_price": 0.41,
-   "exit_price": 0.42,
-   "pnl": 0.4878,
-   "closed": "2026-12-04T02:57:38",
-   "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
-   "side": "Y",
-   "entry_price": 0.81,
-   "exit_price": 0.78,
-   "pnl": -0.7407,
-   "closed": "2026-12-04T02:08:24",
    "motivo": "uscita a tempo 24h"
   }
  ]
