@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T06:37:01",
+ "generated_at": "2026-12-05T07:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 375,
+   "chiusi": 376,
    "aperti": 14,
-   "pnl": 106.51,
-   "rend_medio_pct": 1.42,
-   "t": 0.27,
-   "rend40_pct": -3.95,
-   "t40": -0.59
+   "pnl": 111.49,
+   "rend_medio_pct": 1.48,
+   "t": 0.29,
+   "rend40_pct": -5.64,
+   "t40": -0.89
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will FC Barcelona win on 2026-12-05?",
+   "side": "N",
+   "entry_price": 0.17,
+   "importo": 20.0,
+   "opened": "2026-12-05T06:54:25"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will FUT Win the PGL Major Singapore 2026?",
@@ -237,14 +245,6 @@
    "opened": "2026-12-04T08:08:29"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Predict.fun launch a token by December 31, 2026?",
-   "side": "N",
-   "entry_price": 0.373,
-   "importo": 20.0,
-   "opened": "2026-12-04T06:46:22"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Manchester United be relegated from the 2026-27 Premier League?",
    "side": "Y",
@@ -326,6 +326,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Predict.fun launch a token by December 31, 2026?",
+   "side": "N",
+   "entry_price": 0.373,
+   "exit_price": 0.466,
+   "pnl": 4.9866,
+   "closed": "2026-12-05T06:54:24",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $3.00?",
@@ -713,16 +723,6 @@
    "entry_price": 0.881,
    "exit_price": 0.954,
    "pnl": 1.6572,
-   "closed": "2026-12-03T18:04:01",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Adam Hamilton be TIME Person of the Year 2026?",
-   "side": "Y",
-   "entry_price": 0.16,
-   "exit_price": 0.13,
-   "pnl": -3.75,
    "closed": "2026-12-03T18:04:01",
    "motivo": "uscita a tempo 24h"
   }
