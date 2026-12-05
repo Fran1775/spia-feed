@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T20:07:01",
+ "generated_at": "2026-12-05T20:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 112,
+   "chiusi": 113,
    "aperti": 15,
-   "pnl": 3.53,
-   "rend_medio_pct": 0.16,
+   "pnl": 2.61,
+   "rend_medio_pct": 0.12,
    "t": 0.02,
-   "rend40_pct": -2.73,
-   "t40": -0.31
+   "rend40_pct": -4.41,
+   "t40": -0.52
   },
   {
    "id": "a042d572b3",
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "UFC Fight Night: Israel Adesanya vs. Roman Kopylov (Middleweight, Main Card)",
+   "side": "Y",
+   "entry_price": 0.61,
+   "importo": 20.0,
+   "opened": "2026-12-05T20:35:55"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will SSC Napoli win on 2026-12-05?",
@@ -317,14 +325,6 @@
    "opened": "2026-12-03T00:55:06"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
-   "side": "Y",
-   "entry_price": 0.65,
-   "importo": 20.0,
-   "opened": "2026-12-02T20:28:52"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+   "side": "Y",
+   "entry_price": 0.65,
+   "exit_price": 0.62,
+   "pnl": -0.9231,
+   "closed": "2026-12-05T20:35:54",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Villarreal CF win on 2026-12-05?",
@@ -723,16 +733,6 @@
    "pnl": -0.7407,
    "closed": "2026-12-04T02:08:24",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Next Israeli government formed by December 31, 2026?",
-   "side": "Y",
-   "entry_price": 0.75,
-   "exit_price": 0.86,
-   "pnl": 2.9334,
-   "closed": "2026-12-03T23:38:17",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
