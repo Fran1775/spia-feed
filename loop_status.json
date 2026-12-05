@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T04:37:01",
+ "generated_at": "2026-12-05T05:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 110,
+   "chiusi": 111,
    "aperti": 15,
-   "pnl": 7.43,
-   "rend_medio_pct": 0.34,
-   "t": 0.05,
-   "rend40_pct": -1.97,
-   "t40": -0.21
+   "pnl": 7.03,
+   "rend_medio_pct": 0.32,
+   "t": 0.04,
+   "rend40_pct": -4.73,
+   "t40": -0.53
   },
   {
    "id": "a042d572b3",
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
+   "side": "Y",
+   "entry_price": 0.79,
+   "importo": 20.0,
+   "opened": "2026-12-05T04:58:26"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Jensen Huang announced resignation or removal again by June 30, 2027?",
@@ -293,14 +301,6 @@
    "opened": "2026-12-02T05:05:48"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
-   "side": "Y",
-   "entry_price": 0.5,
-   "importo": 20.0,
-   "opened": "2026-12-02T04:48:52"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -310,6 +310,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
+   "side": "Y",
+   "entry_price": 0.5,
+   "exit_price": 0.49,
+   "pnl": -0.4,
+   "closed": "2026-12-05T04:58:24",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Netanyahu out by December 13, 2026?",
@@ -698,16 +708,6 @@
    "exit_price": 0.813,
    "pnl": 1.973,
    "closed": "2026-12-03T16:06:18",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will TIME’s 2026 Person of the Year fall under Iran / Middle East?",
-   "side": "Y",
-   "entry_price": 0.176,
-   "exit_price": 0.163,
-   "pnl": -1.4773,
-   "closed": "2026-12-03T06:32:37",
    "motivo": "uscita a tempo 24h"
   }
  ]
