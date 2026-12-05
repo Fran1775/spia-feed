@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T07:07:01",
+ "generated_at": "2026-12-05T07:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 376,
-   "aperti": 14,
+   "aperti": 15,
    "pnl": 111.49,
    "rend_medio_pct": 1.48,
    "t": 0.29,
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the US federal government take a stake in NVIDIA Corporation?",
+   "side": "Y",
+   "entry_price": 0.117,
+   "importo": 20.0,
+   "opened": "2026-12-05T07:10:54"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will FC Barcelona win on 2026-12-05?",
