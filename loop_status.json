@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T21:37:01",
+ "generated_at": "2026-12-05T22:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 115,
+   "chiusi": 116,
    "aperti": 15,
-   "pnl": 10.46,
-   "rend_medio_pct": 0.45,
-   "t": 0.06,
-   "rend40_pct": -4.67,
-   "t40": -0.55
+   "pnl": -9.51,
+   "rend_medio_pct": -0.41,
+   "t": -0.06,
+   "rend40_pct": -8.4,
+   "t40": -0.97
   },
   {
    "id": "a042d572b3",
@@ -74,16 +74,32 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 383,
-   "aperti": 15,
-   "pnl": 124.64,
-   "rend_medio_pct": 1.63,
-   "t": 0.32,
-   "rend40_pct": -1.62,
-   "t40": -0.26
+   "chiusi": 386,
+   "aperti": 13,
+   "pnl": 65.06,
+   "rend_medio_pct": 0.84,
+   "t": 0.17,
+   "rend40_pct": -8.87,
+   "t40": -1.19
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin quantum-resistant upgrade activated by March 31, 2027?",
+   "side": "N",
+   "entry_price": 0.838,
+   "importo": 20.0,
+   "opened": "2026-12-05T21:43:03"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Jensen Huang announced resignation or removal again by December 31, 2026?",
+   "side": "Y",
+   "entry_price": 0.168,
+   "importo": 20.0,
+   "opened": "2026-12-05T21:43:02"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Spread: Indiana (-13.5)",
@@ -117,36 +133,12 @@
    "opened": "2026-12-05T20:52:50"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "UFC Fight Night: Israel Adesanya vs. Roman Kopylov (Middleweight, Main Card)",
-   "side": "Y",
-   "entry_price": 0.61,
-   "importo": 20.0,
-   "opened": "2026-12-05T20:35:55"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will SSC Napoli win on 2026-12-05?",
-   "side": "Y",
-   "entry_price": 0.74,
-   "importo": 20.0,
-   "opened": "2026-12-05T19:29:01"
-  },
-  {
    "rule_id": "a042d572b3",
    "market_nome": "Will Bitcoin dip to $40,000 November 30-December 6?",
    "side": "N",
    "entry_price": 0.609,
    "importo": 20.0,
    "opened": "2026-12-05T19:12:11"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "UFC Fight Night: Israel Adesanya vs. Roman Kopylov (Middleweight, Main Card)",
-   "side": "Y",
-   "entry_price": 0.59,
-   "importo": 20.0,
-   "opened": "2026-12-05T17:48:07"
   },
   {
    "rule_id": "a042d572b3",
@@ -163,14 +155,6 @@
    "entry_price": 0.117,
    "importo": 20.0,
    "opened": "2026-12-05T07:10:54"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will FC Barcelona win on 2026-12-05?",
-   "side": "N",
-   "entry_price": 0.17,
-   "importo": 20.0,
-   "opened": "2026-12-05T06:54:25"
   },
   {
    "rule_id": "a042d572b3",
@@ -334,6 +318,46 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will FC Barcelona win on 2026-12-05?",
+   "side": "N",
+   "entry_price": 0.17,
+   "exit_price": 0.001,
+   "pnl": -19.8824,
+   "closed": "2026-12-05T21:43:02",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "UFC Fight Night: Israel Adesanya vs. Roman Kopylov (Middleweight, Main Card)",
+   "side": "Y",
+   "entry_price": 0.59,
+   "exit_price": 0.001,
+   "pnl": -19.9661,
+   "closed": "2026-12-05T21:43:02",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will SSC Napoli win on 2026-12-05?",
+   "side": "Y",
+   "entry_price": 0.74,
+   "exit_price": 0.01,
+   "pnl": -19.7297,
+   "closed": "2026-12-05T21:43:02",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "UFC Fight Night: Israel Adesanya vs. Roman Kopylov (Middleweight, Main Card)",
+   "side": "Y",
+   "entry_price": 0.61,
+   "exit_price": 0.001,
+   "pnl": -19.9672,
+   "closed": "2026-12-05T21:43:02",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Spread: Toledo (-7.5)",
@@ -693,46 +717,6 @@
    "pnl": -2.3529,
    "closed": "2026-12-04T05:09:39",
    "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Roy Cooper be TIME Person of the Year 2026?",
-   "side": "N",
-   "entry_price": 0.88,
-   "exit_price": 0.88,
-   "pnl": 0.0,
-   "closed": "2026-12-04T04:20:13",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Chiefs vs. Rams",
-   "side": "N",
-   "entry_price": 0.48,
-   "exit_price": 0.01,
-   "pnl": -19.5833,
-   "closed": "2026-12-04T04:20:13",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Chiefs vs. Rams",
-   "side": "Y",
-   "entry_price": 0.51,
-   "exit_price": 0.999,
-   "pnl": 19.1765,
-   "closed": "2026-12-04T04:20:13",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Chiefs vs. Rams: O/U 44.5",
-   "side": "N",
-   "entry_price": 0.56,
-   "exit_price": 0.991,
-   "pnl": 15.3929,
-   "closed": "2026-12-04T04:03:37",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
