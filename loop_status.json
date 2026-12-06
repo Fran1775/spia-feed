@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T02:37:01",
+ "generated_at": "2026-12-06T03:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 387,
+   "chiusi": 388,
    "aperti": 15,
-   "pnl": 64.62,
-   "rend_medio_pct": 0.83,
-   "t": 0.16,
-   "rend40_pct": -9.13,
-   "t40": -1.22
+   "pnl": 66.33,
+   "rend_medio_pct": 0.85,
+   "t": 0.17,
+   "rend40_pct": -8.45,
+   "t40": -1.13
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Israel x Iran ceasefire continues through December 15?",
+   "side": "N",
+   "entry_price": 0.11,
+   "importo": 20.0,
+   "opened": "2026-12-06T02:49:28"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Spread: 49ers (-6.5)",
@@ -261,14 +269,6 @@
    "opened": "2026-12-05T03:36:01"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Sanja Fric be the next Prime Minister of Serbia?",
-   "side": "N",
-   "entry_price": 0.784,
-   "importo": 20.0,
-   "opened": "2026-12-05T02:46:41"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the RSA-2048 challenge number be factored by December 31, 2028?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Sanja Fric be the next Prime Minister of Serbia?",
+   "side": "N",
+   "entry_price": 0.784,
+   "exit_price": 0.851,
+   "pnl": 1.7092,
+   "closed": "2026-12-06T02:49:27",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Spread: Bengals (-6.5)",
@@ -722,16 +732,6 @@
    "exit_price": 0.59,
    "pnl": -0.3334,
    "closed": "2026-12-04T06:46:22",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
-   "side": "N",
-   "entry_price": 0.34,
-   "exit_price": 0.31,
-   "pnl": -1.7647,
-   "closed": "2026-12-04T06:16:10",
    "motivo": "uscita a tempo 24h"
   }
  ]
