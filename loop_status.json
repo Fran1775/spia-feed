@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T03:37:01",
+ "generated_at": "2026-12-06T04:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,32 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 388,
+   "chiusi": 390,
    "aperti": 15,
-   "pnl": 66.33,
-   "rend_medio_pct": 0.85,
-   "t": 0.17,
-   "rend40_pct": -8.45,
-   "t40": -1.13
+   "pnl": 64.35,
+   "rend_medio_pct": 0.82,
+   "t": 0.16,
+   "rend40_pct": -8.01,
+   "t40": -1.08
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Arsenal FC win on 2026-12-06?",
+   "side": "N",
+   "entry_price": 0.51,
+   "importo": 20.0,
+   "opened": "2026-12-06T03:58:56"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Lakers vs. Thunder",
+   "side": "Y",
+   "entry_price": 0.56,
+   "importo": 20.0,
+   "opened": "2026-12-06T03:41:33"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Israel x Iran ceasefire continues through December 15?",
@@ -245,23 +261,7 @@
    "opened": "2026-12-05T04:58:26"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Jensen Huang announced resignation or removal again by June 30, 2027?",
-   "side": "N",
-   "entry_price": 0.56,
-   "importo": 20.0,
-   "opened": "2026-12-05T03:52:20"
-  },
-  {
    "rule_id": "84fb9952fb",
-   "market_nome": "Will Li Qiang be the next General Secretary of the Chinese Communist Party?",
-   "side": "Y",
-   "entry_price": 0.111,
-   "importo": 20.0,
-   "opened": "2026-12-05T03:36:01"
-  },
-  {
-   "rule_id": "a042d572b3",
    "market_nome": "Will Li Qiang be the next General Secretary of the Chinese Communist Party?",
    "side": "Y",
    "entry_price": 0.111,
@@ -334,6 +334,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Jensen Huang announced resignation or removal again by June 30, 2027?",
+   "side": "N",
+   "entry_price": 0.56,
+   "exit_price": 0.56,
+   "pnl": 0.0,
+   "closed": "2026-12-06T03:58:55",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Li Qiang be the next General Secretary of the Chinese Communist Party?",
+   "side": "Y",
+   "entry_price": 0.111,
+   "exit_price": 0.1,
+   "pnl": -1.982,
+   "closed": "2026-12-06T03:41:32",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Sanja Fric be the next Prime Minister of Serbia?",
@@ -713,26 +733,6 @@
    "pnl": 20.0,
    "closed": "2026-12-04T14:31:46",
    "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H100 rental price in June 2027 be above $3.80?",
-   "side": "Y",
-   "entry_price": 0.29,
-   "exit_price": 0.27,
-   "pnl": -1.3793,
-   "closed": "2026-12-04T10:54:30",
-   "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.10?",
-   "side": "N",
-   "entry_price": 0.6,
-   "exit_price": 0.59,
-   "pnl": -0.3334,
-   "closed": "2026-12-04T06:46:22",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
