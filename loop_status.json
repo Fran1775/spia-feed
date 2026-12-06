@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T08:07:01",
+ "generated_at": "2026-12-06T08:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 395,
-   "aperti": 14,
-   "pnl": 46.78,
-   "rend_medio_pct": 0.59,
+   "chiusi": 396,
+   "aperti": 13,
+   "pnl": 47.71,
+   "rend_medio_pct": 0.6,
    "t": 0.12,
-   "rend40_pct": -8.5,
-   "t40": -1.1
+   "rend40_pct": -10.3,
+   "t40": -1.38
   }
  ],
  "aperte": [
@@ -245,14 +245,6 @@
    "opened": "2026-12-05T19:12:11"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $10.50?",
-   "side": "N",
-   "entry_price": 0.43,
-   "importo": 20.0,
-   "opened": "2026-12-05T08:16:48"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia?",
    "side": "Y",
@@ -326,6 +318,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $10.50?",
+   "side": "N",
+   "entry_price": 0.43,
+   "exit_price": 0.45,
+   "pnl": 0.9302,
+   "closed": "2026-12-06T08:21:47",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the US federal government take a stake in NVIDIA Corporation?",
@@ -715,16 +717,6 @@
    "pnl": -0.6742,
    "closed": "2026-12-05T02:13:09",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the RSA-2048 challenge number be factored by December 31, 2027?",
-   "side": "Y",
-   "entry_price": 0.17,
-   "exit_price": 0.16,
-   "pnl": -1.1765,
-   "closed": "2026-12-04T22:20:20",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
