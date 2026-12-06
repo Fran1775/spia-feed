@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T20:37:01",
+ "generated_at": "2026-12-06T21:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 398,
+   "chiusi": 399,
    "aperti": 15,
-   "pnl": 78.88,
-   "rend_medio_pct": 0.99,
+   "pnl": 77.9,
+   "rend_medio_pct": 0.98,
    "t": 0.2,
-   "rend40_pct": -3.96,
-   "t40": -0.51
+   "rend40_pct": -3.49,
+   "t40": -0.45
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Spread: Eagles (-3.5)",
+   "side": "N",
+   "entry_price": 0.47,
+   "importo": 20.0,
+   "opened": "2026-12-06T20:55:38"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Bills vs. Patriots",
@@ -245,14 +253,6 @@
    "opened": "2026-12-05T20:52:50"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin quantum-resistant upgrade activated by June 30, 2027?",
-   "side": "N",
-   "entry_price": 0.82,
-   "importo": 20.0,
-   "opened": "2026-12-05T20:52:50"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Spread: Bengals (-6.5)",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin quantum-resistant upgrade activated by June 30, 2027?",
+   "side": "N",
+   "entry_price": 0.82,
+   "exit_price": 0.78,
+   "pnl": -0.9756,
+   "closed": "2026-12-06T20:55:37",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Bitcoin dip to $40,000 November 30-December 6?",
@@ -723,16 +733,6 @@
    "pnl": -1.6216,
    "closed": "2026-12-05T03:35:59",
    "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H200 rental price in February 2027 be above $7.00?",
-   "side": "N",
-   "entry_price": 0.65,
-   "exit_price": 0.67,
-   "pnl": 0.6154,
-   "closed": "2026-12-05T03:35:59",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
