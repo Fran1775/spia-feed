@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T01:07:02",
+ "generated_at": "2026-12-06T01:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 117,
+   "chiusi": 118,
    "aperti": 15,
-   "pnl": -17.93,
-   "rend_medio_pct": -0.77,
-   "t": -0.11,
-   "rend40_pct": -6.95,
-   "t40": -0.83
+   "pnl": -14.91,
+   "rend_medio_pct": -0.63,
+   "t": -0.09,
+   "rend40_pct": -5.79,
+   "t40": -0.69
   },
   {
    "id": "a042d572b3",
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "US x Iran effective ceasefire continues through December 7, 2026?",
+   "side": "Y",
+   "entry_price": 0.74,
+   "importo": 20.0,
+   "opened": "2026-12-06T01:23:52"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Spread: 49ers (-6.5)",
@@ -317,14 +325,6 @@
    "opened": "2026-12-03T05:06:01"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-   "side": "Y",
-   "entry_price": 0.199,
-   "importo": 20.0,
-   "opened": "2026-12-03T01:11:45"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+   "side": "Y",
+   "entry_price": 0.199,
+   "exit_price": 0.229,
+   "pnl": 3.0151,
+   "closed": "2026-12-06T01:23:51",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $7.00?",
@@ -723,16 +733,6 @@
    "pnl": 1.875,
    "closed": "2026-12-04T05:42:52",
    "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will 4 Jensen Huang affairs be reported by December 31?",
-   "side": "N",
-   "entry_price": 0.38,
-   "exit_price": 0.29,
-   "pnl": -4.7368,
-   "closed": "2026-12-04T05:26:14",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
