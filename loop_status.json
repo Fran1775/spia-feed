@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T05:37:01",
+ "generated_at": "2026-12-06T06:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,12 +74,12 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 393,
-   "aperti": 14,
-   "pnl": 49.24,
-   "rend_medio_pct": 0.63,
-   "t": 0.13,
-   "rend40_pct": -8.35,
+   "chiusi": 394,
+   "aperti": 13,
+   "pnl": 49.01,
+   "rend_medio_pct": 0.62,
+   "t": 0.12,
+   "rend40_pct": -8.38,
    "t40": -1.08
   }
  ],
@@ -237,14 +237,6 @@
    "opened": "2026-12-05T07:10:54"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will FUT Win the PGL Major Singapore 2026?",
-   "side": "N",
-   "entry_price": 0.86,
-   "importo": 20.0,
-   "opened": "2026-12-05T05:31:33"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia?",
    "side": "Y",
@@ -326,6 +318,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will FUT Win the PGL Major Singapore 2026?",
+   "side": "N",
+   "entry_price": 0.86,
+   "exit_price": 0.85,
+   "pnl": -0.2326,
+   "closed": "2026-12-06T05:43:41",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia?",
@@ -713,16 +715,6 @@
    "entry_price": 0.787,
    "exit_price": 0.806,
    "pnl": 0.4829,
-   "closed": "2026-12-04T20:57:43",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "US imports Russian diesel by January 31?",
-   "side": "Y",
-   "entry_price": 0.11,
-   "exit_price": 0.08,
-   "pnl": -5.4545,
    "closed": "2026-12-04T20:57:43",
    "motivo": "uscita a tempo 24h"
   }
