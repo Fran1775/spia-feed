@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T09:37:01",
+ "generated_at": "2026-12-06T10:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 396,
-   "aperti": 14,
+   "aperti": 15,
    "pnl": 47.71,
    "rend_medio_pct": 0.6,
    "t": 0.12,
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Spread: Packers (-7.5)",
+   "side": "Y",
+   "entry_price": 0.42,
+   "importo": 20.0,
+   "opened": "2026-12-06T09:51:58"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "US x Iran effective ceasefire continues through December 7, 2026?",
