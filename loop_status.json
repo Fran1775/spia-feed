@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T07:07:01",
+ "generated_at": "2026-12-06T07:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 394,
+   "chiusi": 395,
    "aperti": 14,
-   "pnl": 49.01,
-   "rend_medio_pct": 0.62,
+   "pnl": 46.78,
+   "rend_medio_pct": 0.59,
    "t": 0.12,
-   "rend40_pct": -8.38,
-   "t40": -1.08
+   "rend40_pct": -8.5,
+   "t40": -1.1
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "P vs BQP not solved by end of 2027?",
+   "side": "N",
+   "entry_price": 0.29,
+   "importo": 20.0,
+   "opened": "2026-12-06T07:11:30"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
@@ -245,14 +253,6 @@
    "opened": "2026-12-05T08:16:48"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the US federal government take a stake in NVIDIA Corporation?",
-   "side": "Y",
-   "entry_price": 0.117,
-   "importo": 20.0,
-   "opened": "2026-12-05T07:10:54"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia?",
    "side": "Y",
@@ -326,6 +326,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the US federal government take a stake in NVIDIA Corporation?",
+   "side": "Y",
+   "entry_price": 0.117,
+   "exit_price": 0.104,
+   "pnl": -2.2222,
+   "closed": "2026-12-06T07:11:29",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
@@ -715,16 +725,6 @@
    "pnl": -1.1765,
    "closed": "2026-12-04T22:20:20",
    "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Manchester United be relegated from the 2026-27 Premier League?",
-   "side": "N",
-   "entry_price": 0.804,
-   "exit_price": 0.78,
-   "pnl": -0.597,
-   "closed": "2026-12-04T22:03:53",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
