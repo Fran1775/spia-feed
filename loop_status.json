@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T00:37:01",
+ "generated_at": "2026-12-06T01:07:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 116,
+   "chiusi": 117,
    "aperti": 15,
-   "pnl": -9.51,
-   "rend_medio_pct": -0.41,
-   "t": -0.06,
-   "rend40_pct": -8.4,
-   "t40": -0.97
+   "pnl": -17.93,
+   "rend_medio_pct": -0.77,
+   "t": -0.11,
+   "rend40_pct": -6.95,
+   "t40": -0.83
   },
   {
    "id": "a042d572b3",
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Spread: 49ers (-6.5)",
+   "side": "Y",
+   "entry_price": 0.57,
+   "importo": 20.0,
+   "opened": "2026-12-06T01:06:25"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Vitality Win the PGL Major Singapore 2026?",
@@ -317,14 +325,6 @@
    "opened": "2026-12-03T01:11:45"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $7.00?",
-   "side": "Y",
-   "entry_price": 0.38,
-   "importo": 20.0,
-   "opened": "2026-12-03T00:55:06"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $7.00?",
+   "side": "Y",
+   "entry_price": 0.38,
+   "exit_price": 0.22,
+   "pnl": -8.421,
+   "closed": "2026-12-06T01:06:23",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will FC Barcelona win on 2026-12-05?",
@@ -723,16 +733,6 @@
    "pnl": -4.7368,
    "closed": "2026-12-04T05:26:14",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
-   "side": "Y",
-   "entry_price": 0.51,
-   "exit_price": 0.45,
-   "pnl": -2.3529,
-   "closed": "2026-12-04T05:09:39",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
