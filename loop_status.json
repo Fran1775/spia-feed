@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T05:07:01",
+ "generated_at": "2026-12-06T05:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 118,
+   "chiusi": 119,
    "aperti": 15,
-   "pnl": -14.91,
-   "rend_medio_pct": -0.63,
+   "pnl": -15.5,
+   "rend_medio_pct": -0.65,
    "t": -0.09,
-   "rend40_pct": -5.79,
-   "t40": -0.69
+   "rend40_pct": -5.84,
+   "t40": -0.7
   },
   {
    "id": "a042d572b3",
@@ -74,16 +74,40 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 390,
-   "aperti": 15,
-   "pnl": 64.35,
-   "rend_medio_pct": 0.82,
-   "t": 0.16,
-   "rend40_pct": -8.01,
+   "chiusi": 393,
+   "aperti": 14,
+   "pnl": 49.24,
+   "rend_medio_pct": 0.63,
+   "t": 0.13,
+   "rend40_pct": -8.35,
    "t40": -1.08
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Cloudflare warning revealed as an RSA weakness by March 31?",
+   "side": "N",
+   "entry_price": 0.87,
+   "importo": 20.0,
+   "opened": "2026-12-06T05:26:31"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "US x Iran effective ceasefire continues through December 15, 2026?",
+   "side": "N",
+   "entry_price": 0.59,
+   "importo": 20.0,
+   "opened": "2026-12-06T05:08:59"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Israel x Iran ceasefire continues through December 15?",
+   "side": "Y",
+   "entry_price": 0.9,
+   "importo": 20.0,
+   "opened": "2026-12-06T05:08:58"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Arsenal FC win on 2026-12-06?",
@@ -165,14 +189,6 @@
    "opened": "2026-12-05T21:43:02"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Spread: Indiana (-13.5)",
-   "side": "Y",
-   "entry_price": 0.54,
-   "importo": 20.0,
-   "opened": "2026-12-05T21:09:26"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Bitcoin quantum-resistant upgrade activated by June 30, 2027?",
    "side": "Y",
@@ -233,22 +249,6 @@
    "market_nome": "Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia?",
    "side": "Y",
    "entry_price": 0.219,
-   "importo": 20.0,
-   "opened": "2026-12-05T05:15:05"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia?",
-   "side": "Y",
-   "entry_price": 0.219,
-   "importo": 20.0,
-   "opened": "2026-12-05T05:15:05"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
-   "side": "Y",
-   "entry_price": 0.899,
    "importo": 20.0,
    "opened": "2026-12-05T05:15:05"
   },
@@ -317,14 +317,6 @@
    "opened": "2026-12-03T06:32:37"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will a GPU compute futures contract trade on a US exchange by June 30, 2027?",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 20.0,
-   "opened": "2026-12-03T05:06:01"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -334,6 +326,46 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia?",
+   "side": "Y",
+   "entry_price": 0.219,
+   "exit_price": 0.276,
+   "pnl": 5.2055,
+   "closed": "2026-12-06T05:26:29",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
+   "side": "Y",
+   "entry_price": 0.899,
+   "exit_price": 0.885,
+   "pnl": -0.3115,
+   "closed": "2026-12-06T05:26:29",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will a GPU compute futures contract trade on a US exchange by June 30, 2027?",
+   "side": "Y",
+   "entry_price": 0.68,
+   "exit_price": 0.66,
+   "pnl": -0.5882,
+   "closed": "2026-12-06T05:08:58",
+   "motivo": "uscita a tempo 72h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Spread: Indiana (-13.5)",
+   "side": "Y",
+   "entry_price": 0.54,
+   "exit_price": 0.0,
+   "pnl": -20.0,
+   "closed": "2026-12-06T05:08:58",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Jensen Huang announced resignation or removal again by June 30, 2027?",
@@ -693,46 +725,6 @@
    "pnl": -5.4545,
    "closed": "2026-12-04T20:57:43",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
-   "side": "Y",
-   "entry_price": 0.26,
-   "exit_price": 0.22,
-   "pnl": -3.0769,
-   "closed": "2026-12-04T18:10:29",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?",
-   "side": "N",
-   "entry_price": 0.64,
-   "exit_price": 0.58,
-   "pnl": -1.875,
-   "closed": "2026-12-04T17:36:58",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $8.60?",
-   "side": "Y",
-   "entry_price": 0.7,
-   "exit_price": 0.62,
-   "pnl": -2.2857,
-   "closed": "2026-12-04T16:12:28",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "AI bubble burst in 2026?",
-   "side": "Y",
-   "entry_price": 0.109,
-   "exit_price": 0.218,
-   "pnl": 20.0,
-   "closed": "2026-12-04T14:31:46",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
