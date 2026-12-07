@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T04:07:01",
+ "generated_at": "2026-12-07T04:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 124,
+   "chiusi": 125,
    "aperti": 15,
-   "pnl": -5.09,
-   "rend_medio_pct": -0.21,
+   "pnl": -4.34,
+   "rend_medio_pct": -0.17,
    "t": -0.03,
-   "rend40_pct": -4.34,
-   "t40": -0.55
+   "rend40_pct": -3.25,
+   "t40": -0.41
   },
   {
    "id": "a042d572b3",
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Satoshi move any Bitcoin by December 31, 2027?",
+   "side": "Y",
+   "entry_price": 0.16,
+   "importo": 20.0,
+   "opened": "2026-12-07T04:20:19"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn B200 rental price in March 2027 be above $10.50?",
@@ -317,14 +325,6 @@
    "opened": "2026-12-04T05:09:40"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will TIME’s 2026 Person of the Year fall under Iran / Middle East?",
-   "side": "Y",
-   "entry_price": 0.16,
-   "importo": 20.0,
-   "opened": "2026-12-04T04:20:14"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will TIME’s 2026 Person of the Year fall under Iran / Middle East?",
+   "side": "Y",
+   "entry_price": 0.16,
+   "exit_price": 0.166,
+   "pnl": 0.75,
+   "closed": "2026-12-07T04:20:18",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Pete Hegseth leave the Trump administration before 2027?",
@@ -723,16 +733,6 @@
    "pnl": -0.9231,
    "closed": "2026-12-05T20:35:54",
    "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Villarreal CF win on 2026-12-05?",
-   "side": "Y",
-   "entry_price": 0.48,
-   "exit_price": 0.999,
-   "pnl": 21.625,
-   "closed": "2026-12-05T19:29:01",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
