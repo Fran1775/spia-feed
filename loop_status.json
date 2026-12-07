@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T03:07:01",
+ "generated_at": "2026-12-07T03:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 123,
+   "chiusi": 124,
    "aperti": 15,
    "pnl": -5.09,
    "rend_medio_pct": -0.21,
    "t": -0.03,
-   "rend40_pct": -4.27,
-   "t40": -0.54
+   "rend40_pct": -4.34,
+   "t40": -0.55
   },
   {
    "id": "a042d572b3",
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 408,
-   "aperti": 12,
+   "aperti": 13,
    "pnl": 114.18,
    "rend_medio_pct": 1.4,
    "t": 0.29,
@@ -84,6 +84,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H200 rental price in February 2027 be above $6.00?",
+   "side": "Y",
+   "entry_price": 0.53,
+   "importo": 20.0,
+   "opened": "2026-12-07T03:30:50"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will FURIA Win the PGL Major Singapore 2026?",
+   "side": "Y",
+   "entry_price": 0.21,
+   "importo": 20.0,
+   "opened": "2026-12-07T03:14:12"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Satoshi move any Bitcoin by June 30, 2027?",
@@ -293,14 +309,6 @@
    "opened": "2026-12-04T04:20:14"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Pete Hegseth leave the Trump administration before 2027?",
-   "side": "Y",
-   "entry_price": 0.12,
-   "importo": 20.0,
-   "opened": "2026-12-04T02:57:41"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -310,6 +318,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Pete Hegseth leave the Trump administration before 2027?",
+   "side": "Y",
+   "entry_price": 0.12,
+   "exit_price": 0.12,
+   "pnl": 0.0,
+   "closed": "2026-12-07T03:14:12",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Israel x Iran ceasefire continues through December 15?",
@@ -699,16 +717,6 @@
    "pnl": 21.625,
    "closed": "2026-12-05T19:29:01",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Howard Lutnick out as Secretary of Commerce by December 31?",
-   "side": "N",
-   "entry_price": 0.86,
-   "exit_price": 0.85,
-   "pnl": -0.2326,
-   "closed": "2026-12-05T19:12:10",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
