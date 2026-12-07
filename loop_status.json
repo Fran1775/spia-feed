@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T05:37:01",
+ "generated_at": "2026-12-07T06:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 126,
+   "chiusi": 127,
    "aperti": 15,
-   "pnl": -7.03,
-   "rend_medio_pct": -0.28,
-   "t": -0.04,
-   "rend40_pct": -2.8,
-   "t40": -0.36
+   "pnl": -16.93,
+   "rend_medio_pct": -0.67,
+   "t": -0.1,
+   "rend40_pct": -4.28,
+   "t40": -0.54
   },
   {
    "id": "a042d572b3",
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Vitality Win the PGL Major Singapore 2026?",
+   "side": "Y",
+   "entry_price": 0.33,
+   "importo": 20.0,
+   "opened": "2026-12-07T05:43:28"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Tiger Woods play in a PGA Tournament in 2026?",
@@ -301,14 +309,6 @@
    "opened": "2026-12-04T10:54:31"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Manchester United be relegated from the 2026-27 Premier League?",
-   "side": "Y",
-   "entry_price": 0.21,
-   "importo": 20.0,
-   "opened": "2026-12-04T05:42:53"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -318,6 +318,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Manchester United be relegated from the 2026-27 Premier League?",
+   "side": "Y",
+   "entry_price": 0.21,
+   "exit_price": 0.106,
+   "pnl": -9.9048,
+   "closed": "2026-12-07T05:43:27",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Cloudflare warning revealed as an RSA weakness by March 31?",
@@ -706,16 +716,6 @@
    "exit_price": 1.0,
    "pnl": 19.2157,
    "closed": "2026-12-05T21:09:25",
-   "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Wake Forest vs. Miami (FL)",
-   "side": "Y",
-   "entry_price": 0.42,
-   "exit_price": 1.0,
-   "pnl": 27.619,
-   "closed": "2026-12-05T20:52:49",
    "motivo": "risoluzione"
   }
  ]
