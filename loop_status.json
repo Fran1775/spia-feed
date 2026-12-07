@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T07:07:01",
+ "generated_at": "2026-12-07T07:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 411,
-   "aperti": 12,
-   "pnl": 110.67,
-   "rend_medio_pct": 1.35,
+   "chiusi": 412,
+   "aperti": 11,
+   "pnl": 109.3,
+   "rend_medio_pct": 1.33,
    "t": 0.28,
-   "rend40_pct": 0.26,
-   "t40": 0.03
+   "rend40_pct": 0.14,
+   "t40": 0.01
   }
  ],
  "aperte": [
@@ -229,14 +229,6 @@
    "opened": "2026-12-06T09:34:03"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "P vs BQP not solved by end of 2027?",
-   "side": "N",
-   "entry_price": 0.29,
-   "importo": 20.0,
-   "opened": "2026-12-06T07:11:30"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Israel x Iran ceasefire continues through December 15?",
    "side": "Y",
@@ -310,6 +302,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "P vs BQP not solved by end of 2027?",
+   "side": "N",
+   "entry_price": 0.29,
+   "exit_price": 0.27,
+   "pnl": -1.3793,
+   "closed": "2026-12-07T07:23:43",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
@@ -697,16 +699,6 @@
    "entry_price": 0.74,
    "exit_price": 0.01,
    "pnl": -19.7297,
-   "closed": "2026-12-05T21:43:02",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "UFC Fight Night: Israel Adesanya vs. Roman Kopylov (Middleweight, Main Card)",
-   "side": "Y",
-   "entry_price": 0.61,
-   "exit_price": 0.001,
-   "pnl": -19.9672,
    "closed": "2026-12-05T21:43:02",
    "motivo": "prezzo a fine corsa"
   }
