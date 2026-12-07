@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:07:01",
+ "generated_at": "2026-12-07T21:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,32 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 414,
+   "chiusi": 416,
    "aperti": 15,
-   "pnl": 98.11,
-   "rend_medio_pct": 1.18,
-   "t": 0.25,
-   "rend40_pct": -1.05,
-   "t40": -0.11
+   "pnl": 89.39,
+   "rend_medio_pct": 1.07,
+   "t": 0.22,
+   "rend40_pct": -2.76,
+   "t40": -0.28
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Nvidia’s market capitalization be between $4.00T and $4.50T at the end of 2026?",
+   "side": "Y",
+   "entry_price": 0.098,
+   "importo": 20.0,
+   "opened": "2026-12-07T21:33:59"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Heat vs. Pacers",
+   "side": "N",
+   "entry_price": 0.55,
+   "importo": 20.0,
+   "opened": "2026-12-07T21:33:58"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Spread: Seahawks (-6.5)",
@@ -253,26 +269,10 @@
    "opened": "2026-12-06T21:44:43"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will FC Barcelona win on 2026-12-08?",
-   "side": "N",
-   "entry_price": 0.53,
-   "importo": 20.0,
-   "opened": "2026-12-06T21:28:23"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Russia military action against an EU country by December 31, 2026?",
    "side": "Y",
    "entry_price": 0.277,
-   "importo": 20.0,
-   "opened": "2026-12-06T21:28:22"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Bitcoin dip to $35,000 in December?",
-   "side": "Y",
-   "entry_price": 0.29,
    "importo": 20.0,
    "opened": "2026-12-06T21:28:22"
   },
@@ -334,6 +334,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin dip to $35,000 in December?",
+   "side": "Y",
+   "entry_price": 0.29,
+   "exit_price": 0.18,
+   "pnl": -7.5862,
+   "closed": "2026-12-07T21:33:57",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will FC Barcelona win on 2026-12-08?",
+   "side": "N",
+   "entry_price": 0.53,
+   "exit_price": 0.5,
+   "pnl": -1.1321,
+   "closed": "2026-12-07T21:33:57",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Satoshi move any Bitcoin by June 30, 2027?",
@@ -713,26 +733,6 @@
    "pnl": 1.7092,
    "closed": "2026-12-06T02:49:27",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Spread: Bengals (-6.5)",
-   "side": "N",
-   "entry_price": 0.45,
-   "exit_price": 0.44,
-   "pnl": -0.4445,
-   "closed": "2026-12-06T02:15:24",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-   "side": "Y",
-   "entry_price": 0.199,
-   "exit_price": 0.229,
-   "pnl": 3.0151,
-   "closed": "2026-12-06T01:23:51",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
