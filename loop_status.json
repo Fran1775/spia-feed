@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T03:37:01",
+ "generated_at": "2026-12-07T04:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 408,
-   "aperti": 13,
+   "aperti": 15,
    "pnl": 114.18,
    "rend_medio_pct": 1.4,
    "t": 0.29,
@@ -84,6 +84,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn B200 rental price in March 2027 be above $10.50?",
+   "side": "N",
+   "entry_price": 0.82,
+   "importo": 20.0,
+   "opened": "2026-12-07T04:03:50"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn B300 rental price in March 2027 be above $13.00?",
+   "side": "Y",
+   "entry_price": 0.25,
+   "importo": 20.0,
+   "opened": "2026-12-07T03:47:20"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn H200 rental price in February 2027 be above $6.00?",
