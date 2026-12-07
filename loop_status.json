@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T05:07:01",
+ "generated_at": "2026-12-07T05:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 125,
+   "chiusi": 126,
    "aperti": 15,
-   "pnl": -4.34,
-   "rend_medio_pct": -0.17,
-   "t": -0.03,
-   "rend40_pct": -3.25,
-   "t40": -0.41
+   "pnl": -7.03,
+   "rend_medio_pct": -0.28,
+   "t": -0.04,
+   "rend40_pct": -2.8,
+   "t40": -0.36
   },
   {
    "id": "a042d572b3",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 408,
-   "aperti": 15,
-   "pnl": 114.18,
-   "rend_medio_pct": 1.4,
-   "t": 0.29,
-   "rend40_pct": 2.99,
-   "t40": 0.3
+   "chiusi": 410,
+   "aperti": 13,
+   "pnl": 105.02,
+   "rend_medio_pct": 1.28,
+   "t": 0.26,
+   "rend40_pct": -0.36,
+   "t40": -0.04
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Tiger Woods play in a PGA Tournament in 2026?",
+   "side": "Y",
+   "entry_price": 0.179,
+   "importo": 20.0,
+   "opened": "2026-12-07T05:10:04"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Satoshi move any Bitcoin by December 31, 2027?",
@@ -229,22 +237,6 @@
    "opened": "2026-12-06T06:53:38"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Cloudflare warning revealed as an RSA weakness by March 31?",
-   "side": "N",
-   "entry_price": 0.87,
-   "importo": 20.0,
-   "opened": "2026-12-06T05:26:31"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "US x Iran effective ceasefire continues through December 15, 2026?",
-   "side": "N",
-   "entry_price": 0.59,
-   "importo": 20.0,
-   "opened": "2026-12-06T05:08:59"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Israel x Iran ceasefire continues through December 15?",
    "side": "Y",
@@ -317,14 +309,6 @@
    "opened": "2026-12-04T05:42:53"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $3.00?",
-   "side": "Y",
-   "entry_price": 0.52,
-   "importo": 20.0,
-   "opened": "2026-12-04T05:09:40"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -334,6 +318,36 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Cloudflare warning revealed as an RSA weakness by March 31?",
+   "side": "N",
+   "entry_price": 0.87,
+   "exit_price": 0.87,
+   "pnl": 0.0,
+   "closed": "2026-12-07T05:26:47",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "US x Iran effective ceasefire continues through December 15, 2026?",
+   "side": "N",
+   "entry_price": 0.59,
+   "exit_price": 0.32,
+   "pnl": -9.1525,
+   "closed": "2026-12-07T05:10:03",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $3.00?",
+   "side": "Y",
+   "entry_price": 0.52,
+   "exit_price": 0.45,
+   "pnl": -2.6923,
+   "closed": "2026-12-07T05:10:01",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will TIME’s 2026 Person of the Year fall under Iran / Middle East?",
@@ -703,36 +717,6 @@
    "pnl": 27.619,
    "closed": "2026-12-05T20:52:49",
    "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
-   "side": "Y",
-   "entry_price": 0.43,
-   "exit_price": 0.005,
-   "pnl": -19.7674,
-   "closed": "2026-12-05T20:52:49",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
-   "side": "Y",
-   "entry_price": 0.43,
-   "exit_price": 0.005,
-   "pnl": -19.7674,
-   "closed": "2026-12-05T20:52:49",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
-   "side": "Y",
-   "entry_price": 0.65,
-   "exit_price": 0.62,
-   "pnl": -0.9231,
-   "closed": "2026-12-05T20:35:54",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
