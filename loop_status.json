@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T22:07:01",
+ "generated_at": "2026-12-07T22:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 417,
-   "aperti": 15,
-   "pnl": 88.23,
-   "rend_medio_pct": 1.06,
-   "t": 0.22,
-   "rend40_pct": -1.74,
-   "t40": -0.18
+   "chiusi": 419,
+   "aperti": 14,
+   "pnl": 82.45,
+   "rend_medio_pct": 0.98,
+   "t": 0.21,
+   "rend40_pct": -2.67,
+   "t40": -0.27
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Russia military action against an EU country by December 31, 2027?",
+   "side": "Y",
+   "entry_price": 0.34,
+   "importo": 20.0,
+   "opened": "2026-12-07T22:25:07"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Discord not IPO by December 31, 2027?",
@@ -245,22 +253,6 @@
    "opened": "2026-12-07T01:02:06"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will P vs BQP be solved by March 31, 2027?",
-   "side": "N",
-   "entry_price": 0.897,
-   "importo": 20.0,
-   "opened": "2026-12-06T22:17:34"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Tiger Woods play in a PGA Tournament in 2026?",
-   "side": "Y",
-   "entry_price": 0.304,
-   "importo": 20.0,
-   "opened": "2026-12-06T22:17:33"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Bitcoin dip to $35,000 in December?",
    "side": "Y",
@@ -334,6 +326,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Tiger Woods play in a PGA Tournament in 2026?",
+   "side": "Y",
+   "entry_price": 0.304,
+   "exit_price": 0.214,
+   "pnl": -5.921,
+   "closed": "2026-12-07T22:25:05",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will P vs BQP be solved by March 31, 2027?",
+   "side": "N",
+   "entry_price": 0.897,
+   "exit_price": 0.903,
+   "pnl": 0.1337,
+   "closed": "2026-12-07T22:25:05",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Paris Saint-Germain FC win on 2026-12-08?",
@@ -713,26 +725,6 @@
    "pnl": -20.0,
    "closed": "2026-12-06T05:08:58",
    "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Jensen Huang announced resignation or removal again by June 30, 2027?",
-   "side": "N",
-   "entry_price": 0.56,
-   "exit_price": 0.56,
-   "pnl": 0.0,
-   "closed": "2026-12-06T03:58:55",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Li Qiang be the next General Secretary of the Chinese Communist Party?",
-   "side": "Y",
-   "entry_price": 0.111,
-   "exit_price": 0.1,
-   "pnl": -1.982,
-   "closed": "2026-12-06T03:41:32",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
