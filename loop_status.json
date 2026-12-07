@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T06:37:01",
+ "generated_at": "2026-12-07T07:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 410,
-   "aperti": 13,
-   "pnl": 105.02,
-   "rend_medio_pct": 1.28,
-   "t": 0.26,
-   "rend40_pct": -0.36,
-   "t40": -0.04
+   "chiusi": 411,
+   "aperti": 12,
+   "pnl": 110.67,
+   "rend_medio_pct": 1.35,
+   "t": 0.28,
+   "rend40_pct": 0.26,
+   "t40": 0.03
   }
  ],
  "aperte": [
@@ -237,14 +237,6 @@
    "opened": "2026-12-06T07:11:30"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
-   "side": "Y",
-   "entry_price": 0.46,
-   "importo": 20.0,
-   "opened": "2026-12-06T06:53:38"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Israel x Iran ceasefire continues through December 15?",
    "side": "Y",
@@ -318,6 +310,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
+   "side": "Y",
+   "entry_price": 0.46,
+   "exit_price": 0.59,
+   "pnl": 5.6522,
+   "closed": "2026-12-07T07:06:58",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Manchester United be relegated from the 2026-27 Premier League?",
@@ -707,16 +709,6 @@
    "pnl": -19.9672,
    "closed": "2026-12-05T21:43:02",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Spread: Toledo (-7.5)",
-   "side": "N",
-   "entry_price": 0.51,
-   "exit_price": 1.0,
-   "pnl": 19.2157,
-   "closed": "2026-12-05T21:09:25",
-   "motivo": "risoluzione"
   }
  ]
 }
