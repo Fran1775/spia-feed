@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T09:37:01",
+ "generated_at": "2026-12-07T10:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 412,
-   "aperti": 15,
-   "pnl": 109.3,
-   "rend_medio_pct": 1.33,
-   "t": 0.28,
-   "rend40_pct": 0.14,
-   "t40": 0.01
+   "chiusi": 413,
+   "aperti": 14,
+   "pnl": 99.77,
+   "rend_medio_pct": 1.21,
+   "t": 0.25,
+   "rend40_pct": -0.98,
+   "t40": -0.1
   }
  ],
  "aperte": [
@@ -253,14 +253,6 @@
    "opened": "2026-12-06T18:23:53"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "US x Iran effective ceasefire continues through December 7, 2026?",
-   "side": "N",
-   "entry_price": 0.21,
-   "importo": 20.0,
-   "opened": "2026-12-06T09:34:03"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Israel x Iran ceasefire continues through December 15?",
    "side": "Y",
@@ -334,6 +326,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "US x Iran effective ceasefire continues through December 7, 2026?",
+   "side": "N",
+   "entry_price": 0.21,
+   "exit_price": 0.11,
+   "pnl": -9.5238,
+   "closed": "2026-12-07T09:37:48",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "P vs BQP not solved by end of 2027?",
@@ -721,16 +723,6 @@
    "entry_price": 0.59,
    "exit_price": 0.001,
    "pnl": -19.9661,
-   "closed": "2026-12-05T21:43:02",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will SSC Napoli win on 2026-12-05?",
-   "side": "Y",
-   "entry_price": 0.74,
-   "exit_price": 0.01,
-   "pnl": -19.7297,
    "closed": "2026-12-05T21:43:02",
    "motivo": "prezzo a fine corsa"
   }
