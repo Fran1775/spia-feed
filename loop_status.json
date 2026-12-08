@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T07:37:01",
+ "generated_at": "2026-12-08T08:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 425,
-   "aperti": 14,
-   "pnl": 113.16,
-   "rend_medio_pct": 1.33,
+   "chiusi": 426,
+   "aperti": 13,
+   "pnl": 112.08,
+   "rend_medio_pct": 1.32,
    "t": 0.28,
-   "rend40_pct": 3.55,
-   "t40": 0.41
+   "rend40_pct": 5.88,
+   "t40": 0.71
   }
  ],
  "aperte": [
@@ -229,14 +229,6 @@
    "opened": "2026-12-07T07:57:14"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin quantum-resistant upgrade activated by December 31, 2027?",
-   "side": "Y",
-   "entry_price": 0.37,
-   "importo": 20.0,
-   "opened": "2026-12-07T07:40:29"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Vitality Win the PGL Major Singapore 2026?",
    "side": "Y",
@@ -326,6 +318,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin quantum-resistant upgrade activated by December 31, 2027?",
+   "side": "Y",
+   "entry_price": 0.37,
+   "exit_price": 0.35,
+   "pnl": -1.0811,
+   "closed": "2026-12-08T07:51:21",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia?",
@@ -714,16 +716,6 @@
    "exit_price": 0.78,
    "pnl": -0.9756,
    "closed": "2026-12-06T20:55:37",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Bitcoin dip to $40,000 November 30-December 6?",
-   "side": "N",
-   "entry_price": 0.609,
-   "exit_price": 0.974,
-   "pnl": 11.9868,
-   "closed": "2026-12-06T19:14:55",
    "motivo": "uscita a tempo 24h"
   }
  ]
