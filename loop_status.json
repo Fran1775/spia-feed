@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T08:07:01",
+ "generated_at": "2026-12-08T08:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,32 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 426,
-   "aperti": 13,
-   "pnl": 112.08,
-   "rend_medio_pct": 1.32,
+   "chiusi": 427,
+   "aperti": 14,
+   "pnl": 111.65,
+   "rend_medio_pct": 1.31,
    "t": 0.28,
    "rend40_pct": 5.88,
    "t40": 0.71
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "David Lisnard French presidential odds leader on December 31?",
+   "side": "N",
+   "entry_price": 0.588,
+   "importo": 20.0,
+   "opened": "2026-12-08T08:25:19"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $2.80?",
+   "side": "Y",
+   "entry_price": 0.59,
+   "importo": 20.0,
+   "opened": "2026-12-08T08:25:19"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Manchester City FC win on 2026-12-08?",
@@ -221,14 +237,6 @@
    "opened": "2026-12-07T08:47:28"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Natus Vincere Win the PGL Major Singapore 2026?",
-   "side": "N",
-   "entry_price": 0.89,
-   "importo": 20.0,
-   "opened": "2026-12-07T07:57:14"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Vitality Win the PGL Major Singapore 2026?",
    "side": "Y",
@@ -318,6 +326,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Natus Vincere Win the PGL Major Singapore 2026?",
+   "side": "N",
+   "entry_price": 0.89,
+   "exit_price": 0.871,
+   "pnl": -0.427,
+   "closed": "2026-12-08T08:08:18",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Bitcoin quantum-resistant upgrade activated by December 31, 2027?",
@@ -707,16 +725,6 @@
    "pnl": 15.0877,
    "closed": "2026-12-06T21:28:21",
    "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin quantum-resistant upgrade activated by June 30, 2027?",
-   "side": "N",
-   "entry_price": 0.82,
-   "exit_price": 0.78,
-   "pnl": -0.9756,
-   "closed": "2026-12-06T20:55:37",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
