@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:37:01",
+ "generated_at": "2026-12-08T21:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 132,
+   "chiusi": 133,
    "aperti": 15,
-   "pnl": -71.79,
-   "rend_medio_pct": -2.72,
-   "t": -0.41,
-   "rend40_pct": -7.92,
-   "t40": -0.96
+   "pnl": -76.0,
+   "rend_medio_pct": -2.86,
+   "t": -0.43,
+   "rend40_pct": -8.44,
+   "t40": -1.03
   },
   {
    "id": "a042d572b3",
@@ -84,6 +84,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
+   "side": "Y",
+   "entry_price": 0.58,
+   "importo": 20.0,
+   "opened": "2026-12-08T21:03:22"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Thomas Aeschi win the Swiss Federal Council by-election?",
@@ -317,14 +325,6 @@
    "opened": "2026-12-05T21:43:02"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Bitcoin quantum-resistant upgrade activated by June 30, 2027?",
-   "side": "Y",
-   "entry_price": 0.19,
-   "importo": 20.0,
-   "opened": "2026-12-05T20:52:50"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -334,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Bitcoin quantum-resistant upgrade activated by June 30, 2027?",
+   "side": "Y",
+   "entry_price": 0.19,
+   "exit_price": 0.15,
+   "pnl": -4.2105,
+   "closed": "2026-12-08T21:03:19",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn B200 rental price in January 2027 be above $10.00?",
@@ -723,16 +733,6 @@
    "pnl": -20.0,
    "closed": "2026-12-06T21:44:42",
    "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin quantum-resistant upgrade activated by March 31, 2027?",
-   "side": "N",
-   "entry_price": 0.838,
-   "exit_price": 0.834,
-   "pnl": -0.0955,
-   "closed": "2026-12-06T21:44:42",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
