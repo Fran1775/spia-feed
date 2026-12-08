@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:07:02",
+ "generated_at": "2026-12-08T22:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 136,
-   "aperti": 13,
+   "aperti": 14,
    "pnl": -81.67,
    "rend_medio_pct": -3.0,
    "t": -0.46,
@@ -74,16 +74,32 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 435,
+   "chiusi": 436,
    "aperti": 12,
    "pnl": 48.31,
-   "rend_medio_pct": 0.56,
+   "rend_medio_pct": 0.55,
    "t": 0.12,
-   "rend40_pct": 0.19,
-   "t40": 0.02
+   "rend40_pct": 0.07,
+   "t40": 0.01
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Real Madrid CF win on 2026-12-09?",
+   "side": "Y",
+   "entry_price": 0.32,
+   "importo": 20.0,
+   "opened": "2026-12-08T22:12:03"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Real Madrid CF win on 2026-12-09?",
+   "side": "N",
+   "entry_price": 0.69,
+   "importo": 20.0,
+   "opened": "2026-12-08T22:12:03"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
@@ -205,14 +221,6 @@
    "opened": "2026-12-08T01:50:00"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Russia military action against an EU country by December 31, 2027?",
-   "side": "Y",
-   "entry_price": 0.34,
-   "importo": 20.0,
-   "opened": "2026-12-07T22:25:07"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.10?",
    "side": "Y",
@@ -294,6 +302,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Russia military action against an EU country by December 31, 2027?",
+   "side": "Y",
+   "entry_price": 0.34,
+   "exit_price": 0.34,
+   "pnl": 0.0,
+   "closed": "2026-12-08T22:29:04",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will FC Barcelona vs. Manchester City FC end in a draw?",
@@ -682,16 +700,6 @@
    "exit_price": 0.166,
    "pnl": 0.75,
    "closed": "2026-12-07T04:20:18",
-   "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Pete Hegseth leave the Trump administration before 2027?",
-   "side": "Y",
-   "entry_price": 0.12,
-   "exit_price": 0.12,
-   "pnl": 0.0,
-   "closed": "2026-12-07T03:14:12",
    "motivo": "uscita a tempo 72h"
   }
  ]
