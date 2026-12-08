@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T01:37:01",
+ "generated_at": "2026-12-08T02:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 129,
+   "chiusi": 130,
    "aperti": 15,
-   "pnl": -32.18,
-   "rend_medio_pct": -1.25,
-   "t": -0.19,
-   "rend40_pct": -6.48,
-   "t40": -0.8
+   "pnl": -51.51,
+   "rend_medio_pct": -1.98,
+   "t": -0.3,
+   "rend40_pct": -8.11,
+   "t40": -0.97
   },
   {
    "id": "a042d572b3",
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 420,
-   "aperti": 13,
+   "aperti": 15,
    "pnl": 83.43,
    "rend_medio_pct": 0.99,
    "t": 0.21,
@@ -84,6 +84,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will TIME’s 2026 Person of the Year fall under Protest / Activism?",
+   "side": "N",
+   "entry_price": 0.9,
+   "importo": 20.0,
+   "opened": "2026-12-08T02:06:54"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $12.50?",
+   "side": "Y",
+   "entry_price": 0.18,
+   "importo": 20.0,
+   "opened": "2026-12-08T02:06:54"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Russia military action against an EU country by December 31, 2027?",
+   "side": "Y",
+   "entry_price": 0.34,
+   "importo": 20.0,
+   "opened": "2026-12-08T01:50:00"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Russia military action against an EU country by December 31, 2027?",
@@ -187,14 +211,6 @@
    "entry_price": 0.33,
    "importo": 20.0,
    "opened": "2026-12-07T05:43:28"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Tiger Woods play in a PGA Tournament in 2026?",
-   "side": "Y",
-   "entry_price": 0.179,
-   "importo": 20.0,
-   "opened": "2026-12-07T05:10:04"
   },
   {
    "rule_id": "84fb9952fb",
@@ -318,6 +334,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Tiger Woods play in a PGA Tournament in 2026?",
+   "side": "Y",
+   "entry_price": 0.179,
+   "exit_price": 0.006,
+   "pnl": -19.3296,
+   "closed": "2026-12-08T01:49:59",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Bitcoin dip to $32,500 in December?",
@@ -707,16 +733,6 @@
    "pnl": -0.3115,
    "closed": "2026-12-06T05:26:29",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will a GPU compute futures contract trade on a US exchange by June 30, 2027?",
-   "side": "Y",
-   "entry_price": 0.68,
-   "exit_price": 0.66,
-   "pnl": -0.5882,
-   "closed": "2026-12-06T05:08:58",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
