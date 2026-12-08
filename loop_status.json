@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T09:07:01",
+ "generated_at": "2026-12-08T09:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,16 +74,24 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 428,
+   "chiusi": 429,
    "aperti": 14,
-   "pnl": 111.39,
+   "pnl": 111.89,
    "rend_medio_pct": 1.3,
    "t": 0.28,
-   "rend40_pct": 5.63,
-   "t40": 0.68
+   "rend40_pct": 5.94,
+   "t40": 0.72
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Marine Le Pen French presidential odds leader on December 31?",
+   "side": "N",
+   "entry_price": 0.465,
+   "importo": 20.0,
+   "opened": "2026-12-08T09:16:31"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $3.20?",
@@ -229,14 +237,6 @@
    "opened": "2026-12-07T10:11:27"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will a polynomial-time classical factoring algorithm be found by December 31, 2027?",
-   "side": "N",
-   "entry_price": 0.79,
-   "importo": 20.0,
-   "opened": "2026-12-07T09:04:08"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Vitality Win the PGL Major Singapore 2026?",
    "side": "Y",
@@ -326,6 +326,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will a polynomial-time classical factoring algorithm be found by December 31, 2027?",
+   "side": "N",
+   "entry_price": 0.79,
+   "exit_price": 0.81,
+   "pnl": 0.5064,
+   "closed": "2026-12-08T09:16:30",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn B200 rental price in March 2027 be above $10.00?",
@@ -715,16 +725,6 @@
    "pnl": 15.0877,
    "closed": "2026-12-06T21:28:22",
    "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Spread: Packers (-7.5)",
-   "side": "Y",
-   "entry_price": 0.42,
-   "exit_price": 0.999,
-   "pnl": 27.5714,
-   "closed": "2026-12-06T21:28:22",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
