@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T05:07:01",
+ "generated_at": "2026-12-09T05:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 137,
+   "chiusi": 138,
    "aperti": 15,
-   "pnl": -75.97,
-   "rend_medio_pct": -2.77,
-   "t": -0.43,
-   "rend40_pct": -8.33,
-   "t40": -0.93
+   "pnl": -74.86,
+   "rend_medio_pct": -2.71,
+   "t": -0.42,
+   "rend40_pct": -7.81,
+   "t40": -0.87
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 441,
+   "chiusi": 442,
    "aperti": 15,
-   "pnl": 90.75,
-   "rend_medio_pct": 1.03,
-   "t": 0.23,
-   "rend40_pct": -3.73,
-   "t40": -0.38
+   "pnl": 105.2,
+   "rend_medio_pct": 1.19,
+   "t": 0.26,
+   "rend40_pct": -1.91,
+   "t40": -0.19
   },
   {
    "id": "d3de059f5c",
@@ -95,31 +95,31 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 1,
-   "aperti": 9,
-   "pnl": -19.74,
-   "rend_medio_pct": 0.0,
-   "t": 0.0,
-   "rend40_pct": 0.0,
-   "t40": 0.0
+   "chiusi": 2,
+   "aperti": 8,
+   "pnl": -5.3,
+   "rend_medio_pct": -13.24,
+   "t": -0.22,
+   "rend40_pct": -13.24,
+   "t40": -0.22
   }
  ],
  "aperte": [
   {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-   "side": "N",
-   "entry_price": 0.58,
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Zhang Guoqing be the next member of China’s Politburo Standing Committee?",
+   "side": "Y",
+   "entry_price": 0.6,
    "importo": 20.0,
-   "opened": "2026-12-09T04:59:58"
+   "opened": "2026-12-09T05:33:59"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-   "side": "N",
-   "entry_price": 0.58,
+   "rule_id": "84fb9952fb",
+   "market_nome": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
+   "side": "Y",
+   "entry_price": 0.6,
    "importo": 20.0,
-   "opened": "2026-12-09T04:59:58"
+   "opened": "2026-12-09T05:17:04"
   },
   {
    "rule_id": "d3de059f5c",
@@ -410,14 +410,6 @@
    "opened": "2026-12-06T21:28:22"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Israel x Iran ceasefire continues through December 15?",
-   "side": "Y",
-   "entry_price": 0.9,
-   "importo": 20.0,
-   "opened": "2026-12-06T05:08:58"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -427,6 +419,36 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "side": "N",
+   "entry_price": 0.58,
+   "exit_price": 0.999,
+   "pnl": 14.4483,
+   "closed": "2026-12-09T05:33:58",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "side": "N",
+   "entry_price": 0.58,
+   "exit_price": 0.999,
+   "pnl": 14.4483,
+   "closed": "2026-12-09T05:33:58",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Israel x Iran ceasefire continues through December 15?",
+   "side": "Y",
+   "entry_price": 0.9,
+   "exit_price": 0.95,
+   "pnl": 1.1111,
+   "closed": "2026-12-09T05:17:02",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Bitcoin Up or Down - December 8, 8:00PM-12:00AM ET",
@@ -795,36 +817,6 @@
    "exit_price": 0.11,
    "pnl": -1.6667,
    "closed": "2026-12-07T18:25:16",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the RSA-2048 challenge number be factored by December 31, 2028?",
-   "side": "Y",
-   "entry_price": 0.24,
-   "exit_price": 0.23,
-   "pnl": -0.8333,
-   "closed": "2026-12-07T11:02:04",
-   "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Li Qiang be the next General Secretary of the Chinese Communist Party?",
-   "side": "Y",
-   "entry_price": 0.111,
-   "exit_price": 0.031,
-   "pnl": -14.4144,
-   "closed": "2026-12-07T11:02:04",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "US x Iran effective ceasefire continues through December 7, 2026?",
-   "side": "N",
-   "entry_price": 0.21,
-   "exit_price": 0.11,
-   "pnl": -9.5238,
-   "closed": "2026-12-07T09:37:48",
    "motivo": "uscita a tempo 24h"
   }
  ]
