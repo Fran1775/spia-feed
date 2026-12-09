@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T09:07:01",
+ "generated_at": "2026-12-09T09:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 446,
-   "aperti": 14,
-   "pnl": 84.54,
-   "rend_medio_pct": 0.95,
-   "t": 0.21,
-   "rend40_pct": -2.88,
-   "t40": -0.31
+   "chiusi": 447,
+   "aperti": 13,
+   "pnl": 82.57,
+   "rend_medio_pct": 0.92,
+   "t": 0.2,
+   "rend40_pct": -5.09,
+   "t40": -0.56
   },
   {
    "id": "d3de059f5c",
@@ -338,14 +338,6 @@
    "opened": "2026-12-08T21:03:22"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Marine Le Pen French presidential odds leader on December 31?",
-   "side": "N",
-   "entry_price": 0.465,
-   "importo": 20.0,
-   "opened": "2026-12-08T09:16:31"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
    "side": "Y",
@@ -427,6 +419,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Marine Le Pen French presidential odds leader on December 31?",
+   "side": "N",
+   "entry_price": 0.465,
+   "exit_price": 0.419,
+   "pnl": -1.9785,
+   "closed": "2026-12-09T09:21:24",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Bitcoin Up or Down - December 9, 3:00AM-4:00AM ET",
@@ -816,16 +818,6 @@
    "pnl": 20.7755,
    "closed": "2026-12-08T04:05:31",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B200 rental price in March 2027 be above $10.50?",
-   "side": "N",
-   "entry_price": 0.82,
-   "exit_price": 0.79,
-   "pnl": -0.7317,
-   "closed": "2026-12-08T04:05:30",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
