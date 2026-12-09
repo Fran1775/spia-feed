@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T08:37:01",
+ "generated_at": "2026-12-09T09:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 444,
-   "aperti": 15,
-   "pnl": 104.25,
-   "rend_medio_pct": 1.17,
-   "t": 0.26,
-   "rend40_pct": -0.07,
-   "t40": -0.01
+   "chiusi": 446,
+   "aperti": 14,
+   "pnl": 84.54,
+   "rend_medio_pct": 0.95,
+   "t": 0.21,
+   "rend40_pct": -2.88,
+   "t40": -0.31
   },
   {
    "id": "d3de059f5c",
@@ -95,16 +95,24 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 6,
-   "aperti": 11,
-   "pnl": 0.47,
-   "rend_medio_pct": 0.39,
-   "t": 0.01,
-   "rend40_pct": 0.39,
-   "t40": 0.01
+   "chiusi": 8,
+   "aperti": 10,
+   "pnl": 10.81,
+   "rend_medio_pct": 6.76,
+   "t": 0.3,
+   "rend40_pct": 6.76,
+   "t40": 0.3
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Elon Musk post 90-114 tweets from December 7 to December 9, 2026?",
+   "side": "N",
+   "entry_price": 0.34,
+   "importo": 20.0,
+   "opened": "2026-12-09T09:04:33"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
@@ -144,14 +152,6 @@
    "entry_price": 0.5,
    "importo": 20.0,
    "opened": "2026-12-09T08:12:37"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down - December 9, 12:00AM-4:00AM ET",
-   "side": "Y",
-   "entry_price": 0.9,
-   "importo": 20.0,
-   "opened": "2026-12-09T07:28:35"
   },
   {
    "rule_id": "d3de059f5c",
@@ -339,27 +339,11 @@
   },
   {
    "rule_id": "a042d572b3",
-   "market_nome": "Will Thomas Aeschi win the Swiss Federal Council by-election?",
-   "side": "Y",
-   "entry_price": 0.1,
-   "importo": 20.0,
-   "opened": "2026-12-08T10:41:59"
-  },
-  {
-   "rule_id": "a042d572b3",
    "market_nome": "Marine Le Pen French presidential odds leader on December 31?",
    "side": "N",
    "entry_price": 0.465,
    "importo": 20.0,
    "opened": "2026-12-08T09:16:31"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $3.20?",
-   "side": "N",
-   "entry_price": 0.66,
-   "importo": 20.0,
-   "opened": "2026-12-08T08:59:15"
   },
   {
    "rule_id": "84fb9952fb",
@@ -443,6 +427,46 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 9, 3:00AM-4:00AM ET",
+   "side": "Y",
+   "entry_price": 0.71,
+   "exit_price": 0.999,
+   "pnl": 8.1408,
+   "closed": "2026-12-09T09:04:33",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $3.20?",
+   "side": "N",
+   "entry_price": 0.66,
+   "exit_price": 0.65,
+   "pnl": -0.303,
+   "closed": "2026-12-09T09:04:32",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Thomas Aeschi win the Swiss Federal Council by-election?",
+   "side": "Y",
+   "entry_price": 0.1,
+   "exit_price": 0.003,
+   "pnl": -19.4,
+   "closed": "2026-12-09T09:04:32",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 9, 12:00AM-4:00AM ET",
+   "side": "Y",
+   "entry_price": 0.9,
+   "exit_price": 0.999,
+   "pnl": 2.2,
+   "closed": "2026-12-09T08:47:34",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "David Lisnard French presidential odds leader on December 31?",
@@ -802,46 +826,6 @@
    "pnl": -0.7317,
    "closed": "2026-12-08T04:05:30",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B300 rental price in March 2027 be above $13.00?",
-   "side": "Y",
-   "entry_price": 0.25,
-   "exit_price": 0.2,
-   "pnl": -4.0,
-   "closed": "2026-12-08T03:48:33",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H200 rental price in February 2027 be above $6.00?",
-   "side": "Y",
-   "entry_price": 0.53,
-   "exit_price": 0.46,
-   "pnl": -2.6415,
-   "closed": "2026-12-08T03:31:40",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Heat vs. Pacers",
-   "side": "N",
-   "entry_price": 0.55,
-   "exit_price": 0.999,
-   "pnl": 16.3272,
-   "closed": "2026-12-08T02:23:48",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Tiger Woods play in a PGA Tournament in 2026?",
-   "side": "Y",
-   "entry_price": 0.179,
-   "exit_price": 0.006,
-   "pnl": -19.3296,
-   "closed": "2026-12-08T01:49:59",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
