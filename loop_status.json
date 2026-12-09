@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T03:37:01",
+ "generated_at": "2026-12-09T04:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 439,
+   "chiusi": 440,
    "aperti": 15,
-   "pnl": 44.98,
-   "rend_medio_pct": 0.51,
+   "pnl": 42.48,
+   "rend_medio_pct": 0.48,
    "t": 0.11,
-   "rend40_pct": -4.12,
-   "t40": -0.48
+   "rend40_pct": -6.31,
+   "t40": -0.75
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin Up or Down - December 8, 8:00PM-12:00AM ET",
+   "side": "Y",
+   "entry_price": 0.29,
+   "importo": 20.0,
+   "opened": "2026-12-09T03:52:02"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Elon Musk post 115-139 tweets from December 7 to December 9, 2026?",
@@ -330,14 +338,6 @@
    "opened": "2026-12-08T05:30:16"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $9.00?",
-   "side": "N",
-   "entry_price": 0.16,
-   "importo": 20.0,
-   "opened": "2026-12-08T03:48:35"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Russia military action against an EU country by December 31, 2027?",
    "side": "Y",
@@ -419,6 +419,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $9.00?",
+   "side": "N",
+   "entry_price": 0.16,
+   "exit_price": 0.14,
+   "pnl": -2.5,
+   "closed": "2026-12-09T03:52:00",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.20?",
@@ -808,16 +818,6 @@
    "pnl": 5.6522,
    "closed": "2026-12-07T07:06:58",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Manchester United be relegated from the 2026-27 Premier League?",
-   "side": "Y",
-   "entry_price": 0.21,
-   "exit_price": 0.106,
-   "pnl": -9.9048,
-   "closed": "2026-12-07T05:43:27",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
