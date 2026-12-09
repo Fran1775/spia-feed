@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T10:07:01",
+ "generated_at": "2026-12-09T10:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 448,
+   "chiusi": 450,
    "aperti": 14,
-   "pnl": 95.73,
-   "rend_medio_pct": 1.07,
-   "t": 0.24,
-   "rend40_pct": -2.31,
-   "t40": -0.25
+   "pnl": 110.74,
+   "rend_medio_pct": 1.23,
+   "t": 0.27,
+   "rend40_pct": 0.72,
+   "t40": 0.08
   },
   {
    "id": "d3de059f5c",
@@ -95,47 +95,55 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 9,
-   "aperti": 11,
-   "pnl": 23.98,
-   "rend_medio_pct": 13.32,
-   "t": 0.64,
-   "rend40_pct": 13.32,
-   "t40": 0.64
+   "chiusi": 11,
+   "aperti": 12,
+   "pnl": 38.99,
+   "rend_medio_pct": 17.72,
+   "t": 1.03,
+   "rend40_pct": 17.72,
+   "t40": 1.03
   }
  ],
  "aperte": [
   {
    "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down - December 9, 4:50AM-4:55AM ET",
-   "side": "Y",
+   "market_nome": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kickoff: Southeast Asia - Qualifier Playoffs",
+   "side": "N",
    "entry_price": 0.72,
    "importo": 20.0,
-   "opened": "2026-12-09T09:54:54"
+   "opened": "2026-12-09T10:28:12"
   },
   {
    "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin Up or Down - December 9, 4:50AM-4:55AM ET",
-   "side": "Y",
+   "market_nome": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kickoff: Southeast Asia - Qualifier Playoffs",
+   "side": "N",
    "entry_price": 0.72,
    "importo": 20.0,
-   "opened": "2026-12-09T09:54:54"
+   "opened": "2026-12-09T10:28:12"
   },
   {
    "rule_id": "d3de059f5c",
-   "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Jersey vs Uganda",
+   "market_nome": "Will Bitcoin dip to $46,000 December 7-13?",
    "side": "N",
-   "entry_price": 0.73,
+   "entry_price": 0.493,
    "importo": 20.0,
-   "opened": "2026-12-09T09:37:54"
+   "opened": "2026-12-09T10:11:44"
   },
   {
    "rule_id": "a042d572b3",
-   "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Jersey vs Uganda",
-   "side": "N",
-   "entry_price": 0.73,
+   "market_nome": "Will Bitcoin dip to $46,000 December 7-13?",
+   "side": "Y",
+   "entry_price": 0.535,
    "importo": 20.0,
-   "opened": "2026-12-09T09:37:54"
+   "opened": "2026-12-09T10:11:44"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "W35 Singapore: Alana Subasic vs Heerae Im",
+   "side": "N",
+   "entry_price": 0.8,
+   "importo": 20.0,
+   "opened": "2026-12-09T10:11:44"
   },
   {
    "rule_id": "a042d572b3",
@@ -435,6 +443,46 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 9, 4:50AM-4:55AM ET",
+   "side": "Y",
+   "entry_price": 0.72,
+   "exit_price": 1.0,
+   "pnl": 7.7778,
+   "closed": "2026-12-09T10:11:43",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin Up or Down - December 9, 4:50AM-4:55AM ET",
+   "side": "Y",
+   "entry_price": 0.72,
+   "exit_price": 1.0,
+   "pnl": 7.7778,
+   "closed": "2026-12-09T10:11:43",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Jersey vs Uganda",
+   "side": "N",
+   "entry_price": 0.73,
+   "exit_price": 0.994,
+   "pnl": 7.2329,
+   "closed": "2026-12-09T10:11:42",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Jersey vs Uganda",
+   "side": "N",
+   "entry_price": 0.73,
+   "exit_price": 0.994,
+   "pnl": 7.2329,
+   "closed": "2026-12-09T10:11:42",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Canada vs Italy",
@@ -794,46 +842,6 @@
    "pnl": 0.5064,
    "closed": "2026-12-08T09:16:30",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B200 rental price in March 2027 be above $10.00?",
-   "side": "N",
-   "entry_price": 0.75,
-   "exit_price": 0.74,
-   "pnl": -0.2666,
-   "closed": "2026-12-08T08:59:14",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Natus Vincere Win the PGL Major Singapore 2026?",
-   "side": "N",
-   "entry_price": 0.89,
-   "exit_price": 0.871,
-   "pnl": -0.427,
-   "closed": "2026-12-08T08:08:18",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin quantum-resistant upgrade activated by December 31, 2027?",
-   "side": "Y",
-   "entry_price": 0.37,
-   "exit_price": 0.35,
-   "pnl": -1.0811,
-   "closed": "2026-12-08T07:51:21",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Milica Vasiljević Blagojević be the next Prime Minister of Serbia?",
-   "side": "Y",
-   "entry_price": 0.219,
-   "exit_price": 0.094,
-   "pnl": -11.4155,
-   "closed": "2026-12-08T05:30:14",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
