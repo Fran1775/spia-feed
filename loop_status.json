@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:07:01",
+ "generated_at": "2026-12-09T12:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,23 +95,31 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 12,
-   "aperti": 14,
-   "pnl": 43.99,
-   "rend_medio_pct": 18.33,
-   "t": 1.16,
-   "rend40_pct": 18.33,
-   "t40": 1.16
+   "chiusi": 13,
+   "aperti": 15,
+   "pnl": 23.99,
+   "rend_medio_pct": 9.23,
+   "t": 0.54,
+   "rend40_pct": 9.23,
+   "t40": 0.54
   }
  ],
  "aperte": [
   {
    "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down - December 9, 6:00AM-7:00AM ET",
+   "market_nome": "Counter-Strike: Abyssal vs Rooster (BO3) - ESL Challenger League Oceania Cup #4 Playoffs",
    "side": "N",
-   "entry_price": 0.71,
+   "entry_price": 0.8,
    "importo": 20.0,
-   "opened": "2026-12-09T11:51:31"
+   "opened": "2026-12-09T12:08:02"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Trnava 2: Max Wiskandt vs Vadym Ursu",
+   "side": "N",
+   "entry_price": 0.69,
+   "importo": 20.0,
+   "opened": "2026-12-09T12:08:01"
   },
   {
    "rule_id": "d3de059f5c",
@@ -467,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 9, 6:00AM-7:00AM ET",
+   "side": "N",
+   "entry_price": 0.71,
+   "exit_price": 0.0,
+   "pnl": -20.0,
+   "closed": "2026-12-09T12:08:01",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "W35 Singapore: Alana Subasic vs Heerae Im",
@@ -856,16 +874,6 @@
    "pnl": -4.2105,
    "closed": "2026-12-08T21:03:19",
    "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B200 rental price in January 2027 be above $10.00?",
-   "side": "Y",
-   "entry_price": 0.17,
-   "exit_price": 0.17,
-   "pnl": 0.0,
-   "closed": "2026-12-08T10:24:54",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
