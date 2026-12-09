@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T06:07:01",
+ "generated_at": "2026-12-09T06:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,16 +95,40 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 2,
-   "aperti": 8,
-   "pnl": -5.3,
-   "rend_medio_pct": -13.24,
-   "t": -0.22,
-   "rend40_pct": -13.24,
-   "t40": -0.22
+   "chiusi": 3,
+   "aperti": 11,
+   "pnl": 1.7,
+   "rend_medio_pct": 2.84,
+   "t": 0.07,
+   "rend40_pct": 2.84,
+   "t40": 0.07
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 9, 1:15AM-1:30AM ET",
+   "side": "Y",
+   "entry_price": 0.71,
+   "importo": 20.0,
+   "opened": "2026-12-09T06:24:59"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Jugoslav Gašić be the next Prime Minister of Serbia?",
+   "side": "Y",
+   "entry_price": 0.789,
+   "importo": 20.0,
+   "opened": "2026-12-09T06:07:56"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Elon Musk post 90-114 tweets from December 7 to December 9, 2026?",
+   "side": "Y",
+   "entry_price": 0.49,
+   "importo": 20.0,
+   "opened": "2026-12-09T06:07:56"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Zhang Guoqing be the next member of China’s Politburo Standing Committee?",
@@ -419,6 +443,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Nonthaburi 3: Seong-Chan Hong vs Maximus Jones",
+   "side": "N",
+   "entry_price": 0.74,
+   "exit_price": 0.999,
+   "pnl": 7.0,
+   "closed": "2026-12-09T06:24:58",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North America Cup #4 Playoffs",
@@ -807,16 +841,6 @@
    "exit_price": 0.5,
    "pnl": -1.1321,
    "closed": "2026-12-07T21:33:57",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Satoshi move any Bitcoin by June 30, 2027?",
-   "side": "Y",
-   "entry_price": 0.12,
-   "exit_price": 0.11,
-   "pnl": -1.6667,
-   "closed": "2026-12-07T18:25:16",
    "motivo": "uscita a tempo 24h"
   }
  ]
