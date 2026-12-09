@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:37:01",
+ "generated_at": "2026-12-09T17:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 457,
+   "chiusi": 458,
    "aperti": 15,
-   "pnl": 97.33,
-   "rend_medio_pct": 1.06,
-   "t": 0.24,
-   "rend40_pct": 1.14,
-   "t40": 0.11
+   "pnl": 77.4,
+   "rend_medio_pct": 0.84,
+   "t": 0.19,
+   "rend40_pct": -0.61,
+   "t40": -0.06
   },
   {
    "id": "d3de059f5c",
@@ -95,16 +95,32 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 21,
+   "chiusi": 22,
    "aperti": 15,
-   "pnl": -12.88,
-   "rend_medio_pct": -3.07,
-   "t": -0.2,
-   "rend40_pct": -3.07,
-   "t40": -0.2
+   "pnl": 16.24,
+   "rend_medio_pct": 3.69,
+   "t": 0.23,
+   "rend40_pct": 3.69,
+   "t40": 0.23
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin dip to $42,500 in December?",
+   "side": "N",
+   "entry_price": 0.672,
+   "importo": 20.0,
+   "opened": "2026-12-09T16:51:44"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin dip to $42,500 in December?",
+   "side": "N",
+   "entry_price": 0.672,
+   "importo": 20.0,
+   "opened": "2026-12-09T16:51:44"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "International League T20: Sharjah Warriors vs Abu Dhabi Knight Riders",
@@ -178,14 +194,6 @@
    "opened": "2026-12-09T14:21:23"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the price of Bitcoin be above $50,000 on December 9?",
-   "side": "N",
-   "entry_price": 0.625,
-   "importo": 20.0,
-   "opened": "2026-12-09T13:47:59"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Real Betis Balompié win on 2026-12-09?",
    "side": "Y",
@@ -198,14 +206,6 @@
    "market_nome": "Will Real Betis Balompié win on 2026-12-09?",
    "side": "N",
    "entry_price": 0.65,
-   "importo": 20.0,
-   "opened": "2026-12-09T12:57:49"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the price of Bitcoin be above $50,000 on December 9?",
-   "side": "Y",
-   "entry_price": 0.406,
    "importo": 20.0,
    "opened": "2026-12-09T12:57:49"
   },
@@ -475,6 +475,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be above $50,000 on December 9?",
+   "side": "Y",
+   "entry_price": 0.406,
+   "exit_price": 0.997,
+   "pnl": 29.1133,
+   "closed": "2026-12-09T16:51:44",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the price of Bitcoin be above $50,000 on December 9?",
+   "side": "N",
+   "entry_price": 0.625,
+   "exit_price": 0.002,
+   "pnl": -19.936,
+   "closed": "2026-12-09T16:51:44",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Elon Musk post 115-139 tweets from December 7 to December 9, 2026?",
@@ -853,26 +873,6 @@
    "exit_price": 0.999,
    "pnl": 14.4483,
    "closed": "2026-12-09T05:33:58",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Israel x Iran ceasefire continues through December 15?",
-   "side": "Y",
-   "entry_price": 0.9,
-   "exit_price": 0.95,
-   "pnl": 1.1111,
-   "closed": "2026-12-09T05:17:02",
-   "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down - December 8, 8:00PM-12:00AM ET",
-   "side": "N",
-   "entry_price": 0.78,
-   "exit_price": 0.01,
-   "pnl": -19.7436,
-   "closed": "2026-12-09T04:59:58",
    "motivo": "prezzo a fine corsa"
   }
  ]
