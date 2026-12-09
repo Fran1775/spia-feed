@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T13:37:01",
+ "generated_at": "2026-12-09T14:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 451,
+   "chiusi": 452,
    "aperti": 15,
-   "pnl": 120.13,
-   "rend_medio_pct": 1.33,
-   "t": 0.3,
-   "rend40_pct": 1.18,
-   "t40": 0.13
+   "pnl": 127.9,
+   "rend_medio_pct": 1.41,
+   "t": 0.32,
+   "rend40_pct": 2.33,
+   "t40": 0.25
   },
   {
    "id": "d3de059f5c",
@@ -95,16 +95,32 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 15,
+   "chiusi": 16,
    "aperti": 15,
-   "pnl": -15.47,
-   "rend_medio_pct": -5.16,
-   "t": -0.29,
-   "rend40_pct": -5.16,
-   "t40": -0.29
+   "pnl": -7.69,
+   "rend_medio_pct": -2.4,
+   "t": -0.14,
+   "rend40_pct": -2.4,
+   "t40": -0.14
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the price of Bitcoin be above $50,000 on December 9?",
+   "side": "N",
+   "entry_price": 0.625,
+   "importo": 20.0,
+   "opened": "2026-12-09T13:47:59"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Next Gen ATP Finals, Group B: Moise Kouame vs Pierluigi Basile",
+   "side": "N",
+   "entry_price": 0.51,
+   "importo": 20.0,
+   "opened": "2026-12-09T13:47:59"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Real Betis Balompié win on 2026-12-09?",
@@ -160,22 +176,6 @@
    "entry_price": 0.76,
    "importo": 20.0,
    "opened": "2026-12-09T11:01:41"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kickoff: Southeast Asia - Qualifier Playoffs",
-   "side": "N",
-   "entry_price": 0.72,
-   "importo": 20.0,
-   "opened": "2026-12-09T10:28:12"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kickoff: Southeast Asia - Qualifier Playoffs",
-   "side": "N",
-   "entry_price": 0.72,
-   "importo": 20.0,
-   "opened": "2026-12-09T10:28:12"
   },
   {
    "rule_id": "d3de059f5c",
@@ -475,6 +475,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kickoff: Southeast Asia - Qualifier Playoffs",
+   "side": "N",
+   "entry_price": 0.72,
+   "exit_price": 1.0,
+   "pnl": 7.7778,
+   "closed": "2026-12-09T13:47:59",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kickoff: Southeast Asia - Qualifier Playoffs",
+   "side": "N",
+   "entry_price": 0.72,
+   "exit_price": 1.0,
+   "pnl": 7.7778,
+   "closed": "2026-12-09T13:47:58",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
@@ -853,26 +873,6 @@
    "exit_price": 0.01,
    "pnl": -19.759,
    "closed": "2026-12-08T21:54:48",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Discord not IPO by December 31, 2027?",
-   "side": "N",
-   "entry_price": 0.158,
-   "exit_price": 0.204,
-   "pnl": 5.8228,
-   "closed": "2026-12-08T21:54:47",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will FC Barcelona vs. Manchester City FC end in a draw?",
-   "side": "Y",
-   "entry_price": 0.22,
-   "exit_price": 0.01,
-   "pnl": -19.0909,
-   "closed": "2026-12-08T21:54:47",
    "motivo": "prezzo a fine corsa"
   }
  ]
