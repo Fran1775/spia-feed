@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T04:37:01",
+ "generated_at": "2026-12-09T05:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 440,
+   "chiusi": 441,
    "aperti": 15,
-   "pnl": 42.48,
-   "rend_medio_pct": 0.48,
-   "t": 0.11,
-   "rend40_pct": -6.31,
-   "t40": -0.75
+   "pnl": 90.75,
+   "rend_medio_pct": 1.03,
+   "t": 0.23,
+   "rend40_pct": -3.73,
+   "t40": -0.38
   },
   {
    "id": "d3de059f5c",
@@ -95,9 +95,9 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 0,
+   "chiusi": 1,
    "aperti": 9,
-   "pnl": 0,
+   "pnl": -19.74,
    "rend_medio_pct": 0.0,
    "t": 0.0,
    "rend40_pct": 0.0,
@@ -105,6 +105,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "side": "N",
+   "entry_price": 0.58,
+   "importo": 20.0,
+   "opened": "2026-12-09T04:59:58"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "side": "N",
+   "entry_price": 0.58,
+   "importo": 20.0,
+   "opened": "2026-12-09T04:59:58"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Lindsay Clancy be the #1 searched person on Google in the US this year?",
@@ -115,27 +131,11 @@
   },
   {
    "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin Up or Down - December 8, 8:00PM-12:00AM ET",
-   "side": "Y",
-   "entry_price": 0.29,
-   "importo": 20.0,
-   "opened": "2026-12-09T03:52:02"
-  },
-  {
-   "rule_id": "a042d572b3",
    "market_nome": "Will Elon Musk post 115-139 tweets from December 7 to December 9, 2026?",
    "side": "N",
    "entry_price": 0.47,
    "importo": 20.0,
    "opened": "2026-12-09T03:34:58"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down - December 8, 8:00PM-12:00AM ET",
-   "side": "N",
-   "entry_price": 0.78,
-   "importo": 20.0,
-   "opened": "2026-12-09T03:00:47"
   },
   {
    "rule_id": "d3de059f5c",
@@ -427,6 +427,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 8, 8:00PM-12:00AM ET",
+   "side": "N",
+   "entry_price": 0.78,
+   "exit_price": 0.01,
+   "pnl": -19.7436,
+   "closed": "2026-12-09T04:59:58",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin Up or Down - December 8, 8:00PM-12:00AM ET",
+   "side": "Y",
+   "entry_price": 0.29,
+   "exit_price": 0.99,
+   "pnl": 48.2758,
+   "closed": "2026-12-09T04:59:58",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $9.00?",
@@ -805,26 +825,6 @@
    "exit_price": 0.11,
    "pnl": -9.5238,
    "closed": "2026-12-07T09:37:48",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "P vs BQP not solved by end of 2027?",
-   "side": "N",
-   "entry_price": 0.29,
-   "exit_price": 0.27,
-   "pnl": -1.3793,
-   "closed": "2026-12-07T07:23:43",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
-   "side": "Y",
-   "entry_price": 0.46,
-   "exit_price": 0.59,
-   "pnl": 5.6522,
-   "closed": "2026-12-07T07:06:58",
    "motivo": "uscita a tempo 24h"
   }
  ]
