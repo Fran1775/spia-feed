@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:37:01",
+ "generated_at": "2026-12-09T23:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 464,
+   "chiusi": 465,
    "aperti": 15,
-   "pnl": 56.11,
-   "rend_medio_pct": 0.6,
-   "t": 0.14,
-   "rend40_pct": -4.54,
-   "t40": -0.4
+   "pnl": 77.73,
+   "rend_medio_pct": 0.84,
+   "t": 0.19,
+   "rend40_pct": -4.43,
+   "t40": -0.39
   },
   {
    "id": "d3de059f5c",
@@ -107,11 +107,11 @@
  "aperte": [
   {
    "rule_id": "a042d572b3",
-   "market_nome": "W15 Lima: Anais Gabriel vs Maria Sofia Madrid Rocca",
-   "side": "Y",
-   "entry_price": 0.48,
+   "market_nome": "Will Bitcoin reach $54,000 December 7-13?",
+   "side": "N",
+   "entry_price": 0.66,
    "importo": 20.0,
-   "opened": "2026-12-09T22:11:05"
+   "opened": "2026-12-09T23:01:13"
   },
   {
    "rule_id": "84fb9952fb",
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "W15 Lima: Anais Gabriel vs Maria Sofia Madrid Rocca",
+   "side": "Y",
+   "entry_price": 0.48,
+   "exit_price": 0.999,
+   "pnl": 21.625,
+   "closed": "2026-12-09T23:01:13",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
@@ -864,16 +874,6 @@
    "pnl": 13.1666,
    "closed": "2026-12-09T09:54:53",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Marine Le Pen French presidential odds leader on December 31?",
-   "side": "N",
-   "entry_price": 0.465,
-   "exit_price": 0.419,
-   "pnl": -1.9785,
-   "closed": "2026-12-09T09:21:24",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
