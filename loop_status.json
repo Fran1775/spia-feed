@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T14:37:01",
+ "generated_at": "2026-12-09T15:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 453,
+   "chiusi": 454,
    "aperti": 15,
-   "pnl": 108.36,
-   "rend_medio_pct": 1.2,
-   "t": 0.27,
-   "rend40_pct": 1.07,
-   "t40": 0.11
+   "pnl": 114.67,
+   "rend_medio_pct": 1.26,
+   "t": 0.28,
+   "rend40_pct": 2.07,
+   "t40": 0.22
   },
   {
    "id": "d3de059f5c",
@@ -95,16 +95,32 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 17,
+   "chiusi": 18,
    "aperti": 15,
-   "pnl": -0.33,
-   "rend_medio_pct": -0.1,
-   "t": -0.01,
-   "rend40_pct": -0.1,
-   "t40": -0.01
+   "pnl": 5.98,
+   "rend_medio_pct": 1.66,
+   "t": 0.11,
+   "rend40_pct": 1.66,
+   "t40": 0.11
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin reach $52,500 in December?",
+   "side": "Y",
+   "entry_price": 0.81,
+   "importo": 20.0,
+   "opened": "2026-12-09T14:55:02"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin reach $52,500 in December?",
+   "side": "Y",
+   "entry_price": 0.81,
+   "importo": 20.0,
+   "opened": "2026-12-09T14:55:02"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Bitcoin reach $52,000 December 7-13?",
@@ -176,22 +192,6 @@
    "entry_price": 0.62,
    "importo": 20.0,
    "opened": "2026-12-09T11:51:31"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Seoul Thunders vs. KCC Egis",
-   "side": "N",
-   "entry_price": 0.76,
-   "importo": 20.0,
-   "opened": "2026-12-09T11:01:41"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Seoul Thunders vs. KCC Egis",
-   "side": "N",
-   "entry_price": 0.76,
-   "importo": 20.0,
-   "opened": "2026-12-09T11:01:41"
   },
   {
    "rule_id": "d3de059f5c",
@@ -475,6 +475,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Seoul Thunders vs. KCC Egis",
+   "side": "N",
+   "entry_price": 0.76,
+   "exit_price": 1.0,
+   "pnl": 6.3158,
+   "closed": "2026-12-09T14:55:02",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Seoul Thunders vs. KCC Egis",
+   "side": "N",
+   "entry_price": 0.76,
+   "exit_price": 1.0,
+   "pnl": 6.3158,
+   "closed": "2026-12-09T14:55:02",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Bitcoin Up or Down on December 9?",
@@ -854,26 +874,6 @@
    "pnl": 5.7027,
    "closed": "2026-12-09T01:35:57",
    "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Russia military action against an EU country by December 31, 2027?",
-   "side": "Y",
-   "entry_price": 0.34,
-   "exit_price": 0.34,
-   "pnl": 0.0,
-   "closed": "2026-12-08T22:29:04",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will FC Barcelona vs. Manchester City FC end in a draw?",
-   "side": "Y",
-   "entry_price": 0.22,
-   "exit_price": 0.01,
-   "pnl": -19.0909,
-   "closed": "2026-12-08T21:54:48",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
