@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T07:07:01",
+ "generated_at": "2026-12-09T07:37:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 4,
-   "aperti": 10,
+   "aperti": 11,
    "pnl": 9.87,
    "rend_medio_pct": 12.34,
    "t": 0.38,
@@ -105,6 +105,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 9, 12:00AM-4:00AM ET",
+   "side": "Y",
+   "entry_price": 0.9,
+   "importo": 20.0,
+   "opened": "2026-12-09T07:28:35"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Jugoslav Gašić be the next Prime Minister of Serbia?",
