@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T06:37:01",
+ "generated_at": "2026-12-09T07:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,24 +95,16 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 3,
-   "aperti": 11,
-   "pnl": 1.7,
-   "rend_medio_pct": 2.84,
-   "t": 0.07,
-   "rend40_pct": 2.84,
-   "t40": 0.07
+   "chiusi": 4,
+   "aperti": 10,
+   "pnl": 9.87,
+   "rend_medio_pct": 12.34,
+   "t": 0.38,
+   "rend40_pct": 12.34,
+   "t40": 0.38
   }
  ],
  "aperte": [
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down - December 9, 1:15AM-1:30AM ET",
-   "side": "Y",
-   "entry_price": 0.71,
-   "importo": 20.0,
-   "opened": "2026-12-09T06:24:59"
-  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Jugoslav Gašić be the next Prime Minister of Serbia?",
@@ -443,6 +435,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 9, 1:15AM-1:30AM ET",
+   "side": "Y",
+   "entry_price": 0.71,
+   "exit_price": 1.0,
+   "pnl": 8.169,
+   "closed": "2026-12-09T06:42:02",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Nonthaburi 3: Seong-Chan Hong vs Maximus Jones",
@@ -830,16 +832,6 @@
    "entry_price": 0.29,
    "exit_price": 0.18,
    "pnl": -7.5862,
-   "closed": "2026-12-07T21:33:57",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will FC Barcelona win on 2026-12-08?",
-   "side": "N",
-   "entry_price": 0.53,
-   "exit_price": 0.5,
-   "pnl": -1.1321,
    "closed": "2026-12-07T21:33:57",
    "motivo": "uscita a tempo 24h"
   }
