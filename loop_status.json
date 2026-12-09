@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T02:37:01",
+ "generated_at": "2026-12-09T03:07:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 438,
-   "aperti": 12,
+   "aperti": 15,
    "pnl": 44.98,
    "rend_medio_pct": 0.51,
    "t": 0.11,
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 0,
-   "aperti": 0,
+   "aperti": 8,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -105,6 +105,94 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 8, 8:00PM-12:00AM ET",
+   "side": "N",
+   "entry_price": 0.78,
+   "importo": 20.0,
+   "opened": "2026-12-09T03:00:47"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Ethereum quantum-resistant signature upgrade activated by December 31, 2027?",
+   "side": "Y",
+   "entry_price": 0.69,
+   "importo": 20.0,
+   "opened": "2026-12-09T02:43:44"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "La Paz: Nicolas Jarry vs Lorenzo Claverie",
+   "side": "N",
+   "entry_price": 0.5,
+   "importo": 20.0,
+   "opened": "2026-12-09T02:43:44"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Jensen Huang rank in Google’s Top 5 Most Searched People of 2026?",
+   "side": "N",
+   "entry_price": 0.64,
+   "importo": 20.0,
+   "opened": "2026-12-09T02:43:44"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Israel military action against Syria by December 31, 2026?",
+   "side": "N",
+   "entry_price": 0.58,
+   "importo": 20.0,
+   "opened": "2026-12-09T02:43:43"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Israel military action against Syria by December 31, 2026?",
+   "side": "Y",
+   "entry_price": 0.44,
+   "importo": 20.0,
+   "opened": "2026-12-09T02:43:43"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Next Israeli government formed by December 10, 2026?",
+   "side": "Y",
+   "entry_price": 0.8,
+   "importo": 20.0,
+   "opened": "2026-12-09T02:43:43"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Next Israeli government formed by December 10, 2026?",
+   "side": "Y",
+   "entry_price": 0.8,
+   "importo": 20.0,
+   "opened": "2026-12-09T02:43:43"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down on December 9?",
+   "side": "Y",
+   "entry_price": 0.72,
+   "importo": 20.0,
+   "opened": "2026-12-09T02:43:43"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin Up or Down on December 9?",
+   "side": "N",
+   "entry_price": 0.31,
+   "importo": 20.0,
+   "opened": "2026-12-09T02:43:43"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Elon Musk post 115-139 tweets from December 7 to December 9, 2026?",
+   "side": "Y",
+   "entry_price": 0.54,
+   "importo": 20.0,
+   "opened": "2026-12-09T02:43:43"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.30?",
