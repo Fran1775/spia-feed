@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:07:01",
+ "generated_at": "2026-12-09T22:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 463,
+   "chiusi": 464,
    "aperti": 15,
-   "pnl": 56.51,
-   "rend_medio_pct": 0.61,
+   "pnl": 56.11,
+   "rend_medio_pct": 0.6,
    "t": 0.14,
-   "rend40_pct": -4.58,
-   "t40": -0.41
+   "rend40_pct": -4.54,
+   "t40": -0.4
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "W15 Lima: Anais Gabriel vs Maria Sofia Madrid Rocca",
+   "side": "Y",
+   "entry_price": 0.48,
+   "importo": 20.0,
+   "opened": "2026-12-09T22:11:05"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Israel x Iran ceasefire continues through December 31?",
@@ -394,14 +402,6 @@
    "opened": "2026-12-08T21:54:49"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
-   "side": "N",
-   "entry_price": 0.5,
-   "importo": 20.0,
-   "opened": "2026-12-08T21:54:49"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
    "side": "Y",
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
+   "side": "N",
+   "entry_price": 0.5,
+   "exit_price": 0.49,
+   "pnl": -0.4,
+   "closed": "2026-12-09T22:11:04",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Arsenal FC vs. Real Madrid CF end in a draw?",
@@ -864,16 +874,6 @@
    "pnl": -1.9785,
    "closed": "2026-12-09T09:21:24",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down - December 9, 3:00AM-4:00AM ET",
-   "side": "Y",
-   "entry_price": 0.71,
-   "exit_price": 0.999,
-   "pnl": 8.1408,
-   "closed": "2026-12-09T09:04:33",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
