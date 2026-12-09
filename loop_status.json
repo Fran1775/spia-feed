@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T11:37:01",
+ "generated_at": "2026-12-09T12:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 12,
-   "aperti": 12,
+   "aperti": 14,
    "pnl": 43.99,
    "rend_medio_pct": 18.33,
    "t": 1.16,
@@ -105,6 +105,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 9, 6:00AM-7:00AM ET",
+   "side": "N",
+   "entry_price": 0.71,
+   "importo": 20.0,
+   "opened": "2026-12-09T11:51:31"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Counter-Strike: Spectre Esports vs Tulpar (BO3) - European Pro League Group A",
+   "side": "Y",
+   "entry_price": 0.62,
+   "importo": 20.0,
+   "opened": "2026-12-09T11:51:31"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Seoul Thunders vs. KCC Egis",
