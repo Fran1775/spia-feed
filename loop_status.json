@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:07:01",
+ "generated_at": "2026-12-09T18:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 458,
+   "chiusi": 459,
    "aperti": 15,
-   "pnl": 77.4,
-   "rend_medio_pct": 0.84,
-   "t": 0.19,
-   "rend40_pct": -0.61,
-   "t40": -0.06
+   "pnl": 85.94,
+   "rend_medio_pct": 0.94,
+   "t": 0.21,
+   "rend40_pct": 0.44,
+   "t40": 0.04
   },
   {
    "id": "d3de059f5c",
@@ -95,16 +95,32 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 23,
+   "chiusi": 24,
    "aperti": 15,
-   "pnl": -3.76,
-   "rend_medio_pct": -0.82,
-   "t": -0.05,
-   "rend40_pct": -0.82,
-   "t40": -0.05
+   "pnl": 4.78,
+   "rend_medio_pct": 1.0,
+   "t": 0.06,
+   "rend40_pct": 1.0,
+   "t40": 0.06
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin dip to $45,000 in December?",
+   "side": "N",
+   "entry_price": 0.52,
+   "importo": 20.0,
+   "opened": "2026-12-09T18:15:24"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin reach $57,500 in December?",
+   "side": "Y",
+   "entry_price": 0.42,
+   "importo": 20.0,
+   "opened": "2026-12-09T18:15:24"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Bitcoin dip to $45,000 in December?",
@@ -128,22 +144,6 @@
    "entry_price": 0.672,
    "importo": 20.0,
    "opened": "2026-12-09T16:51:44"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "International League T20: Sharjah Warriors vs Abu Dhabi Knight Riders",
-   "side": "Y",
-   "entry_price": 0.7,
-   "importo": 20.0,
-   "opened": "2026-12-09T16:35:06"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "International League T20: Sharjah Warriors vs Abu Dhabi Knight Riders",
-   "side": "Y",
-   "entry_price": 0.7,
-   "importo": 20.0,
-   "opened": "2026-12-09T16:35:06"
   },
   {
    "rule_id": "d3de059f5c",
@@ -475,6 +475,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "International League T20: Sharjah Warriors vs Abu Dhabi Knight Riders",
+   "side": "Y",
+   "entry_price": 0.7,
+   "exit_price": 0.999,
+   "pnl": 8.5428,
+   "closed": "2026-12-09T18:15:23",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "International League T20: Sharjah Warriors vs Abu Dhabi Knight Riders",
+   "side": "Y",
+   "entry_price": 0.7,
+   "exit_price": 0.999,
+   "pnl": 8.5428,
+   "closed": "2026-12-09T18:15:23",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Counter-Strike: Spectre Esports vs Tulpar (BO3) - European Pro League Group A",
@@ -854,26 +874,6 @@
    "pnl": 8.169,
    "closed": "2026-12-09T06:42:02",
    "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Nonthaburi 3: Seong-Chan Hong vs Maximus Jones",
-   "side": "N",
-   "entry_price": 0.74,
-   "exit_price": 0.999,
-   "pnl": 7.0,
-   "closed": "2026-12-09T06:24:58",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-   "side": "N",
-   "entry_price": 0.58,
-   "exit_price": 0.999,
-   "pnl": 14.4483,
-   "closed": "2026-12-09T05:33:58",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
