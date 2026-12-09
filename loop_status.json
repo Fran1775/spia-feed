@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T15:07:01",
+ "generated_at": "2026-12-09T15:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 454,
+   "chiusi": 455,
    "aperti": 15,
-   "pnl": 114.67,
-   "rend_medio_pct": 1.26,
-   "t": 0.28,
-   "rend40_pct": 2.07,
-   "t40": 0.22
+   "pnl": 95.02,
+   "rend_medio_pct": 1.04,
+   "t": 0.23,
+   "rend40_pct": 0.56,
+   "t40": 0.06
   },
   {
    "id": "d3de059f5c",
@@ -95,16 +95,32 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 18,
+   "chiusi": 19,
    "aperti": 15,
-   "pnl": 5.98,
-   "rend_medio_pct": 1.66,
-   "t": 0.11,
-   "rend40_pct": 1.66,
-   "t40": 0.11
+   "pnl": -13.62,
+   "rend_medio_pct": -3.59,
+   "t": -0.24,
+   "rend40_pct": -3.59,
+   "t40": -0.24
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+   "side": "N",
+   "entry_price": 0.78,
+   "importo": 20.0,
+   "opened": "2026-12-09T15:28:44"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+   "side": "Y",
+   "entry_price": 0.221,
+   "importo": 20.0,
+   "opened": "2026-12-09T15:28:44"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Bitcoin reach $52,500 in December?",
@@ -131,25 +147,9 @@
   },
   {
    "rule_id": "a042d572b3",
-   "market_nome": "Next Gen ATP Finals, Group B: Moise Kouame vs Pierluigi Basile",
-   "side": "N",
-   "entry_price": 0.57,
-   "importo": 20.0,
-   "opened": "2026-12-09T14:21:22"
-  },
-  {
-   "rule_id": "a042d572b3",
    "market_nome": "Will the price of Bitcoin be above $50,000 on December 9?",
    "side": "N",
    "entry_price": 0.625,
-   "importo": 20.0,
-   "opened": "2026-12-09T13:47:59"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Next Gen ATP Finals, Group B: Moise Kouame vs Pierluigi Basile",
-   "side": "N",
-   "entry_price": 0.51,
    "importo": 20.0,
    "opened": "2026-12-09T13:47:59"
   },
@@ -475,6 +475,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Next Gen ATP Finals, Group B: Moise Kouame vs Pierluigi Basile",
+   "side": "N",
+   "entry_price": 0.51,
+   "exit_price": 0.01,
+   "pnl": -19.6078,
+   "closed": "2026-12-09T15:28:44",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Next Gen ATP Finals, Group B: Moise Kouame vs Pierluigi Basile",
+   "side": "N",
+   "entry_price": 0.57,
+   "exit_price": 0.01,
+   "pnl": -19.6491,
+   "closed": "2026-12-09T15:28:44",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Seoul Thunders vs. KCC Egis",
@@ -854,26 +874,6 @@
    "pnl": 0.0,
    "closed": "2026-12-09T02:09:48",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn B300 rental price in January 2027 be above $12.50?",
-   "side": "Y",
-   "entry_price": 0.18,
-   "exit_price": 0.15,
-   "pnl": -3.3333,
-   "closed": "2026-12-09T02:09:48",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "US x Iran effective ceasefire continues through December 7, 2026?",
-   "side": "Y",
-   "entry_price": 0.74,
-   "exit_price": 0.951,
-   "pnl": 5.7027,
-   "closed": "2026-12-09T01:35:57",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
