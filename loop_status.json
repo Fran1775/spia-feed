@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T08:07:01",
+ "generated_at": "2026-12-09T08:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 138,
+   "chiusi": 139,
    "aperti": 15,
-   "pnl": -74.86,
-   "rend_medio_pct": -2.71,
-   "t": -0.42,
-   "rend40_pct": -7.81,
-   "t40": -0.87
+   "pnl": -94.22,
+   "rend_medio_pct": -3.39,
+   "t": -0.53,
+   "rend40_pct": -9.68,
+   "t40": -1.05
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 442,
+   "chiusi": 444,
    "aperti": 15,
-   "pnl": 105.2,
-   "rend_medio_pct": 1.19,
+   "pnl": 104.25,
+   "rend_medio_pct": 1.17,
    "t": 0.26,
-   "rend40_pct": -1.91,
-   "t40": -0.19
+   "rend40_pct": -0.07,
+   "t40": -0.01
   },
   {
    "id": "d3de059f5c",
@@ -95,16 +95,56 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 4,
+   "chiusi": 6,
    "aperti": 11,
-   "pnl": 9.87,
-   "rend_medio_pct": 12.34,
-   "t": 0.38,
-   "rend40_pct": 12.34,
-   "t40": 0.38
+   "pnl": 0.47,
+   "rend_medio_pct": 0.39,
+   "t": 0.01,
+   "rend40_pct": 0.39,
+   "t40": 0.01
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
+   "side": "Y",
+   "entry_price": 0.68,
+   "importo": 20.0,
+   "opened": "2026-12-09T08:30:26"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Canada vs Italy",
+   "side": "N",
+   "entry_price": 0.6,
+   "importo": 20.0,
+   "opened": "2026-12-09T08:30:26"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Canada vs Italy",
+   "side": "N",
+   "entry_price": 0.6,
+   "importo": 20.0,
+   "opened": "2026-12-09T08:30:26"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
+   "side": "Y",
+   "entry_price": 0.68,
+   "importo": 20.0,
+   "opened": "2026-12-09T08:12:37"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "AI bubble burst in 2026?",
+   "side": "Y",
+   "entry_price": 0.5,
+   "importo": 20.0,
+   "opened": "2026-12-09T08:12:37"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Bitcoin Up or Down - December 9, 12:00AM-4:00AM ET",
@@ -146,14 +186,6 @@
    "opened": "2026-12-09T05:17:04"
   },
   {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Lindsay Clancy be the #1 searched person on Google in the US this year?",
-   "side": "Y",
-   "entry_price": 0.59,
-   "importo": 20.0,
-   "opened": "2026-12-09T04:08:58"
-  },
-  {
    "rule_id": "a042d572b3",
    "market_nome": "Will Elon Musk post 115-139 tweets from December 7 to December 9, 2026?",
    "side": "N",
@@ -174,14 +206,6 @@
    "market_nome": "La Paz: Nicolas Jarry vs Lorenzo Claverie",
    "side": "N",
    "entry_price": 0.5,
-   "importo": 20.0,
-   "opened": "2026-12-09T02:43:44"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Jensen Huang rank in Google’s Top 5 Most Searched People of 2026?",
-   "side": "N",
-   "entry_price": 0.64,
    "importo": 20.0,
    "opened": "2026-12-09T02:43:44"
   },
@@ -267,14 +291,6 @@
   },
   {
    "rule_id": "84fb9952fb",
-   "market_nome": "Will Lindsay Clancy be the #1 searched person on Google this year?",
-   "side": "Y",
-   "entry_price": 0.31,
-   "importo": 20.0,
-   "opened": "2026-12-08T23:20:12"
-  },
-  {
-   "rule_id": "84fb9952fb",
    "market_nome": "Will Real Madrid CF win on 2026-12-09?",
    "side": "Y",
    "entry_price": 0.32,
@@ -344,22 +360,6 @@
    "entry_price": 0.66,
    "importo": 20.0,
    "opened": "2026-12-08T08:59:15"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "David Lisnard French presidential odds leader on December 31?",
-   "side": "N",
-   "entry_price": 0.588,
-   "importo": 20.0,
-   "opened": "2026-12-08T08:25:19"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $2.80?",
-   "side": "Y",
-   "entry_price": 0.59,
-   "importo": 20.0,
-   "opened": "2026-12-08T08:25:19"
   },
   {
    "rule_id": "84fb9952fb",
@@ -443,6 +443,56 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "David Lisnard French presidential odds leader on December 31?",
+   "side": "N",
+   "entry_price": 0.588,
+   "exit_price": 0.56,
+   "pnl": -0.9524,
+   "closed": "2026-12-09T08:30:25",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $2.80?",
+   "side": "Y",
+   "entry_price": 0.59,
+   "exit_price": 0.59,
+   "pnl": 0.0,
+   "closed": "2026-12-09T08:30:25",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Jensen Huang rank in Google’s Top 5 Most Searched People of 2026?",
+   "side": "N",
+   "entry_price": 0.64,
+   "exit_price": 0.978,
+   "pnl": 10.5625,
+   "closed": "2026-12-09T08:30:25",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Lindsay Clancy be the #1 searched person on Google this year?",
+   "side": "Y",
+   "entry_price": 0.31,
+   "exit_price": 0.01,
+   "pnl": -19.3548,
+   "closed": "2026-12-09T08:12:36",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Lindsay Clancy be the #1 searched person on Google in the US this year?",
+   "side": "Y",
+   "entry_price": 0.59,
+   "exit_price": 0.001,
+   "pnl": -19.9661,
+   "closed": "2026-12-09T08:12:36",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Bitcoin Up or Down - December 9, 1:15AM-1:30AM ET",
@@ -792,56 +842,6 @@
    "pnl": -19.3296,
    "closed": "2026-12-08T01:49:59",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Bitcoin dip to $32,500 in December?",
-   "side": "N",
-   "entry_price": 0.81,
-   "exit_price": 0.85,
-   "pnl": 0.9877,
-   "closed": "2026-12-08T01:16:01",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Tiger Woods play in a PGA Tournament in 2026?",
-   "side": "Y",
-   "entry_price": 0.304,
-   "exit_price": 0.214,
-   "pnl": -5.921,
-   "closed": "2026-12-07T22:25:05",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will P vs BQP be solved by March 31, 2027?",
-   "side": "N",
-   "entry_price": 0.897,
-   "exit_price": 0.903,
-   "pnl": 0.1337,
-   "closed": "2026-12-07T22:25:05",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Paris Saint-Germain FC win on 2026-12-08?",
-   "side": "Y",
-   "entry_price": 0.52,
-   "exit_price": 0.49,
-   "pnl": -1.1539,
-   "closed": "2026-12-07T21:51:00",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Bitcoin dip to $35,000 in December?",
-   "side": "Y",
-   "entry_price": 0.29,
-   "exit_price": 0.18,
-   "pnl": -7.5862,
-   "closed": "2026-12-07T21:33:57",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
