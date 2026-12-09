@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:37:02",
+ "generated_at": "2026-12-09T22:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 141,
+   "chiusi": 145,
    "aperti": 15,
-   "pnl": -104.28,
-   "rend_medio_pct": -3.7,
-   "t": -0.58,
-   "rend40_pct": -9.22,
-   "t40": -0.97
+   "pnl": -109.34,
+   "rend_medio_pct": -3.77,
+   "t": -0.59,
+   "rend40_pct": -12.38,
+   "t40": -1.12
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 460,
+   "chiusi": 463,
    "aperti": 15,
-   "pnl": 96.4,
-   "rend_medio_pct": 1.05,
-   "t": 0.24,
-   "rend40_pct": 1.62,
-   "t40": 0.15
+   "pnl": 56.51,
+   "rend_medio_pct": 0.61,
+   "t": 0.14,
+   "rend40_pct": -4.58,
+   "t40": -0.41
   },
   {
    "id": "d3de059f5c",
@@ -107,19 +107,59 @@
  "aperte": [
   {
    "rule_id": "84fb9952fb",
-   "market_nome": "Will Arsenal FC vs. Real Madrid CF end in a draw?",
+   "market_nome": "Israel x Iran ceasefire continues through December 31?",
    "side": "Y",
-   "entry_price": 0.25,
+   "entry_price": 0.89,
    "importo": 20.0,
-   "opened": "2026-12-09T19:40:12"
+   "opened": "2026-12-09T21:54:02"
   },
   {
    "rule_id": "a042d572b3",
-   "market_nome": "Will Arsenal FC vs. Real Madrid CF end in a draw?",
+   "market_nome": "Will the price of Bitcoin be above $50,000 on December 10?",
+   "side": "N",
+   "entry_price": 0.52,
+   "importo": 20.0,
+   "opened": "2026-12-09T21:54:02"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.20?",
    "side": "Y",
    "entry_price": 0.25,
    "importo": 20.0,
-   "opened": "2026-12-09T19:40:12"
+   "opened": "2026-12-09T21:54:02"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
+   "side": "N",
+   "entry_price": 0.2,
+   "importo": 20.0,
+   "opened": "2026-12-09T21:54:02"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Spread: Raiders (-3.5)",
+   "side": "Y",
+   "entry_price": 0.42,
+   "importo": 20.0,
+   "opened": "2026-12-09T21:54:02"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin reach $52,000 December 7-13?",
+   "side": "N",
+   "entry_price": 0.42,
+   "importo": 20.0,
+   "opened": "2026-12-09T21:54:01"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
+   "side": "Y",
+   "entry_price": 0.62,
+   "importo": 20.0,
+   "opened": "2026-12-09T21:37:25"
   },
   {
    "rule_id": "a042d572b3",
@@ -347,22 +387,6 @@
   },
   {
    "rule_id": "84fb9952fb",
-   "market_nome": "Will Real Madrid CF win on 2026-12-09?",
-   "side": "Y",
-   "entry_price": 0.32,
-   "importo": 20.0,
-   "opened": "2026-12-08T22:12:03"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Real Madrid CF win on 2026-12-09?",
-   "side": "N",
-   "entry_price": 0.69,
-   "importo": 20.0,
-   "opened": "2026-12-08T22:12:03"
-  },
-  {
-   "rule_id": "84fb9952fb",
    "market_nome": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
    "side": "Y",
    "entry_price": 0.51,
@@ -376,14 +400,6 @@
    "entry_price": 0.5,
    "importo": 20.0,
    "opened": "2026-12-08T21:54:49"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
-   "side": "Y",
-   "entry_price": 0.58,
-   "importo": 20.0,
-   "opened": "2026-12-08T21:37:41"
   },
   {
    "rule_id": "84fb9952fb",
@@ -450,22 +466,6 @@
    "opened": "2026-12-07T02:41:04"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Bitcoin dip to $35,000 in December?",
-   "side": "Y",
-   "entry_price": 0.28,
-   "importo": 20.0,
-   "opened": "2026-12-06T21:44:43"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Russia military action against an EU country by December 31, 2026?",
-   "side": "Y",
-   "entry_price": 0.277,
-   "importo": 20.0,
-   "opened": "2026-12-06T21:28:22"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -475,6 +475,76 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Arsenal FC vs. Real Madrid CF end in a draw?",
+   "side": "Y",
+   "entry_price": 0.25,
+   "exit_price": 0.002,
+   "pnl": -19.84,
+   "closed": "2026-12-09T21:54:01",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Arsenal FC vs. Real Madrid CF end in a draw?",
+   "side": "Y",
+   "entry_price": 0.25,
+   "exit_price": 0.002,
+   "pnl": -19.84,
+   "closed": "2026-12-09T21:54:01",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Bitcoin dip to $35,000 in December?",
+   "side": "Y",
+   "entry_price": 0.28,
+   "exit_price": 0.1,
+   "pnl": -12.8571,
+   "closed": "2026-12-09T21:54:00",
+   "motivo": "uscita a tempo 72h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
+   "side": "Y",
+   "entry_price": 0.58,
+   "exit_price": 0.57,
+   "pnl": -0.3448,
+   "closed": "2026-12-09T21:54:00",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Real Madrid CF win on 2026-12-09?",
+   "side": "Y",
+   "entry_price": 0.32,
+   "exit_price": 0.999,
+   "pnl": 42.4375,
+   "closed": "2026-12-09T21:54:00",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Real Madrid CF win on 2026-12-09?",
+   "side": "N",
+   "entry_price": 0.69,
+   "exit_price": 0.01,
+   "pnl": -19.7101,
+   "closed": "2026-12-09T21:54:00",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Russia military action against an EU country by December 31, 2026?",
+   "side": "Y",
+   "entry_price": 0.277,
+   "exit_price": 0.072,
+   "pnl": -14.8014,
+   "closed": "2026-12-09T21:37:23",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Real Betis Balompié win on 2026-12-09?",
@@ -803,76 +873,6 @@
    "exit_price": 0.999,
    "pnl": 8.1408,
    "closed": "2026-12-09T09:04:33",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $3.20?",
-   "side": "N",
-   "entry_price": 0.66,
-   "exit_price": 0.65,
-   "pnl": -0.303,
-   "closed": "2026-12-09T09:04:32",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Thomas Aeschi win the Swiss Federal Council by-election?",
-   "side": "Y",
-   "entry_price": 0.1,
-   "exit_price": 0.003,
-   "pnl": -19.4,
-   "closed": "2026-12-09T09:04:32",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down - December 9, 12:00AM-4:00AM ET",
-   "side": "Y",
-   "entry_price": 0.9,
-   "exit_price": 0.999,
-   "pnl": 2.2,
-   "closed": "2026-12-09T08:47:34",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "David Lisnard French presidential odds leader on December 31?",
-   "side": "N",
-   "entry_price": 0.588,
-   "exit_price": 0.56,
-   "pnl": -0.9524,
-   "closed": "2026-12-09T08:30:25",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $2.80?",
-   "side": "Y",
-   "entry_price": 0.59,
-   "exit_price": 0.59,
-   "pnl": 0.0,
-   "closed": "2026-12-09T08:30:25",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Jensen Huang rank in Google’s Top 5 Most Searched People of 2026?",
-   "side": "N",
-   "entry_price": 0.64,
-   "exit_price": 0.978,
-   "pnl": 10.5625,
-   "closed": "2026-12-09T08:30:25",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Lindsay Clancy be the #1 searched person on Google this year?",
-   "side": "Y",
-   "entry_price": 0.31,
-   "exit_price": 0.01,
-   "pnl": -19.3548,
-   "closed": "2026-12-09T08:12:36",
    "motivo": "prezzo a fine corsa"
   }
  ]
