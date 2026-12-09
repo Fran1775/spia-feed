@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T14:07:01",
+ "generated_at": "2026-12-09T14:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 452,
+   "chiusi": 453,
    "aperti": 15,
-   "pnl": 127.9,
-   "rend_medio_pct": 1.41,
-   "t": 0.32,
-   "rend40_pct": 2.33,
-   "t40": 0.25
+   "pnl": 108.36,
+   "rend_medio_pct": 1.2,
+   "t": 0.27,
+   "rend40_pct": 1.07,
+   "t40": 0.11
   },
   {
    "id": "d3de059f5c",
@@ -95,16 +95,32 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 16,
+   "chiusi": 17,
    "aperti": 15,
-   "pnl": -7.69,
-   "rend_medio_pct": -2.4,
-   "t": -0.14,
-   "rend40_pct": -2.4,
-   "t40": -0.14
+   "pnl": -0.33,
+   "rend_medio_pct": -0.1,
+   "t": -0.01,
+   "rend40_pct": -0.1,
+   "t40": -0.01
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin reach $52,000 December 7-13?",
+   "side": "Y",
+   "entry_price": 0.54,
+   "importo": 20.0,
+   "opened": "2026-12-09T14:21:23"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Next Gen ATP Finals, Group B: Moise Kouame vs Pierluigi Basile",
+   "side": "N",
+   "entry_price": 0.57,
+   "importo": 20.0,
+   "opened": "2026-12-09T14:21:22"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the price of Bitcoin be above $50,000 on December 9?",
@@ -299,22 +315,6 @@
   },
   {
    "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down on December 9?",
-   "side": "Y",
-   "entry_price": 0.72,
-   "importo": 20.0,
-   "opened": "2026-12-09T02:43:43"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin Up or Down on December 9?",
-   "side": "N",
-   "entry_price": 0.31,
-   "importo": 20.0,
-   "opened": "2026-12-09T02:43:43"
-  },
-  {
-   "rule_id": "d3de059f5c",
    "market_nome": "Will Elon Musk post 115-139 tweets from December 7 to December 9, 2026?",
    "side": "Y",
    "entry_price": 0.54,
@@ -475,6 +475,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down on December 9?",
+   "side": "Y",
+   "entry_price": 0.72,
+   "exit_price": 0.985,
+   "pnl": 7.3611,
+   "closed": "2026-12-09T14:21:22",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin Up or Down on December 9?",
+   "side": "N",
+   "entry_price": 0.31,
+   "exit_price": 0.007,
+   "pnl": -19.5484,
+   "closed": "2026-12-09T14:21:22",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kickoff: Southeast Asia - Qualifier Playoffs",
@@ -852,26 +872,6 @@
    "entry_price": 0.22,
    "exit_price": 0.01,
    "pnl": -19.0909,
-   "closed": "2026-12-08T21:54:48",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Manchester City FC win on 2026-12-08?",
-   "side": "Y",
-   "entry_price": 0.3,
-   "exit_price": 0.01,
-   "pnl": -19.3333,
-   "closed": "2026-12-08T21:54:48",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will FC Bayern München win on 2026-12-08?",
-   "side": "Y",
-   "entry_price": 0.83,
-   "exit_price": 0.01,
-   "pnl": -19.759,
    "closed": "2026-12-08T21:54:48",
    "motivo": "prezzo a fine corsa"
   }
