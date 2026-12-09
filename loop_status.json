@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:37:01",
+ "generated_at": "2026-12-09T13:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 139,
+   "chiusi": 140,
    "aperti": 15,
-   "pnl": -94.22,
-   "rend_medio_pct": -3.39,
-   "t": -0.53,
-   "rend40_pct": -9.68,
-   "t40": -1.05
+   "pnl": -84.83,
+   "rend_medio_pct": -3.03,
+   "t": -0.47,
+   "rend40_pct": -7.02,
+   "t40": -0.76
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 450,
+   "chiusi": 451,
    "aperti": 15,
-   "pnl": 110.74,
-   "rend_medio_pct": 1.23,
-   "t": 0.27,
-   "rend40_pct": 0.72,
-   "t40": 0.08
+   "pnl": 120.13,
+   "rend_medio_pct": 1.33,
+   "t": 0.3,
+   "rend40_pct": 1.18,
+   "t40": 0.13
   },
   {
    "id": "d3de059f5c",
@@ -95,31 +95,47 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 13,
+   "chiusi": 15,
    "aperti": 15,
-   "pnl": 23.99,
-   "rend_medio_pct": 9.23,
-   "t": 0.54,
-   "rend40_pct": 9.23,
-   "t40": 0.54
+   "pnl": -15.47,
+   "rend_medio_pct": -5.16,
+   "t": -0.29,
+   "rend40_pct": -5.16,
+   "t40": -0.29
   }
  ],
  "aperte": [
   {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Counter-Strike: Abyssal vs Rooster (BO3) - ESL Challenger League Oceania Cup #4 Playoffs",
-   "side": "N",
-   "entry_price": 0.8,
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Real Betis Balompié win on 2026-12-09?",
+   "side": "Y",
+   "entry_price": 0.36,
    "importo": 20.0,
-   "opened": "2026-12-09T12:08:02"
+   "opened": "2026-12-09T12:57:49"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Real Betis Balompié win on 2026-12-09?",
+   "side": "N",
+   "entry_price": 0.65,
+   "importo": 20.0,
+   "opened": "2026-12-09T12:57:49"
   },
   {
    "rule_id": "d3de059f5c",
-   "market_nome": "Trnava 2: Max Wiskandt vs Vadym Ursu",
-   "side": "N",
-   "entry_price": 0.69,
+   "market_nome": "Will the price of Bitcoin be above $50,000 on December 9?",
+   "side": "Y",
+   "entry_price": 0.406,
    "importo": 20.0,
-   "opened": "2026-12-09T12:08:01"
+   "opened": "2026-12-09T12:57:49"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin dip to $44,000 December 7-13?",
+   "side": "N",
+   "entry_price": 0.8,
+   "importo": 20.0,
+   "opened": "2026-12-09T12:41:21"
   },
   {
    "rule_id": "d3de059f5c",
@@ -184,22 +200,6 @@
    "entry_price": 0.34,
    "importo": 20.0,
    "opened": "2026-12-09T09:04:33"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 20.0,
-   "opened": "2026-12-09T08:30:26"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 20.0,
-   "opened": "2026-12-09T08:12:37"
   },
   {
    "rule_id": "d3de059f5c",
@@ -475,6 +475,46 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
+   "side": "Y",
+   "entry_price": 0.68,
+   "exit_price": 0.999,
+   "pnl": 9.3824,
+   "closed": "2026-12-09T12:57:49",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
+   "side": "Y",
+   "entry_price": 0.68,
+   "exit_price": 0.999,
+   "pnl": 9.3824,
+   "closed": "2026-12-09T12:57:49",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Counter-Strike: Abyssal vs Rooster (BO3) - ESL Challenger League Oceania Cup #4 Playoffs",
+   "side": "N",
+   "entry_price": 0.8,
+   "exit_price": 0.01,
+   "pnl": -19.75,
+   "closed": "2026-12-09T12:57:49",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Trnava 2: Max Wiskandt vs Vadym Ursu",
+   "side": "N",
+   "entry_price": 0.69,
+   "exit_price": 0.01,
+   "pnl": -19.7101,
+   "closed": "2026-12-09T12:41:20",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Bitcoin Up or Down - December 9, 6:00AM-7:00AM ET",
@@ -834,46 +874,6 @@
    "pnl": -19.0909,
    "closed": "2026-12-08T21:54:47",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-   "side": "Y",
-   "entry_price": 0.168,
-   "exit_price": 0.113,
-   "pnl": -6.5476,
-   "closed": "2026-12-08T21:54:46",
-   "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will FC Barcelona win on 2026-12-08?",
-   "side": "Y",
-   "entry_price": 0.5,
-   "exit_price": 0.999,
-   "pnl": 19.96,
-   "closed": "2026-12-08T21:54:46",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Nvidia’s market capitalization be between $4.00T and $4.50T at the end of 2026?",
-   "side": "Y",
-   "entry_price": 0.098,
-   "exit_price": 0.043,
-   "pnl": -11.2245,
-   "closed": "2026-12-08T21:37:38",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Bitcoin quantum-resistant upgrade activated by June 30, 2027?",
-   "side": "Y",
-   "entry_price": 0.19,
-   "exit_price": 0.15,
-   "pnl": -4.2105,
-   "closed": "2026-12-08T21:03:19",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
