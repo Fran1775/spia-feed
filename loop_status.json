@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:07:01",
+ "generated_at": "2026-12-10T11:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 149,
+   "chiusi": 151,
    "aperti": 15,
-   "pnl": -107.6,
-   "rend_medio_pct": -3.61,
-   "t": -0.58,
-   "rend40_pct": -14.58,
-   "t40": -1.36
+   "pnl": -96.01,
+   "rend_medio_pct": -3.18,
+   "t": -0.51,
+   "rend40_pct": -12.88,
+   "t40": -1.18
   },
   {
    "id": "a042d572b3",
@@ -105,6 +105,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Pistons vs. 76ers",
+   "side": "Y",
+   "entry_price": 0.36,
+   "importo": 20.0,
+   "opened": "2026-12-10T11:08:40"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+   "side": "Y",
+   "entry_price": 0.78,
+   "importo": 20.0,
+   "opened": "2026-12-10T11:08:40"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
@@ -435,14 +451,6 @@
   },
   {
    "rule_id": "84fb9952fb",
-   "market_nome": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
-   "side": "Y",
-   "entry_price": 0.58,
-   "importo": 20.0,
-   "opened": "2026-12-08T21:03:22"
-  },
-  {
-   "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
    "side": "Y",
    "entry_price": 0.18,
@@ -458,14 +466,6 @@
    "opened": "2026-12-08T01:50:00"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.10?",
-   "side": "Y",
-   "entry_price": 0.35,
-   "importo": 20.0,
-   "opened": "2026-12-07T11:02:06"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -475,6 +475,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.10?",
+   "side": "Y",
+   "entry_price": 0.35,
+   "exit_price": 0.3,
+   "pnl": -2.8571,
+   "closed": "2026-12-10T11:08:39",
+   "motivo": "uscita a tempo 72h"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
+   "side": "Y",
+   "entry_price": 0.58,
+   "exit_price": 0.999,
+   "pnl": 14.4483,
+   "closed": "2026-12-10T11:08:39",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Bitcoin dip to $46,000 December 7-13?",
@@ -854,26 +874,6 @@
    "pnl": 7.7778,
    "closed": "2026-12-09T13:47:58",
    "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
-   "side": "Y",
-   "entry_price": 0.68,
-   "exit_price": 0.999,
-   "pnl": 9.3824,
-   "closed": "2026-12-09T12:57:49",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
-   "side": "Y",
-   "entry_price": 0.68,
-   "exit_price": 0.999,
-   "pnl": 9.3824,
-   "closed": "2026-12-09T12:57:49",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
