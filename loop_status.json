@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T14:37:01",
+ "generated_at": "2026-12-10T15:07:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 152,
+   "chiusi": 153,
    "aperti": 15,
-   "pnl": -115.77,
-   "rend_medio_pct": -3.81,
-   "t": -0.61,
-   "rend40_pct": -14.91,
-   "t40": -1.34
+   "pnl": -135.38,
+   "rend_medio_pct": -4.42,
+   "t": -0.72,
+   "rend40_pct": -17.25,
+   "t40": -1.52
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 472,
+   "chiusi": 473,
    "aperti": 15,
-   "pnl": 57.91,
-   "rend_medio_pct": 0.61,
-   "t": 0.14,
-   "rend40_pct": -6.07,
-   "t40": -0.53
+   "pnl": 51.25,
+   "rend_medio_pct": 0.54,
+   "t": 0.13,
+   "rend40_pct": -4.52,
+   "t40": -0.4
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Knicks vs. Hornets",
+   "side": "N",
+   "entry_price": 0.37,
+   "importo": 20.0,
+   "opened": "2026-12-10T15:03:20"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Vikings vs. Patriots",
+   "side": "Y",
+   "entry_price": 0.68,
+   "importo": 20.0,
+   "opened": "2026-12-10T14:45:59"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Pistons vs. 76ers",
@@ -346,14 +362,6 @@
    "opened": "2026-12-09T14:55:02"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Bitcoin reach $52,500 in December?",
-   "side": "Y",
-   "entry_price": 0.81,
-   "importo": 20.0,
-   "opened": "2026-12-09T14:55:02"
-  },
-  {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Bitcoin reach $52,000 December 7-13?",
    "side": "Y",
@@ -443,14 +451,6 @@
   },
   {
    "rule_id": "84fb9952fb",
-   "market_nome": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
-   "side": "Y",
-   "entry_price": 0.51,
-   "importo": 20.0,
-   "opened": "2026-12-08T21:54:49"
-  },
-  {
-   "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
    "side": "Y",
    "entry_price": 0.18,
@@ -475,6 +475,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin reach $52,500 in December?",
+   "side": "Y",
+   "entry_price": 0.81,
+   "exit_price": 0.54,
+   "pnl": -6.6666,
+   "closed": "2026-12-10T15:03:19",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
+   "side": "Y",
+   "entry_price": 0.51,
+   "exit_price": 0.01,
+   "pnl": -19.6078,
+   "closed": "2026-12-10T14:45:58",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Zohran Mamdani be TIME Person of the Year 2026?",
@@ -854,26 +874,6 @@
    "pnl": 6.3158,
    "closed": "2026-12-09T14:55:02",
    "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down on December 9?",
-   "side": "Y",
-   "entry_price": 0.72,
-   "exit_price": 0.985,
-   "pnl": 7.3611,
-   "closed": "2026-12-09T14:21:22",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin Up or Down on December 9?",
-   "side": "N",
-   "entry_price": 0.31,
-   "exit_price": 0.007,
-   "pnl": -19.5484,
-   "closed": "2026-12-09T14:21:22",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
