@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T02:07:01",
+ "generated_at": "2026-12-10T02:37:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 466,
+   "chiusi": 467,
    "aperti": 15,
-   "pnl": 77.06,
+   "pnl": 77.32,
    "rend_medio_pct": 0.83,
    "t": 0.19,
-   "rend40_pct": -4.38,
-   "t40": -0.39
+   "rend40_pct": -4.29,
+   "t40": -0.38
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+   "side": "Y",
+   "entry_price": 0.52,
+   "importo": 20.0,
+   "opened": "2026-12-10T02:35:51"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Scott Colom be TIME Person of the Year 2026?",
@@ -378,14 +386,6 @@
    "opened": "2026-12-09T02:43:43"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.30?",
-   "side": "N",
-   "entry_price": 0.79,
-   "importo": 20.0,
-   "opened": "2026-12-09T02:26:47"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $2.90?",
    "side": "Y",
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.30?",
+   "side": "N",
+   "entry_price": 0.79,
+   "exit_price": 0.8,
+   "pnl": 0.2532,
+   "closed": "2026-12-10T02:35:51",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
@@ -863,16 +873,6 @@
    "exit_price": 0.994,
    "pnl": 7.2329,
    "closed": "2026-12-09T10:11:42",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Canada vs Italy",
-   "side": "N",
-   "entry_price": 0.6,
-   "exit_price": 0.995,
-   "pnl": 13.1666,
-   "closed": "2026-12-09T09:54:53",
    "motivo": "prezzo a fine corsa"
   }
  ]
