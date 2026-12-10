@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T02:37:02",
+ "generated_at": "2026-12-10T03:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 145,
+   "chiusi": 146,
    "aperti": 15,
-   "pnl": -109.34,
-   "rend_medio_pct": -3.77,
+   "pnl": -111.01,
+   "rend_medio_pct": -3.8,
    "t": -0.59,
-   "rend40_pct": -12.38,
-   "t40": -1.12
+   "rend40_pct": -12.83,
+   "t40": -1.16
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 467,
+   "chiusi": 469,
    "aperti": 15,
-   "pnl": 77.32,
-   "rend_medio_pct": 0.83,
-   "t": 0.19,
-   "rend40_pct": -4.29,
-   "t40": -0.38
+   "pnl": 80.02,
+   "rend_medio_pct": 0.85,
+   "t": 0.2,
+   "rend40_pct": -3.98,
+   "t40": -0.35
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
+   "side": "Y",
+   "entry_price": 0.16,
+   "importo": 20.0,
+   "opened": "2026-12-10T02:52:16"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 10?",
+   "side": "N",
+   "entry_price": 0.31,
+   "importo": 20.0,
+   "opened": "2026-12-10T02:52:16"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+   "side": "Y",
+   "entry_price": 0.52,
+   "importo": 20.0,
+   "opened": "2026-12-10T02:52:15"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
@@ -362,23 +386,7 @@
    "opened": "2026-12-09T02:43:43"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Israel military action against Syria by December 31, 2026?",
-   "side": "Y",
-   "entry_price": 0.44,
-   "importo": 20.0,
-   "opened": "2026-12-09T02:43:43"
-  },
-  {
    "rule_id": "d3de059f5c",
-   "market_nome": "Next Israeli government formed by December 10, 2026?",
-   "side": "Y",
-   "entry_price": 0.8,
-   "importo": 20.0,
-   "opened": "2026-12-09T02:43:43"
-  },
-  {
-   "rule_id": "a042d572b3",
    "market_nome": "Next Israeli government formed by December 10, 2026?",
    "side": "Y",
    "entry_price": 0.8,
@@ -458,14 +466,6 @@
    "opened": "2026-12-07T03:14:12"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Satoshi move any Bitcoin by June 30, 2027?",
-   "side": "Y",
-   "entry_price": 0.12,
-   "importo": 20.0,
-   "opened": "2026-12-07T02:41:04"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -475,6 +475,36 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Satoshi move any Bitcoin by June 30, 2027?",
+   "side": "Y",
+   "entry_price": 0.12,
+   "exit_price": 0.11,
+   "pnl": -1.6667,
+   "closed": "2026-12-10T02:52:15",
+   "motivo": "uscita a tempo 72h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Israel military action against Syria by December 31, 2026?",
+   "side": "Y",
+   "entry_price": 0.44,
+   "exit_price": 0.45,
+   "pnl": 0.4545,
+   "closed": "2026-12-10T02:52:15",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Next Israeli government formed by December 10, 2026?",
+   "side": "Y",
+   "entry_price": 0.8,
+   "exit_price": 0.89,
+   "pnl": 2.25,
+   "closed": "2026-12-10T02:52:15",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.30?",
@@ -844,36 +874,6 @@
    "pnl": 7.7778,
    "closed": "2026-12-09T10:11:43",
    "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin Up or Down - December 9, 4:50AM-4:55AM ET",
-   "side": "Y",
-   "entry_price": 0.72,
-   "exit_price": 1.0,
-   "pnl": 7.7778,
-   "closed": "2026-12-09T10:11:43",
-   "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Jersey vs Uganda",
-   "side": "N",
-   "entry_price": 0.73,
-   "exit_price": 0.994,
-   "pnl": 7.2329,
-   "closed": "2026-12-09T10:11:42",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Jersey vs Uganda",
-   "side": "N",
-   "entry_price": 0.73,
-   "exit_price": 0.994,
-   "pnl": 7.2329,
-   "closed": "2026-12-09T10:11:42",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
