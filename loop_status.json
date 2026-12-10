@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T15:37:01",
+ "generated_at": "2026-12-10T16:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 473,
+   "chiusi": 475,
    "aperti": 15,
-   "pnl": 51.25,
-   "rend_medio_pct": 0.54,
-   "t": 0.13,
-   "rend40_pct": -4.52,
-   "t40": -0.4
+   "pnl": 80.27,
+   "rend_medio_pct": 0.84,
+   "t": 0.2,
+   "rend40_pct": 4.0,
+   "t40": 0.36
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin dip to $44,000 December 7-13?",
+   "side": "N",
+   "entry_price": 0.67,
+   "importo": 20.0,
+   "opened": "2026-12-10T15:37:27"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Anthropic (ANT) 2027 revenue be above $160B?",
+   "side": "N",
+   "entry_price": 0.73,
+   "importo": 20.0,
+   "opened": "2026-12-10T15:37:27"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Knicks vs. Hornets",
@@ -234,14 +250,6 @@
    "opened": "2026-12-09T21:54:02"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the price of Bitcoin be above $50,000 on December 10?",
-   "side": "N",
-   "entry_price": 0.52,
-   "importo": 20.0,
-   "opened": "2026-12-09T21:54:02"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.20?",
    "side": "Y",
@@ -342,14 +350,6 @@
    "market_nome": "Will Bitcoin dip to $40,000 by December 31, 2026?",
    "side": "N",
    "entry_price": 0.78,
-   "importo": 20.0,
-   "opened": "2026-12-09T15:28:44"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "side": "Y",
-   "entry_price": 0.221,
    "importo": 20.0,
    "opened": "2026-12-09T15:28:44"
   },
@@ -475,6 +475,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+   "side": "Y",
+   "entry_price": 0.221,
+   "exit_price": 0.339,
+   "pnl": 10.6787,
+   "closed": "2026-12-10T15:37:27",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the price of Bitcoin be above $50,000 on December 10?",
+   "side": "N",
+   "entry_price": 0.52,
+   "exit_price": 0.997,
+   "pnl": 18.3461,
+   "closed": "2026-12-10T15:37:27",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Bitcoin reach $52,500 in December?",
@@ -854,26 +874,6 @@
    "pnl": -19.6491,
    "closed": "2026-12-09T15:28:44",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Seoul Thunders vs. KCC Egis",
-   "side": "N",
-   "entry_price": 0.76,
-   "exit_price": 1.0,
-   "pnl": 6.3158,
-   "closed": "2026-12-09T14:55:02",
-   "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Seoul Thunders vs. KCC Egis",
-   "side": "N",
-   "entry_price": 0.76,
-   "exit_price": 1.0,
-   "pnl": 6.3158,
-   "closed": "2026-12-09T14:55:02",
-   "motivo": "risoluzione"
   }
  ]
 }
