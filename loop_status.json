@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T04:07:01",
+ "generated_at": "2026-12-10T04:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 147,
+   "chiusi": 148,
    "aperti": 15,
-   "pnl": -111.96,
-   "rend_medio_pct": -3.81,
-   "t": -0.6,
-   "rend40_pct": -12.77,
-   "t40": -1.15
+   "pnl": -108.21,
+   "rend_medio_pct": -3.66,
+   "t": -0.58,
+   "rend40_pct": -14.8,
+   "t40": -1.38
   },
   {
    "id": "a042d572b3",
@@ -105,6 +105,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+   "side": "Y",
+   "entry_price": 0.67,
+   "importo": 20.0,
+   "opened": "2026-12-10T04:31:28"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
@@ -458,14 +466,6 @@
    "opened": "2026-12-07T05:43:28"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Satoshi move any Bitcoin by December 31, 2027?",
-   "side": "Y",
-   "entry_price": 0.16,
-   "importo": 20.0,
-   "opened": "2026-12-07T04:20:19"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Satoshi move any Bitcoin by December 31, 2027?",
+   "side": "Y",
+   "entry_price": 0.16,
+   "exit_price": 0.19,
+   "pnl": 3.75,
+   "closed": "2026-12-10T04:31:27",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will FURIA Win the PGL Major Singapore 2026?",
@@ -863,16 +873,6 @@
    "exit_price": 0.0,
    "pnl": -20.0,
    "closed": "2026-12-09T12:08:01",
-   "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "W35 Singapore: Alana Subasic vs Heerae Im",
-   "side": "N",
-   "entry_price": 0.8,
-   "exit_price": 1.0,
-   "pnl": 5.0,
-   "closed": "2026-12-09T11:01:40",
    "motivo": "risoluzione"
   }
  ]
