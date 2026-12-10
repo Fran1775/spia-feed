@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T17:37:02",
+ "generated_at": "2026-12-10T18:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 477,
+   "chiusi": 478,
    "aperti": 15,
-   "pnl": 85.06,
-   "rend_medio_pct": 0.89,
-   "t": 0.21,
-   "rend40_pct": 4.59,
-   "t40": 0.41
+   "pnl": 129.57,
+   "rend_medio_pct": 1.36,
+   "t": 0.31,
+   "rend40_pct": 10.57,
+   "t40": 0.86
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Nuggets vs. Warriors",
+   "side": "Y",
+   "entry_price": 0.51,
+   "importo": 20.0,
+   "opened": "2026-12-10T17:53:02"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "W15 Hamilton: Kayo Nishimura vs Ava Beck",
@@ -222,14 +230,6 @@
    "market_nome": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
    "side": "Y",
    "entry_price": 0.16,
-   "importo": 20.0,
-   "opened": "2026-12-10T02:52:16"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the price of Bitcoin be above $48,000 on December 10?",
-   "side": "N",
-   "entry_price": 0.31,
    "importo": 20.0,
    "opened": "2026-12-10T02:52:16"
   },
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 10?",
+   "side": "N",
+   "entry_price": 0.31,
+   "exit_price": 1.0,
+   "pnl": 44.5161,
+   "closed": "2026-12-10T17:53:02",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Bitcoin dip to $42,500 in December?",
@@ -862,16 +872,6 @@
    "entry_price": 0.49,
    "exit_price": 0.992,
    "pnl": 20.4898,
-   "closed": "2026-12-09T16:35:05",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Elon Musk post 90-114 tweets from December 7 to December 9, 2026?",
-   "side": "N",
-   "entry_price": 0.34,
-   "exit_price": 0.006,
-   "pnl": -19.6471,
    "closed": "2026-12-09T16:35:05",
    "motivo": "prezzo a fine corsa"
   }
