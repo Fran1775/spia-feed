@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:07:01",
+ "generated_at": "2026-12-10T23:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 481,
+   "chiusi": 482,
    "aperti": 15,
-   "pnl": 134.57,
-   "rend_medio_pct": 1.4,
-   "t": 0.33,
-   "rend40_pct": 5.48,
-   "t40": 0.48
+   "pnl": 144.08,
+   "rend_medio_pct": 1.49,
+   "t": 0.35,
+   "rend40_pct": 4.86,
+   "t40": 0.43
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Raptors vs. Bucks",
+   "side": "N",
+   "entry_price": 0.3,
+   "importo": 20.0,
+   "opened": "2026-12-10T23:12:13"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Cavaliers vs. Heat",
@@ -280,14 +288,6 @@
    "entry_price": 0.52,
    "importo": 20.0,
    "opened": "2026-12-10T02:35:51"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Bitcoin reach $54,000 December 7-13?",
-   "side": "N",
-   "entry_price": 0.66,
-   "importo": 20.0,
-   "opened": "2026-12-09T23:01:13"
   },
   {
    "rule_id": "84fb9952fb",
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin reach $54,000 December 7-13?",
+   "side": "N",
+   "entry_price": 0.66,
+   "exit_price": 0.974,
+   "pnl": 9.5151,
+   "closed": "2026-12-10T23:12:13",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Bitcoin reach $52,000 December 7-13?",
@@ -864,16 +874,6 @@
    "pnl": -20.0,
    "closed": "2026-12-09T17:58:31",
    "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the price of Bitcoin be above $50,000 on December 9?",
-   "side": "Y",
-   "entry_price": 0.406,
-   "exit_price": 0.997,
-   "pnl": 29.1133,
-   "closed": "2026-12-09T16:51:44",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
