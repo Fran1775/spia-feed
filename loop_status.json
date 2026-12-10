@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T01:07:01",
+ "generated_at": "2026-12-10T01:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,12 +74,12 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 465,
+   "chiusi": 466,
    "aperti": 15,
-   "pnl": 77.73,
-   "rend_medio_pct": 0.84,
+   "pnl": 77.06,
+   "rend_medio_pct": 0.83,
    "t": 0.19,
-   "rend40_pct": -4.43,
+   "rend40_pct": -4.38,
    "t40": -0.39
   },
   {
@@ -105,6 +105,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Scott Colom be TIME Person of the Year 2026?",
+   "side": "Y",
+   "entry_price": 0.435,
+   "importo": 20.0,
+   "opened": "2026-12-10T01:30:13"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Bitcoin reach $54,000 December 7-13?",
@@ -386,14 +394,6 @@
    "opened": "2026-12-09T01:35:58"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
-   "side": "Y",
-   "entry_price": 0.6,
-   "importo": 20.0,
-   "opened": "2026-12-09T01:18:57"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
    "side": "Y",
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
+   "side": "Y",
+   "entry_price": 0.6,
+   "exit_price": 0.58,
+   "pnl": -0.6667,
+   "closed": "2026-12-10T01:30:12",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "W15 Lima: Anais Gabriel vs Maria Sofia Madrid Rocca",
@@ -857,16 +867,6 @@
   },
   {
    "rule_id": "d3de059f5c",
-   "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Canada vs Italy",
-   "side": "N",
-   "entry_price": 0.6,
-   "exit_price": 0.995,
-   "pnl": 13.1666,
-   "closed": "2026-12-09T09:54:53",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
    "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Canada vs Italy",
    "side": "N",
    "entry_price": 0.6,
