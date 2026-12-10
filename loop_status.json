@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:07:01",
+ "generated_at": "2026-12-10T18:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 478,
+   "chiusi": 479,
    "aperti": 15,
-   "pnl": 129.57,
-   "rend_medio_pct": 1.36,
-   "t": 0.31,
-   "rend40_pct": 10.57,
-   "t40": 0.86
+   "pnl": 119.19,
+   "rend_medio_pct": 1.24,
+   "t": 0.29,
+   "rend40_pct": 9.28,
+   "t40": 0.75
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+   "side": "N",
+   "entry_price": 0.39,
+   "importo": 20.0,
+   "opened": "2026-12-10T18:27:44"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Nuggets vs. Warriors",
@@ -306,14 +314,6 @@
    "opened": "2026-12-09T21:37:25"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Bitcoin dip to $45,000 in December?",
-   "side": "N",
-   "entry_price": 0.52,
-   "importo": 20.0,
-   "opened": "2026-12-09T18:15:24"
-  },
-  {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Bitcoin reach $57,500 in December?",
    "side": "Y",
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin dip to $45,000 in December?",
+   "side": "N",
+   "entry_price": 0.52,
+   "exit_price": 0.25,
+   "pnl": -10.3846,
+   "closed": "2026-12-10T18:27:44",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the price of Bitcoin be above $48,000 on December 10?",
@@ -862,16 +872,6 @@
    "entry_price": 0.47,
    "exit_price": 0.986,
    "pnl": 21.9575,
-   "closed": "2026-12-09T16:35:05",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Elon Musk post 90-114 tweets from December 7 to December 9, 2026?",
-   "side": "Y",
-   "entry_price": 0.49,
-   "exit_price": 0.992,
-   "pnl": 20.4898,
    "closed": "2026-12-09T16:35:05",
    "motivo": "prezzo a fine corsa"
   }
