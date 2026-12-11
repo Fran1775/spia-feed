@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:37:01",
+ "generated_at": "2026-12-11T17:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 507,
+   "chiusi": 509,
    "aperti": 15,
-   "pnl": 191.25,
-   "rend_medio_pct": 1.89,
-   "t": 0.44,
-   "rend40_pct": 14.24,
-   "t40": 0.76
+   "pnl": 152.74,
+   "rend_medio_pct": 1.5,
+   "t": 0.35,
+   "rend40_pct": 9.09,
+   "t40": 0.47
   },
   {
    "id": "d3de059f5c",
@@ -95,16 +95,40 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 26,
+   "chiusi": 27,
    "aperti": 15,
-   "pnl": -9.94,
-   "rend_medio_pct": -1.91,
-   "t": -0.13,
-   "rend40_pct": -1.91,
-   "t40": -0.13
+   "pnl": -29.52,
+   "rend_medio_pct": -5.47,
+   "t": -0.37,
+   "rend40_pct": -5.47,
+   "t40": -0.37
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Game Handicap: TS (-1.5) vs LGD Gaming (+1.5)",
+   "side": "N",
+   "entry_price": 0.69,
+   "importo": 20.0,
+   "opened": "2026-12-11T17:04:10"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will FURIA Win the PGL Major Singapore 2026?",
+   "side": "Y",
+   "entry_price": 0.52,
+   "importo": 20.0,
+   "opened": "2026-12-11T16:47:44"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Counter-Strike: Infinite vs Hype Tech (BO3) - CCT Europe Playoffs",
+   "side": "Y",
+   "entry_price": 0.66,
+   "importo": 20.0,
+   "opened": "2026-12-11T16:47:44"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Spurs vs. Celtics",
@@ -138,28 +162,12 @@
    "opened": "2026-12-11T15:40:36"
   },
   {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the price of Bitcoin be above $46,000 on December 11?",
-   "side": "N",
-   "entry_price": 0.53,
-   "importo": 20.0,
-   "opened": "2026-12-11T14:50:06"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Anthropic (ANT) 2027 revenue be above $160B?",
    "side": "Y",
    "entry_price": 0.3,
    "importo": 20.0,
    "opened": "2026-12-11T11:26:18"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 11?",
-   "side": "N",
-   "entry_price": 0.41,
-   "importo": 20.0,
-   "opened": "2026-12-11T08:49:32"
   },
   {
    "rule_id": "84fb9952fb",
@@ -272,14 +280,6 @@
    "entry_price": 0.32,
    "importo": 20.0,
    "opened": "2026-12-11T02:03:54"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the price of Ethereum be above $1,500 on December 11?",
-   "side": "Y",
-   "entry_price": 0.2,
-   "importo": 20.0,
-   "opened": "2026-12-11T00:20:33"
   },
   {
    "rule_id": "d3de059f5c",
@@ -475,6 +475,36 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 11?",
+   "side": "N",
+   "entry_price": 0.41,
+   "exit_price": 0.01,
+   "pnl": -19.5122,
+   "closed": "2026-12-11T17:04:09",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 11?",
+   "side": "N",
+   "entry_price": 0.53,
+   "exit_price": 0.011,
+   "pnl": -19.5849,
+   "closed": "2026-12-11T16:47:44",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the price of Ethereum be above $1,500 on December 11?",
+   "side": "Y",
+   "entry_price": 0.2,
+   "exit_price": 0.01,
+   "pnl": -19.0,
+   "closed": "2026-12-11T16:47:43",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Spirit Win the PGL Major Singapore 2026?",
@@ -843,36 +873,6 @@
    "exit_price": 0.89,
    "pnl": 22.3809,
    "closed": "2026-12-10T22:05:08",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
-   "side": "N",
-   "entry_price": 0.2,
-   "exit_price": 0.13,
-   "pnl": -7.0,
-   "closed": "2026-12-10T22:05:08",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Next Israeli government formed by December 10, 2026?",
-   "side": "Y",
-   "entry_price": 0.8,
-   "exit_price": 0.995,
-   "pnl": 4.875,
-   "closed": "2026-12-10T20:25:31",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Bitcoin dip to $45,000 in December?",
-   "side": "N",
-   "entry_price": 0.52,
-   "exit_price": 0.25,
-   "pnl": -10.3846,
-   "closed": "2026-12-10T18:27:44",
    "motivo": "uscita a tempo 24h"
   }
  ]
