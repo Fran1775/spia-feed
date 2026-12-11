@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:07:01",
+ "generated_at": "2026-12-11T20:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 515,
+   "chiusi": 516,
    "aperti": 15,
-   "pnl": 113.33,
-   "rend_medio_pct": 1.1,
-   "t": 0.26,
-   "rend40_pct": 4.13,
-   "t40": 0.21
+   "pnl": 122.29,
+   "rend_medio_pct": 1.18,
+   "t": 0.28,
+   "rend40_pct": 3.96,
+   "t40": 0.2
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Russia x Ukraine ceasefire agreement by January 31, 2027?",
+   "side": "N",
+   "entry_price": 0.18,
+   "importo": 20.0,
+   "opened": "2026-12-11T20:25:39"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Jumper launch a token by December 31, 2026?",
@@ -144,14 +152,6 @@
    "entry_price": 0.65,
    "importo": 20.0,
    "opened": "2026-12-11T17:54:25"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Game Handicap: TS (-1.5) vs LGD Gaming (+1.5)",
-   "side": "N",
-   "entry_price": 0.69,
-   "importo": 20.0,
-   "opened": "2026-12-11T17:04:10"
   },
   {
    "rule_id": "d3de059f5c",
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Game Handicap: TS (-1.5) vs LGD Gaming (+1.5)",
+   "side": "N",
+   "entry_price": 0.69,
+   "exit_price": 0.999,
+   "pnl": 8.9565,
+   "closed": "2026-12-11T20:25:39",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will GPT Astra 6.3+ be released on December 11, 2026?",
@@ -863,16 +873,6 @@
    "exit_price": 0.001,
    "pnl": -19.9592,
    "closed": "2026-12-11T02:21:37",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Pistons vs. 76ers",
-   "side": "Y",
-   "entry_price": 0.36,
-   "exit_price": 0.995,
-   "pnl": 35.2778,
-   "closed": "2026-12-11T02:03:53",
    "motivo": "prezzo a fine corsa"
   }
  ]
