@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:07:01",
+ "generated_at": "2026-12-11T18:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 512,
+   "chiusi": 514,
    "aperti": 15,
-   "pnl": 152.74,
-   "rend_medio_pct": 1.49,
-   "t": 0.35,
-   "rend40_pct": 11.85,
-   "t40": 0.62
+   "pnl": 133.02,
+   "rend_medio_pct": 1.29,
+   "t": 0.3,
+   "rend40_pct": 8.89,
+   "t40": 0.46
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+   "side": "Y",
+   "entry_price": 0.79,
+   "importo": 20.0,
+   "opened": "2026-12-11T18:28:04"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will G2 Win the PGL Major Singapore 2026?",
+   "side": "Y",
+   "entry_price": 0.109,
+   "importo": 20.0,
+   "opened": "2026-12-11T18:11:06"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
@@ -142,14 +158,6 @@
    "market_nome": "Spurs vs. Celtics",
    "side": "Y",
    "entry_price": 0.54,
-   "importo": 20.0,
-   "opened": "2026-12-11T16:30:58"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
-   "side": "N",
-   "entry_price": 0.73,
    "importo": 20.0,
    "opened": "2026-12-11T16:30:58"
   },
@@ -288,14 +296,6 @@
    "entry_price": 0.71,
    "importo": 20.0,
    "opened": "2026-12-10T20:25:32"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
-   "side": "N",
-   "entry_price": 0.39,
-   "importo": 20.0,
-   "opened": "2026-12-10T18:27:44"
   },
   {
    "rule_id": "84fb9952fb",
@@ -475,6 +475,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+   "side": "N",
+   "entry_price": 0.39,
+   "exit_price": 0.39,
+   "pnl": 0.0,
+   "closed": "2026-12-11T18:28:03",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
+   "side": "N",
+   "entry_price": 0.73,
+   "exit_price": 0.01,
+   "pnl": -19.726,
+   "closed": "2026-12-11T18:11:06",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Counter-Strike: Infinite vs Hype Tech (BO3) - CCT Europe Playoffs",
@@ -853,26 +873,6 @@
    "exit_price": 0.003,
    "pnl": -19.9062,
    "closed": "2026-12-11T02:03:53",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Russia military action against an EU country by December 31, 2027?",
-   "side": "Y",
-   "entry_price": 0.34,
-   "exit_price": 0.29,
-   "pnl": -2.9412,
-   "closed": "2026-12-11T02:03:51",
-   "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "W15 Hamilton: Kayo Nishimura vs Ava Beck",
-   "side": "N",
-   "entry_price": 0.53,
-   "exit_price": 0.01,
-   "pnl": -19.6226,
-   "closed": "2026-12-11T00:20:33",
    "motivo": "prezzo a fine corsa"
   }
  ]
