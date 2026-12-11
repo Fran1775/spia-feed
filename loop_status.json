@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T05:37:01",
+ "generated_at": "2026-12-11T06:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 159,
+   "chiusi": 160,
    "aperti": 15,
-   "pnl": -105.38,
-   "rend_medio_pct": -3.31,
-   "t": -0.54,
-   "rend40_pct": -11.24,
-   "t40": -0.96
+   "pnl": -125.14,
+   "rend_medio_pct": -3.91,
+   "t": -0.64,
+   "rend40_pct": -13.58,
+   "t40": -1.14
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 494,
+   "chiusi": 499,
    "aperti": 15,
-   "pnl": 78.07,
-   "rend_medio_pct": 0.79,
-   "t": 0.19,
-   "rend40_pct": -4.57,
-   "t40": -0.36
+   "pnl": 160.3,
+   "rend_medio_pct": 1.61,
+   "t": 0.37,
+   "rend40_pct": 9.3,
+   "t40": 0.56
   },
   {
    "id": "d3de059f5c",
@@ -107,6 +107,54 @@
  "aperte": [
   {
    "rule_id": "84fb9952fb",
+   "market_nome": "Will Dejan Šoškić be the next Prime Minister of Serbia?",
+   "side": "Y",
+   "entry_price": 0.417,
+   "importo": 20.0,
+   "opened": "2026-12-11T05:51:37"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Taylor Swift pregnant before 2027?",
+   "side": "Y",
+   "entry_price": 0.24,
+   "importo": 20.0,
+   "opened": "2026-12-11T05:51:37"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin Up or Down on December 11?",
+   "side": "Y",
+   "entry_price": 0.27,
+   "importo": 20.0,
+   "opened": "2026-12-11T05:51:37"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 12?",
+   "side": "Y",
+   "entry_price": 0.27,
+   "importo": 20.0,
+   "opened": "2026-12-11T05:51:37"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the Fed Pause-Hike-Hike in the next three decisions (Oct-Dec-Jan)?",
+   "side": "Y",
+   "entry_price": 0.678,
+   "importo": 20.0,
+   "opened": "2026-12-11T05:51:37"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026?",
+   "side": "N",
+   "entry_price": 0.5,
+   "importo": 20.0,
+   "opened": "2026-12-11T05:51:36"
+  },
+  {
+   "rule_id": "84fb9952fb",
    "market_nome": "Spread: Lions (-9.5)",
    "side": "Y",
    "entry_price": 0.53,
@@ -128,14 +176,6 @@
    "entry_price": 0.85,
    "importo": 20.0,
    "opened": "2026-12-11T05:34:01"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Counter-Strike: LAG Gaming vs Voca (BO3) - ESL Challenger League North America Cup #4 Playoffs",
-   "side": "Y",
-   "entry_price": 0.6,
-   "importo": 20.0,
-   "opened": "2026-12-11T05:16:27"
   },
   {
    "rule_id": "84fb9952fb",
@@ -162,44 +202,12 @@
    "opened": "2026-12-11T02:56:24"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Timberwolves vs. Kings",
-   "side": "Y",
-   "entry_price": 0.81,
-   "importo": 20.0,
-   "opened": "2026-12-11T02:39:00"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Timberwolves vs. Kings",
-   "side": "N",
-   "entry_price": 0.2,
-   "importo": 20.0,
-   "opened": "2026-12-11T02:39:00"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Jazz vs. Lakers",
-   "side": "Y",
-   "entry_price": 0.32,
-   "importo": 20.0,
-   "opened": "2026-12-11T02:39:00"
-  },
-  {
    "rule_id": "a042d572b3",
    "market_nome": "Spread: Lions (-9.5)",
    "side": "Y",
    "entry_price": 0.53,
    "importo": 20.0,
    "opened": "2026-12-11T02:39:00"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Rockets vs. Clippers",
-   "side": "N",
-   "entry_price": 0.22,
-   "importo": 20.0,
-   "opened": "2026-12-11T02:21:37"
   },
   {
    "rule_id": "a042d572b3",
@@ -272,14 +280,6 @@
    "entry_price": 0.226,
    "importo": 20.0,
    "opened": "2026-12-10T10:19:02"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-   "side": "Y",
-   "entry_price": 0.32,
-   "importo": 20.0,
-   "opened": "2026-12-10T05:37:42"
   },
   {
    "rule_id": "84fb9952fb",
@@ -475,6 +475,66 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Rockets vs. Clippers",
+   "side": "N",
+   "entry_price": 0.22,
+   "exit_price": 0.002,
+   "pnl": -19.8182,
+   "closed": "2026-12-11T05:51:36",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Timberwolves vs. Kings",
+   "side": "Y",
+   "entry_price": 0.81,
+   "exit_price": 0.01,
+   "pnl": -19.7531,
+   "closed": "2026-12-11T05:51:36",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Timberwolves vs. Kings",
+   "side": "N",
+   "entry_price": 0.2,
+   "exit_price": 0.999,
+   "pnl": 79.9,
+   "closed": "2026-12-11T05:51:36",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Jazz vs. Lakers",
+   "side": "Y",
+   "entry_price": 0.32,
+   "exit_price": 0.999,
+   "pnl": 42.4375,
+   "closed": "2026-12-11T05:51:36",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Counter-Strike: LAG Gaming vs Voca (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+   "side": "Y",
+   "entry_price": 0.6,
+   "exit_price": 0.01,
+   "pnl": -19.6667,
+   "closed": "2026-12-11T05:51:36",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+   "side": "Y",
+   "entry_price": 0.32,
+   "exit_price": 0.31,
+   "pnl": -0.625,
+   "closed": "2026-12-11T05:51:35",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Nuggets vs. Warriors",
@@ -814,66 +874,6 @@
    "pnl": 14.4483,
    "closed": "2026-12-10T11:08:39",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Bitcoin dip to $46,000 December 7-13?",
-   "side": "Y",
-   "entry_price": 0.535,
-   "exit_price": 0.609,
-   "pnl": 2.7664,
-   "closed": "2026-12-10T10:19:02",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Vitality Win the PGL Major Singapore 2026?",
-   "side": "Y",
-   "entry_price": 0.33,
-   "exit_price": 0.34,
-   "pnl": 0.6061,
-   "closed": "2026-12-10T05:54:16",
-   "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Zhang Guoqing be the next member of China’s Politburo Standing Committee?",
-   "side": "Y",
-   "entry_price": 0.6,
-   "exit_price": 0.44,
-   "pnl": -5.3333,
-   "closed": "2026-12-10T05:37:42",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Satoshi move any Bitcoin by December 31, 2027?",
-   "side": "Y",
-   "entry_price": 0.16,
-   "exit_price": 0.19,
-   "pnl": 3.75,
-   "closed": "2026-12-10T04:31:27",
-   "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will FURIA Win the PGL Major Singapore 2026?",
-   "side": "Y",
-   "entry_price": 0.21,
-   "exit_price": 0.2,
-   "pnl": -0.9524,
-   "closed": "2026-12-10T03:25:37",
-   "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Satoshi move any Bitcoin by June 30, 2027?",
-   "side": "Y",
-   "entry_price": 0.12,
-   "exit_price": 0.11,
-   "pnl": -1.6667,
-   "closed": "2026-12-10T02:52:15",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
