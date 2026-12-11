@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:37:01",
+ "generated_at": "2026-12-11T14:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 503,
+   "chiusi": 504,
    "aperti": 15,
-   "pnl": 230.81,
-   "rend_medio_pct": 2.29,
-   "t": 0.53,
-   "rend40_pct": 21.79,
-   "t40": 1.18
+   "pnl": 211.5,
+   "rend_medio_pct": 2.1,
+   "t": 0.49,
+   "rend40_pct": 19.42,
+   "t40": 1.04
   },
   {
    "id": "d3de059f5c",
@@ -107,11 +107,11 @@
  "aperte": [
   {
    "rule_id": "a042d572b3",
-   "market_nome": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
-   "side": "N",
-   "entry_price": 0.29,
+   "market_nome": "Will Spirit Win the PGL Major Singapore 2026?",
+   "side": "Y",
+   "entry_price": 0.35,
    "importo": 20.0,
-   "opened": "2026-12-11T12:17:30"
+   "opened": "2026-12-11T13:43:01"
   },
   {
    "rule_id": "84fb9952fb",
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
+   "side": "N",
+   "entry_price": 0.29,
+   "exit_price": 0.01,
+   "pnl": -19.3103,
+   "closed": "2026-12-11T13:43:00",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Bitcoin Up or Down - December 11, 6:00AM-7:00AM ET",
@@ -864,16 +874,6 @@
    "pnl": 18.3461,
    "closed": "2026-12-10T15:37:27",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Bitcoin reach $52,500 in December?",
-   "side": "Y",
-   "entry_price": 0.81,
-   "exit_price": 0.54,
-   "pnl": -6.6666,
-   "closed": "2026-12-10T15:03:19",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
