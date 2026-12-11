@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T04:37:01",
+ "generated_at": "2026-12-11T05:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 156,
+   "chiusi": 157,
    "aperti": 15,
-   "pnl": -91.82,
-   "rend_medio_pct": -2.94,
-   "t": -0.48,
-   "rend40_pct": -10.29,
-   "t40": -0.9
+   "pnl": -82.41,
+   "rend_medio_pct": -2.62,
+   "t": -0.43,
+   "rend40_pct": -8.06,
+   "t40": -0.7
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 491,
+   "chiusi": 492,
    "aperti": 15,
-   "pnl": 79.31,
-   "rend_medio_pct": 0.81,
-   "t": 0.19,
-   "rend40_pct": -5.1,
-   "t40": -0.4
+   "pnl": 88.3,
+   "rend_medio_pct": 0.9,
+   "t": 0.21,
+   "rend40_pct": -4.95,
+   "t40": -0.39
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Valorant: Team Envy vs T1 (BO3) - Red Bull Home Ground Group Brimstone",
+   "side": "Y",
+   "entry_price": 0.68,
+   "importo": 20.0,
+   "opened": "2026-12-11T04:41:53"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "UFC 335: Sergei Pavlovich vs. Alex Pereira (Heavyweight, Main Card)",
+   "side": "Y",
+   "entry_price": 0.63,
+   "importo": 20.0,
+   "opened": "2026-12-11T04:41:53"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the price of Bitcoin be above $46,000 on December 12?",
@@ -194,14 +210,6 @@
    "opened": "2026-12-11T00:20:33"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Vikings vs. Patriots",
-   "side": "Y",
-   "entry_price": 0.69,
-   "importo": 20.0,
-   "opened": "2026-12-11T00:02:54"
-  },
-  {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Anthropic (ANT) 2027 revenue be above $160B?",
    "side": "N",
@@ -240,14 +248,6 @@
    "entry_price": 0.73,
    "importo": 20.0,
    "opened": "2026-12-10T15:37:27"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Vikings vs. Patriots",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 20.0,
-   "opened": "2026-12-10T14:45:59"
   },
   {
    "rule_id": "84fb9952fb",
@@ -475,6 +475,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Vikings vs. Patriots",
+   "side": "Y",
+   "entry_price": 0.68,
+   "exit_price": 1.0,
+   "pnl": 9.4118,
+   "closed": "2026-12-11T04:41:52",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Vikings vs. Patriots",
+   "side": "Y",
+   "entry_price": 0.69,
+   "exit_price": 1.0,
+   "pnl": 8.9855,
+   "closed": "2026-12-11T04:41:52",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Raptors vs. Bucks",
@@ -853,26 +873,6 @@
    "exit_price": 0.58,
    "pnl": -0.6667,
    "closed": "2026-12-10T01:30:12",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "W15 Lima: Anais Gabriel vs Maria Sofia Madrid Rocca",
-   "side": "Y",
-   "entry_price": 0.48,
-   "exit_price": 0.999,
-   "pnl": 21.625,
-   "closed": "2026-12-09T23:01:13",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
-   "side": "N",
-   "entry_price": 0.5,
-   "exit_price": 0.49,
-   "pnl": -0.4,
-   "closed": "2026-12-09T22:11:04",
    "motivo": "uscita a tempo 24h"
   }
  ]
