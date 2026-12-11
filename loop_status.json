@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:07:01",
+ "generated_at": "2026-12-11T00:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 483,
+   "chiusi": 484,
    "aperti": 15,
-   "pnl": 150.4,
-   "rend_medio_pct": 1.56,
-   "t": 0.36,
-   "rend40_pct": 5.77,
-   "t40": 0.51
+   "pnl": 130.78,
+   "rend_medio_pct": 1.35,
+   "t": 0.32,
+   "rend40_pct": 3.32,
+   "t40": 0.29
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the price of Ethereum be above $1,500 on December 11?",
+   "side": "Y",
+   "entry_price": 0.2,
+   "importo": 20.0,
+   "opened": "2026-12-11T00:20:33"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Vikings vs. Patriots",
@@ -152,14 +160,6 @@
    "entry_price": 0.51,
    "importo": 20.0,
    "opened": "2026-12-10T17:53:02"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "W15 Hamilton: Kayo Nishimura vs Ava Beck",
-   "side": "N",
-   "entry_price": 0.53,
-   "importo": 20.0,
-   "opened": "2026-12-10T17:01:39"
   },
   {
    "rule_id": "a042d572b3",
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "W15 Hamilton: Kayo Nishimura vs Ava Beck",
+   "side": "N",
+   "entry_price": 0.53,
+   "exit_price": 0.01,
+   "pnl": -19.6226,
+   "closed": "2026-12-11T00:20:33",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Valorant: LOUD vs Sentinels (BO3) - Red Bull Home Ground Group Sage",
@@ -857,16 +867,6 @@
   },
   {
    "rule_id": "d3de059f5c",
-   "market_nome": "International League T20: Sharjah Warriors vs Abu Dhabi Knight Riders",
-   "side": "Y",
-   "entry_price": 0.7,
-   "exit_price": 0.999,
-   "pnl": 8.5428,
-   "closed": "2026-12-09T18:15:23",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
    "market_nome": "International League T20: Sharjah Warriors vs Abu Dhabi Knight Riders",
    "side": "Y",
    "entry_price": 0.7,
