@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T02:37:01",
+ "generated_at": "2026-12-11T03:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 155,
+   "chiusi": 156,
    "aperti": 15,
-   "pnl": -103.04,
-   "rend_medio_pct": -3.32,
-   "t": -0.53,
-   "rend40_pct": -14.19,
-   "t40": -1.23
+   "pnl": -91.82,
+   "rend_medio_pct": -2.94,
+   "t": -0.48,
+   "rend40_pct": -10.29,
+   "t40": -0.9
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 486,
+   "chiusi": 490,
    "aperti": 15,
-   "pnl": 90.91,
-   "rend_medio_pct": 0.94,
-   "t": 0.22,
-   "rend40_pct": 0.8,
-   "t40": 0.07
+   "pnl": 98.65,
+   "rend_medio_pct": 1.01,
+   "t": 0.24,
+   "rend40_pct": -1.51,
+   "t40": -0.12
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,46 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
+   "side": "N",
+   "entry_price": 0.78,
+   "importo": 20.0,
+   "opened": "2026-12-11T02:56:24"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Timberwolves vs. Kings",
+   "side": "Y",
+   "entry_price": 0.81,
+   "importo": 20.0,
+   "opened": "2026-12-11T02:39:00"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Timberwolves vs. Kings",
+   "side": "N",
+   "entry_price": 0.2,
+   "importo": 20.0,
+   "opened": "2026-12-11T02:39:00"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Jazz vs. Lakers",
+   "side": "Y",
+   "entry_price": 0.32,
+   "importo": 20.0,
+   "opened": "2026-12-11T02:39:00"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Spread: Lions (-9.5)",
+   "side": "Y",
+   "entry_price": 0.53,
+   "importo": 20.0,
+   "opened": "2026-12-11T02:39:00"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Rockets vs. Clippers",
@@ -187,14 +227,6 @@
   },
   {
    "rule_id": "a042d572b3",
-   "market_nome": "Pacers vs. Wizards",
-   "side": "N",
-   "entry_price": 0.38,
-   "importo": 20.0,
-   "opened": "2026-12-10T16:44:48"
-  },
-  {
-   "rule_id": "a042d572b3",
    "market_nome": "Will Bitcoin dip to $44,000 December 7-13?",
    "side": "N",
    "entry_price": 0.67,
@@ -210,28 +242,12 @@
    "opened": "2026-12-10T15:37:27"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Knicks vs. Hornets",
-   "side": "N",
-   "entry_price": 0.37,
-   "importo": 20.0,
-   "opened": "2026-12-10T15:03:20"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Vikings vs. Patriots",
    "side": "Y",
    "entry_price": 0.68,
    "importo": 20.0,
    "opened": "2026-12-10T14:45:59"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Knicks vs. Hornets",
-   "side": "Y",
-   "entry_price": 0.64,
-   "importo": 20.0,
-   "opened": "2026-12-10T12:49:17"
   },
   {
    "rule_id": "84fb9952fb",
@@ -274,28 +290,12 @@
    "opened": "2026-12-10T03:25:38"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
-   "side": "Y",
-   "entry_price": 0.16,
-   "importo": 20.0,
-   "opened": "2026-12-10T02:52:16"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
    "side": "Y",
    "entry_price": 0.52,
    "importo": 20.0,
    "opened": "2026-12-10T02:52:15"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
-   "side": "Y",
-   "entry_price": 0.52,
-   "importo": 20.0,
-   "opened": "2026-12-10T02:35:51"
   },
   {
    "rule_id": "84fb9952fb",
@@ -475,6 +475,56 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
+   "side": "Y",
+   "entry_price": 0.16,
+   "exit_price": 0.12,
+   "pnl": -5.0,
+   "closed": "2026-12-11T02:56:23",
+   "motivo": "uscita a tempo 24h"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Knicks vs. Hornets",
+   "side": "Y",
+   "entry_price": 0.64,
+   "exit_price": 0.999,
+   "pnl": 11.2188,
+   "closed": "2026-12-11T02:38:59",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Knicks vs. Hornets",
+   "side": "N",
+   "entry_price": 0.37,
+   "exit_price": 0.01,
+   "pnl": -19.4595,
+   "closed": "2026-12-11T02:38:59",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Pacers vs. Wizards",
+   "side": "N",
+   "entry_price": 0.38,
+   "exit_price": 0.999,
+   "pnl": 32.579,
+   "closed": "2026-12-11T02:38:59",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+   "side": "Y",
+   "entry_price": 0.52,
+   "exit_price": 0.51,
+   "pnl": -0.3846,
+   "closed": "2026-12-11T02:38:58",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Cavaliers vs. Heat",
@@ -823,56 +873,6 @@
    "exit_price": 0.002,
    "pnl": -19.84,
    "closed": "2026-12-09T21:54:01",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Arsenal FC vs. Real Madrid CF end in a draw?",
-   "side": "Y",
-   "entry_price": 0.25,
-   "exit_price": 0.002,
-   "pnl": -19.84,
-   "closed": "2026-12-09T21:54:01",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Bitcoin dip to $35,000 in December?",
-   "side": "Y",
-   "entry_price": 0.28,
-   "exit_price": 0.1,
-   "pnl": -12.8571,
-   "closed": "2026-12-09T21:54:00",
-   "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
-   "side": "Y",
-   "entry_price": 0.58,
-   "exit_price": 0.57,
-   "pnl": -0.3448,
-   "closed": "2026-12-09T21:54:00",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Real Madrid CF win on 2026-12-09?",
-   "side": "Y",
-   "entry_price": 0.32,
-   "exit_price": 0.999,
-   "pnl": 42.4375,
-   "closed": "2026-12-09T21:54:00",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Real Madrid CF win on 2026-12-09?",
-   "side": "N",
-   "entry_price": 0.69,
-   "exit_price": 0.01,
-   "pnl": -19.7101,
-   "closed": "2026-12-09T21:54:00",
    "motivo": "prezzo a fine corsa"
   }
  ]
