@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T03:07:01",
+ "generated_at": "2026-12-11T03:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 490,
+   "chiusi": 491,
    "aperti": 15,
-   "pnl": 98.65,
-   "rend_medio_pct": 1.01,
-   "t": 0.24,
-   "rend40_pct": -1.51,
-   "t40": -0.12
+   "pnl": 79.31,
+   "rend_medio_pct": 0.81,
+   "t": 0.19,
+   "rend40_pct": -5.1,
+   "t40": -0.4
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 12?",
+   "side": "N",
+   "entry_price": 0.36,
+   "importo": 20.0,
+   "opened": "2026-12-11T03:31:47"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
@@ -192,14 +200,6 @@
    "entry_price": 0.69,
    "importo": 20.0,
    "opened": "2026-12-11T00:02:54"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Raptors vs. Bucks",
-   "side": "N",
-   "entry_price": 0.3,
-   "importo": 20.0,
-   "opened": "2026-12-10T23:12:13"
   },
   {
    "rule_id": "d3de059f5c",
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Raptors vs. Bucks",
+   "side": "N",
+   "entry_price": 0.3,
+   "exit_price": 0.01,
+   "pnl": -19.3333,
+   "closed": "2026-12-11T03:31:45",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
@@ -864,16 +874,6 @@
    "pnl": -0.4,
    "closed": "2026-12-09T22:11:04",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Arsenal FC vs. Real Madrid CF end in a draw?",
-   "side": "Y",
-   "entry_price": 0.25,
-   "exit_price": 0.002,
-   "pnl": -19.84,
-   "closed": "2026-12-09T21:54:01",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
