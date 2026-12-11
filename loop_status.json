@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T11:37:01",
+ "generated_at": "2026-12-11T12:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 501,
+   "chiusi": 502,
    "aperti": 15,
-   "pnl": 180.0,
-   "rend_medio_pct": 1.8,
-   "t": 0.42,
-   "rend40_pct": 10.49,
-   "t40": 0.63
+   "pnl": 250.81,
+   "rend_medio_pct": 2.5,
+   "t": 0.58,
+   "rend40_pct": 21.81,
+   "t40": 1.18
   },
   {
    "id": "d3de059f5c",
@@ -106,20 +106,20 @@
  ],
  "aperte": [
   {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin Up or Down - December 11, 6:00AM-7:00AM ET",
+   "side": "N",
+   "entry_price": 0.25,
+   "importo": 20.0,
+   "opened": "2026-12-11T11:43:08"
+  },
+  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Anthropic (ANT) 2027 revenue be above $160B?",
    "side": "Y",
    "entry_price": 0.3,
    "importo": 20.0,
    "opened": "2026-12-11T11:26:18"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Games Total: O/U 2.5",
-   "side": "N",
-   "entry_price": 0.22,
-   "importo": 20.0,
-   "opened": "2026-12-11T10:34:33"
   },
   {
    "rule_id": "a042d572b3",
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Games Total: O/U 2.5",
+   "side": "N",
+   "entry_price": 0.22,
+   "exit_price": 0.999,
+   "pnl": 70.8182,
+   "closed": "2026-12-11T11:43:07",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
@@ -863,16 +873,6 @@
    "exit_price": 0.01,
    "pnl": -19.6078,
    "closed": "2026-12-10T14:45:58",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Zohran Mamdani be TIME Person of the Year 2026?",
-   "side": "Y",
-   "entry_price": 0.84,
-   "exit_price": 0.01,
-   "pnl": -19.7619,
-   "closed": "2026-12-10T12:49:17",
    "motivo": "prezzo a fine corsa"
   }
  ]
