@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:07:01",
+ "generated_at": "2026-12-11T16:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 161,
+   "chiusi": 162,
    "aperti": 15,
-   "pnl": -20.26,
-   "rend_medio_pct": -0.63,
-   "t": -0.09,
-   "rend40_pct": -2.36,
-   "t40": -0.13
+   "pnl": -1.84,
+   "rend_medio_pct": -0.06,
+   "t": -0.01,
+   "rend40_pct": 2.45,
+   "t40": 0.14
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 506,
+   "chiusi": 507,
    "aperti": 15,
-   "pnl": 210.68,
-   "rend_medio_pct": 2.08,
-   "t": 0.48,
-   "rend40_pct": 16.7,
-   "t40": 0.9
+   "pnl": 191.25,
+   "rend_medio_pct": 1.89,
+   "t": 0.44,
+   "rend40_pct": 14.24,
+   "t40": 0.76
   },
   {
    "id": "d3de059f5c",
@@ -106,6 +106,22 @@
  ],
  "aperte": [
   {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Spurs vs. Celtics",
+   "side": "Y",
+   "entry_price": 0.54,
+   "importo": 20.0,
+   "opened": "2026-12-11T16:30:58"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
+   "side": "N",
+   "entry_price": 0.73,
+   "importo": 20.0,
+   "opened": "2026-12-11T16:30:58"
+  },
+  {
    "rule_id": "a042d572b3",
    "market_nome": "Spurs vs. Celtics",
    "side": "N",
@@ -128,14 +144,6 @@
    "entry_price": 0.53,
    "importo": 20.0,
    "opened": "2026-12-11T14:50:06"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Spirit Win the PGL Major Singapore 2026?",
-   "side": "Y",
-   "entry_price": 0.35,
-   "importo": 20.0,
-   "opened": "2026-12-11T13:43:01"
   },
   {
    "rule_id": "84fb9952fb",
@@ -307,14 +315,6 @@
   },
   {
    "rule_id": "84fb9952fb",
-   "market_nome": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
-   "side": "Y",
-   "entry_price": 0.52,
-   "importo": 20.0,
-   "opened": "2026-12-10T02:52:15"
-  },
-  {
-   "rule_id": "84fb9952fb",
    "market_nome": "Israel x Iran ceasefire continues through December 31?",
    "side": "Y",
    "entry_price": 0.89,
@@ -475,6 +475,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Spirit Win the PGL Major Singapore 2026?",
+   "side": "Y",
+   "entry_price": 0.35,
+   "exit_price": 0.01,
+   "pnl": -19.4286,
+   "closed": "2026-12-11T16:30:58",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+   "side": "Y",
+   "entry_price": 0.52,
+   "exit_price": 0.999,
+   "pnl": 18.423,
+   "closed": "2026-12-11T16:30:57",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Bitcoin dip to $44,000 December 7-13?",
@@ -853,26 +873,6 @@
    "exit_price": 0.25,
    "pnl": -10.3846,
    "closed": "2026-12-10T18:27:44",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the price of Bitcoin be above $48,000 on December 10?",
-   "side": "N",
-   "entry_price": 0.31,
-   "exit_price": 1.0,
-   "pnl": 44.5161,
-   "closed": "2026-12-10T17:53:02",
-   "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Bitcoin dip to $42,500 in December?",
-   "side": "N",
-   "entry_price": 0.672,
-   "exit_price": 0.486,
-   "pnl": -5.5357,
-   "closed": "2026-12-10T17:01:39",
    "motivo": "uscita a tempo 24h"
   }
  ]
