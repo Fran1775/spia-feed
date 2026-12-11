@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T10:07:01",
+ "generated_at": "2026-12-11T10:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,12 +74,12 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 500,
+   "chiusi": 501,
    "aperti": 15,
-   "pnl": 180.26,
+   "pnl": 180.0,
    "rend_medio_pct": 1.8,
    "t": 0.42,
-   "rend40_pct": 10.48,
+   "rend40_pct": 10.49,
    "t40": 0.63
   },
   {
@@ -105,6 +105,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Games Total: O/U 2.5",
+   "side": "N",
+   "entry_price": 0.22,
+   "importo": 20.0,
+   "opened": "2026-12-11T10:34:33"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 11?",
@@ -272,14 +280,6 @@
    "entry_price": 0.78,
    "importo": 20.0,
    "opened": "2026-12-10T11:08:40"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
-   "side": "Y",
-   "entry_price": 0.226,
-   "importo": 20.0,
-   "opened": "2026-12-10T10:19:02"
   },
   {
    "rule_id": "84fb9952fb",
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
+   "side": "Y",
+   "entry_price": 0.226,
+   "exit_price": 0.223,
+   "pnl": -0.2655,
+   "closed": "2026-12-11T10:34:32",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026?",
@@ -864,16 +874,6 @@
    "pnl": -19.5402,
    "closed": "2026-12-10T12:49:16",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.10?",
-   "side": "Y",
-   "entry_price": 0.35,
-   "exit_price": 0.3,
-   "pnl": -2.8571,
-   "closed": "2026-12-10T11:08:39",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
