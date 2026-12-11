@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T17:07:01",
+ "generated_at": "2026-12-11T17:37:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 509,
+   "chiusi": 510,
    "aperti": 15,
-   "pnl": 152.74,
-   "rend_medio_pct": 1.5,
-   "t": 0.35,
-   "rend40_pct": 9.09,
-   "t40": 0.47
+   "pnl": 132.74,
+   "rend_medio_pct": 1.3,
+   "t": 0.3,
+   "rend40_pct": 7.26,
+   "t40": 0.38
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Counter-Strike: Infinite vs Hype Tech - Map 2 Winner",
+   "side": "Y",
+   "entry_price": 0.66,
+   "importo": 20.0,
+   "opened": "2026-12-11T17:21:03"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Game Handicap: TS (-1.5) vs LGD Gaming (+1.5)",
@@ -182,14 +190,6 @@
    "market_nome": "Taylor Swift pregnant before 2027?",
    "side": "Y",
    "entry_price": 0.24,
-   "importo": 20.0,
-   "opened": "2026-12-11T05:51:37"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin Up or Down on December 11?",
-   "side": "Y",
-   "entry_price": 0.27,
    "importo": 20.0,
    "opened": "2026-12-11T05:51:37"
   },
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin Up or Down on December 11?",
+   "side": "Y",
+   "entry_price": 0.27,
+   "exit_price": 0.0,
+   "pnl": -20.0,
+   "closed": "2026-12-11T17:21:02",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 11?",
@@ -863,16 +873,6 @@
    "exit_price": 0.974,
    "pnl": 9.5151,
    "closed": "2026-12-10T23:12:13",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Bitcoin reach $52,000 December 7-13?",
-   "side": "N",
-   "entry_price": 0.42,
-   "exit_price": 0.89,
-   "pnl": 22.3809,
-   "closed": "2026-12-10T22:05:08",
    "motivo": "uscita a tempo 24h"
   }
  ]
