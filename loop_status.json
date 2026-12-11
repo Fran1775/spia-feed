@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:37:01",
+ "generated_at": "2026-12-11T23:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 516,
+   "chiusi": 518,
    "aperti": 15,
-   "pnl": 122.29,
-   "rend_medio_pct": 1.18,
-   "t": 0.28,
-   "rend40_pct": 3.96,
-   "t40": 0.2
+   "pnl": 82.29,
+   "rend_medio_pct": 0.79,
+   "t": 0.19,
+   "rend40_pct": -5.91,
+   "t40": -0.31
   },
   {
    "id": "d3de059f5c",
@@ -106,20 +106,28 @@
  ],
  "aperte": [
   {
+   "rule_id": "a042d572b3",
+   "market_nome": "No change in Bank of England’s interest rates after December 2026 meeting?",
+   "side": "N",
+   "entry_price": 0.866,
+   "importo": 20.0,
+   "opened": "2026-12-11T22:54:47"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "W15 Hamilton: Zayah Baker vs Junhan Zhang",
+   "side": "N",
+   "entry_price": 0.58,
+   "importo": 20.0,
+   "opened": "2026-12-11T22:38:18"
+  },
+  {
    "rule_id": "d3de059f5c",
    "market_nome": "Predict.fun FDV above $800M one day after launch?",
    "side": "Y",
    "entry_price": 0.69,
    "importo": 20.0,
    "opened": "2026-12-11T21:15:29"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Russia x Ukraine ceasefire agreement by January 31, 2027?",
-   "side": "N",
-   "entry_price": 0.18,
-   "importo": 20.0,
-   "opened": "2026-12-11T20:25:39"
   },
   {
    "rule_id": "a042d572b3",
@@ -144,14 +152,6 @@
    "entry_price": 0.109,
    "importo": 20.0,
    "opened": "2026-12-11T18:11:06"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
-   "side": "N",
-   "entry_price": 0.2,
-   "importo": 20.0,
-   "opened": "2026-12-11T17:54:25"
   },
   {
    "rule_id": "a042d572b3",
@@ -475,6 +475,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
+   "side": "N",
+   "entry_price": 0.2,
+   "exit_price": 0.0,
+   "pnl": -20.0,
+   "closed": "2026-12-11T22:54:46",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Russia x Ukraine ceasefire agreement by January 31, 2027?",
+   "side": "N",
+   "entry_price": 0.18,
+   "exit_price": 0.0,
+   "pnl": -20.0,
+   "closed": "2026-12-11T22:38:18",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Bitcoin reach $52,000 December 7-13?",
@@ -854,26 +874,6 @@
    "pnl": -19.4595,
    "closed": "2026-12-11T02:38:59",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Pacers vs. Wizards",
-   "side": "N",
-   "entry_price": 0.38,
-   "exit_price": 0.999,
-   "pnl": 32.579,
-   "closed": "2026-12-11T02:38:59",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
-   "side": "Y",
-   "entry_price": 0.52,
-   "exit_price": 0.51,
-   "pnl": -0.3846,
-   "closed": "2026-12-11T02:38:58",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
