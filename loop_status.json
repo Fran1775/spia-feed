@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T14:37:01",
+ "generated_at": "2026-12-11T15:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,16 +95,24 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 25,
+   "chiusi": 26,
    "aperti": 15,
-   "pnl": 9.66,
-   "rend_medio_pct": 1.93,
-   "t": 0.13,
-   "rend40_pct": 1.93,
-   "t40": 0.13
+   "pnl": -9.94,
+   "rend_medio_pct": -1.91,
+   "t": -0.13,
+   "rend40_pct": -1.91,
+   "t40": -0.13
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 11?",
+   "side": "N",
+   "entry_price": 0.53,
+   "importo": 20.0,
+   "opened": "2026-12-11T14:50:06"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Spirit Win the PGL Major Singapore 2026?",
@@ -403,14 +411,6 @@
   },
   {
    "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin dip to $46,000 December 7-13?",
-   "side": "N",
-   "entry_price": 0.493,
-   "importo": 20.0,
-   "opened": "2026-12-09T10:11:44"
-  },
-  {
-   "rule_id": "d3de059f5c",
    "market_nome": "AI bubble burst in 2026?",
    "side": "Y",
    "entry_price": 0.5,
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin dip to $46,000 December 7-13?",
+   "side": "N",
+   "entry_price": 0.493,
+   "exit_price": 0.01,
+   "pnl": -19.5943,
+   "closed": "2026-12-11T14:50:04",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
@@ -864,16 +874,6 @@
    "pnl": 10.6787,
    "closed": "2026-12-10T15:37:27",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the price of Bitcoin be above $50,000 on December 10?",
-   "side": "N",
-   "entry_price": 0.52,
-   "exit_price": 0.997,
-   "pnl": 18.3461,
-   "closed": "2026-12-10T15:37:27",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
