@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T01:37:01",
+ "generated_at": "2026-12-11T02:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 153,
+   "chiusi": 155,
    "aperti": 15,
-   "pnl": -135.38,
-   "rend_medio_pct": -4.42,
-   "t": -0.72,
-   "rend40_pct": -17.25,
-   "t40": -1.52
+   "pnl": -103.04,
+   "rend_medio_pct": -3.32,
+   "t": -0.53,
+   "rend40_pct": -14.19,
+   "t40": -1.23
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 484,
+   "chiusi": 485,
    "aperti": 15,
-   "pnl": 130.78,
-   "rend_medio_pct": 1.35,
-   "t": 0.32,
-   "rend40_pct": 3.32,
-   "t40": 0.29
+   "pnl": 110.87,
+   "rend_medio_pct": 1.14,
+   "t": 0.27,
+   "rend40_pct": 0.87,
+   "t40": 0.07
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "UFC 335: Sergei Pavlovich vs. Alex Pereira (Heavyweight, Main Card)",
+   "side": "N",
+   "entry_price": 0.38,
+   "importo": 20.0,
+   "opened": "2026-12-11T02:03:55"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+   "side": "Y",
+   "entry_price": 0.32,
+   "importo": 20.0,
+   "opened": "2026-12-11T02:03:54"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Nuggets vs. Warriors",
+   "side": "Y",
+   "entry_price": 0.55,
+   "importo": 20.0,
+   "opened": "2026-12-11T02:03:54"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the price of Ethereum be above $1,500 on December 11?",
@@ -202,28 +226,12 @@
    "opened": "2026-12-10T14:45:59"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Pistons vs. 76ers",
-   "side": "N",
-   "entry_price": 0.64,
-   "importo": 20.0,
-   "opened": "2026-12-10T12:49:17"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Knicks vs. Hornets",
    "side": "Y",
    "entry_price": 0.64,
    "importo": 20.0,
    "opened": "2026-12-10T12:49:17"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Pistons vs. 76ers",
-   "side": "Y",
-   "entry_price": 0.36,
-   "importo": 20.0,
-   "opened": "2026-12-10T11:08:40"
   },
   {
    "rule_id": "84fb9952fb",
@@ -458,14 +466,6 @@
    "opened": "2026-12-08T05:30:16"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Russia military action against an EU country by December 31, 2027?",
-   "side": "Y",
-   "entry_price": 0.34,
-   "importo": 20.0,
-   "opened": "2026-12-08T01:50:00"
-  },
-  {
    "rule_id": "2a906fe26e",
    "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
    "side": "Y",
@@ -475,6 +475,36 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Pistons vs. 76ers",
+   "side": "Y",
+   "entry_price": 0.36,
+   "exit_price": 0.995,
+   "pnl": 35.2778,
+   "closed": "2026-12-11T02:03:53",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Pistons vs. 76ers",
+   "side": "N",
+   "entry_price": 0.64,
+   "exit_price": 0.003,
+   "pnl": -19.9062,
+   "closed": "2026-12-11T02:03:53",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Russia military action against an EU country by December 31, 2027?",
+   "side": "Y",
+   "entry_price": 0.34,
+   "exit_price": 0.29,
+   "pnl": -2.9412,
+   "closed": "2026-12-11T02:03:51",
+   "motivo": "uscita a tempo 72h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "W15 Hamilton: Kayo Nishimura vs Ava Beck",
@@ -844,36 +874,6 @@
    "pnl": -14.8014,
    "closed": "2026-12-09T21:37:23",
    "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Real Betis Balompié win on 2026-12-09?",
-   "side": "Y",
-   "entry_price": 0.36,
-   "exit_price": 0.01,
-   "pnl": -19.4444,
-   "closed": "2026-12-09T19:40:12",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Real Betis Balompié win on 2026-12-09?",
-   "side": "N",
-   "entry_price": 0.65,
-   "exit_price": 0.99,
-   "pnl": 10.4615,
-   "closed": "2026-12-09T19:40:12",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "International League T20: Sharjah Warriors vs Abu Dhabi Knight Riders",
-   "side": "Y",
-   "entry_price": 0.7,
-   "exit_price": 0.999,
-   "pnl": 8.5428,
-   "closed": "2026-12-09T18:15:23",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
