@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T12:07:01",
+ "generated_at": "2026-12-11T12:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,12 +74,12 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 502,
+   "chiusi": 503,
    "aperti": 15,
-   "pnl": 250.81,
-   "rend_medio_pct": 2.5,
-   "t": 0.58,
-   "rend40_pct": 21.81,
+   "pnl": 230.81,
+   "rend_medio_pct": 2.29,
+   "t": 0.53,
+   "rend40_pct": 21.79,
    "t40": 1.18
   },
   {
@@ -107,11 +107,11 @@
  "aperte": [
   {
    "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin Up or Down - December 11, 6:00AM-7:00AM ET",
+   "market_nome": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
    "side": "N",
-   "entry_price": 0.25,
+   "entry_price": 0.29,
    "importo": 20.0,
-   "opened": "2026-12-11T11:43:08"
+   "opened": "2026-12-11T12:17:30"
   },
   {
    "rule_id": "84fb9952fb",
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin Up or Down - December 11, 6:00AM-7:00AM ET",
+   "side": "N",
+   "entry_price": 0.25,
+   "exit_price": 0.0,
+   "pnl": -20.0,
+   "closed": "2026-12-11T12:17:30",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Games Total: O/U 2.5",
@@ -864,16 +874,6 @@
    "pnl": -6.6666,
    "closed": "2026-12-10T15:03:19",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
-   "side": "Y",
-   "entry_price": 0.51,
-   "exit_price": 0.01,
-   "pnl": -19.6078,
-   "closed": "2026-12-10T14:45:58",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
