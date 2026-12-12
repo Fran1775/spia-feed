@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T11:37:01",
+ "generated_at": "2026-12-12T12:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 166,
-   "aperti": 17,
+   "aperti": 19,
    "pnl": -63.09,
    "rend_medio_pct": -1.9,
    "t": -0.28,
@@ -162,6 +162,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Ethereum dip to $1,400 December 7-13?",
+   "side": "Y",
+   "entry_price": 0.186,
+   "importo": 5.0,
+   "opened": "2026-12-12T11:57:09"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H200 rental price in February 2027 be above $7.00?",
+   "side": "Y",
+   "entry_price": 0.28,
+   "importo": 5.0,
+   "opened": "2026-12-12T11:40:09"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Warriors vs. Cavaliers",
@@ -625,22 +641,6 @@
    "entry_price": 0.782,
    "importo": 20.0,
    "opened": "2026-12-09T16:35:06"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "side": "N",
-   "entry_price": 0.78,
-   "importo": 20.0,
-   "opened": "2026-12-09T15:28:44"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin reach $52,500 in December?",
-   "side": "Y",
-   "entry_price": 0.81,
-   "importo": 20.0,
-   "opened": "2026-12-09T14:55:02"
   }
  ],
  "ultime_chiuse": [
