@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T14:37:01",
+ "generated_at": "2026-12-12T15:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 166,
-   "aperti": 22,
+   "aperti": 24,
    "pnl": -63.09,
    "rend_medio_pct": -1.9,
    "t": -0.28,
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 534,
-   "aperti": 24,
+   "aperti": 26,
    "pnl": 61.02,
    "rend_medio_pct": 0.48,
    "t": 0.12,
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 30,
-   "aperti": 28,
+   "aperti": 29,
    "pnl": -52.56,
    "rend_medio_pct": -10.43,
    "t": -0.75,
@@ -162,6 +162,46 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Gadi Eisenkot announced resignation or removal by December 31, 2027?",
+   "side": "Y",
+   "entry_price": 0.22,
+   "importo": 5.0,
+   "opened": "2026-12-12T15:02:48"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $3.40?",
+   "side": "Y",
+   "entry_price": 0.22,
+   "importo": 5.0,
+   "opened": "2026-12-12T15:02:48"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the average Ornn H100 rental price in February 2027 be above $3.40?",
+   "side": "Y",
+   "entry_price": 0.22,
+   "importo": 5.0,
+   "opened": "2026-12-12T15:02:48"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+   "side": "N",
+   "entry_price": 0.36,
+   "importo": 5.0,
+   "opened": "2026-12-12T14:45:47"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+   "side": "Y",
+   "entry_price": 0.65,
+   "importo": 5.0,
+   "opened": "2026-12-12T14:45:47"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Perplexity default before 2028?",
@@ -601,46 +641,6 @@
    "entry_price": 0.866,
    "importo": 20.0,
    "opened": "2026-12-11T22:54:47"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Predict.fun FDV above $800M one day after launch?",
-   "side": "Y",
-   "entry_price": 0.69,
-   "importo": 20.0,
-   "opened": "2026-12-11T21:15:29"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Jumper launch a token by December 31, 2026?",
-   "side": "N",
-   "entry_price": 0.77,
-   "importo": 20.0,
-   "opened": "2026-12-11T19:01:26"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-   "side": "Y",
-   "entry_price": 0.79,
-   "importo": 20.0,
-   "opened": "2026-12-11T18:28:04"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will FURIA Win the PGL Major Singapore 2026?",
-   "side": "Y",
-   "entry_price": 0.52,
-   "importo": 20.0,
-   "opened": "2026-12-11T16:47:44"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Anthropic (ANT) 2027 revenue be above $160B?",
-   "side": "Y",
-   "entry_price": 0.3,
-   "importo": 20.0,
-   "opened": "2026-12-11T11:26:18"
   }
  ],
  "ultime_chiuse": [
