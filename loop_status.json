@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T10:37:01",
+ "generated_at": "2026-12-12T11:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 166,
-   "aperti": 15,
+   "aperti": 16,
    "pnl": -63.09,
    "rend_medio_pct": -1.9,
    "t": -0.28,
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 531,
+   "chiusi": 533,
    "aperti": 16,
-   "pnl": 83.99,
-   "rend_medio_pct": 0.79,
-   "t": 0.19,
-   "rend40_pct": 0.58,
-   "t40": 0.03
+   "pnl": 59.45,
+   "rend_medio_pct": 0.42,
+   "t": 0.1,
+   "rend40_pct": -6.62,
+   "t40": -0.36
   },
   {
    "id": "d3de059f5c",
@@ -95,16 +95,177 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 28,
-   "aperti": 22,
-   "pnl": -49.23,
-   "rend_medio_pct": -8.79,
-   "t": -0.61,
-   "rend40_pct": -8.79,
-   "t40": -0.61
+   "chiusi": 29,
+   "aperti": 23,
+   "pnl": -54.14,
+   "rend_medio_pct": -11.87,
+   "t": -0.83,
+   "rend40_pct": -11.87,
+   "t40": -0.83
+  },
+  {
+   "id": "fin_B12",
+   "nome": "Valore teorico crypto, vol. realizzata 24h, scostamento >= 12 pt",
+   "stato": "prova",
+   "importo": 5.0,
+   "origine": "modello",
+   "params": {
+    "th": 0.12,
+    "type": "MODEL",
+    "vol": "B"
+   },
+   "chiusi": 0,
+   "aperti": 0,
+   "pnl": 0,
+   "rend_medio_pct": 0.0,
+   "t": 0.0,
+   "rend40_pct": 0.0,
+   "t40": 0.0
+  },
+  {
+   "id": "fin_B08",
+   "nome": "Valore teorico crypto, vol. realizzata 24h, scostamento >= 8 pt",
+   "stato": "prova",
+   "importo": 5.0,
+   "origine": "modello",
+   "params": {
+    "th": 0.08,
+    "type": "MODEL",
+    "vol": "B"
+   },
+   "chiusi": 0,
+   "aperti": 4,
+   "pnl": 0,
+   "rend_medio_pct": 0.0,
+   "t": 0.0,
+   "rend40_pct": 0.0,
+   "t40": 0.0
+  },
+  {
+   "id": "fin_A12",
+   "nome": "Valore teorico crypto, vol. implicita Deribit, scostamento >= 12 pt",
+   "stato": "prova",
+   "importo": 5.0,
+   "origine": "modello",
+   "params": {
+    "th": 0.12,
+    "type": "MODEL",
+    "vol": "A"
+   },
+   "chiusi": 0,
+   "aperti": 6,
+   "pnl": 0,
+   "rend_medio_pct": 0.0,
+   "t": 0.0,
+   "rend40_pct": 0.0,
+   "t40": 0.0
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
+   "side": "N",
+   "entry_price": 0.53,
+   "importo": 5.0,
+   "opened": "2026-12-12T11:06:12"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will FC Barcelona win on 2026-12-12?",
+   "side": "Y",
+   "entry_price": 0.85,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:49:42"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will FC Barcelona win on 2026-12-12?",
+   "side": "N",
+   "entry_price": 0.16,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:49:42"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Ethereum be above $1,400 on December 13?",
+   "side": "N",
+   "entry_price": 0.05,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:47:07"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 12?",
+   "side": "Y",
+   "entry_price": 0.19,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:47:07"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 12?",
+   "side": "Y",
+   "entry_price": 0.19,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:47:07"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 13?",
+   "side": "N",
+   "entry_price": 0.44,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:47:07"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 13?",
+   "side": "N",
+   "entry_price": 0.44,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:47:07"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 12?",
+   "side": "N",
+   "entry_price": 0.2,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:47:07"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 12?",
+   "side": "N",
+   "entry_price": 0.2,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:47:07"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 12?",
+   "side": "Y",
+   "entry_price": 0.19,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:47:07"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 12?",
+   "side": "Y",
+   "entry_price": 0.19,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:47:07"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 13?",
+   "side": "N",
+   "entry_price": 0.22,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:47:07"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Elon Musk post 115-139 tweets from December 10 to December 12, 2026?",
@@ -314,14 +475,6 @@
    "opened": "2026-12-11T18:28:04"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will G2 Win the PGL Major Singapore 2026?",
-   "side": "Y",
-   "entry_price": 0.109,
-   "importo": 20.0,
-   "opened": "2026-12-11T18:11:06"
-  },
-  {
    "rule_id": "d3de059f5c",
    "market_nome": "Will FURIA Win the PGL Major Singapore 2026?",
    "side": "Y",
@@ -488,57 +641,39 @@
    "entry_price": 0.8,
    "importo": 20.0,
    "opened": "2026-12-09T12:41:21"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "AI bubble burst in 2026?",
-   "side": "Y",
-   "entry_price": 0.5,
-   "importo": 20.0,
-   "opened": "2026-12-09T08:12:37"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Jugoslav Gašić be the next Prime Minister of Serbia?",
-   "side": "Y",
-   "entry_price": 0.789,
-   "importo": 20.0,
-   "opened": "2026-12-09T06:07:56"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Ethereum quantum-resistant signature upgrade activated by December 31, 2027?",
-   "side": "Y",
-   "entry_price": 0.69,
-   "importo": 20.0,
-   "opened": "2026-12-09T02:43:44"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "La Paz: Nicolas Jarry vs Lorenzo Claverie",
-   "side": "N",
-   "entry_price": 0.5,
-   "importo": 20.0,
-   "opened": "2026-12-09T02:43:44"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Israel military action against Syria by December 31, 2026?",
-   "side": "N",
-   "entry_price": 0.58,
-   "importo": 20.0,
-   "opened": "2026-12-09T02:43:43"
-  },
-  {
-   "rule_id": "2a906fe26e",
-   "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
-   "side": "Y",
-   "entry_price": 0.89,
-   "importo": 20.0,
-   "opened": "2026-11-26T05:16:00"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Counter-Strike: Spirit Academy Green vs NAVI Junior - Map 2 Winner",
+   "side": "Y",
+   "entry_price": 0.55,
+   "exit_price": 0.01,
+   "pnl": -4.9091,
+   "closed": "2026-12-12T11:06:11",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Counter-Strike: Spirit Academy Green vs NAVI Junior - Map 2 Winner",
+   "side": "Y",
+   "entry_price": 0.55,
+   "exit_price": 0.01,
+   "pnl": -4.9091,
+   "closed": "2026-12-12T11:06:11",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will G2 Win the PGL Major Singapore 2026?",
+   "side": "Y",
+   "entry_price": 0.109,
+   "exit_price": 0.002,
+   "pnl": -19.633,
+   "closed": "2026-12-12T10:47:33",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Namibia vs Canada",
@@ -908,36 +1043,6 @@
    "pnl": -20.0,
    "closed": "2026-12-11T12:17:30",
    "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Games Total: O/U 2.5",
-   "side": "N",
-   "entry_price": 0.22,
-   "exit_price": 0.999,
-   "pnl": 70.8182,
-   "closed": "2026-12-11T11:43:07",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
-   "side": "Y",
-   "entry_price": 0.16,
-   "exit_price": 0.999,
-   "pnl": 104.875,
-   "closed": "2026-12-11T11:26:17",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
-   "side": "Y",
-   "entry_price": 0.226,
-   "exit_price": 0.223,
-   "pnl": -0.2655,
-   "closed": "2026-12-11T10:34:32",
-   "motivo": "uscita a tempo 24h"
   }
  ]
 }
