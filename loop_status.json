@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:37:01",
+ "generated_at": "2026-12-12T17:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 166,
-   "aperti": 25,
+   "aperti": 26,
    "pnl": -63.09,
    "rend_medio_pct": -1.9,
    "t": -0.28,
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 538,
-   "aperti": 29,
-   "pnl": 57.65,
-   "rend_medio_pct": 0.53,
-   "t": 0.13,
-   "rend40_pct": -15.42,
-   "t40": -1.04
+   "chiusi": 542,
+   "aperti": 26,
+   "pnl": 38.75,
+   "rend_medio_pct": 0.35,
+   "t": 0.09,
+   "rend40_pct": -26.58,
+   "t40": -2.3
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 33,
-   "aperti": 35,
-   "pnl": -54.63,
-   "rend_medio_pct": -10.73,
-   "t": -0.83,
-   "rend40_pct": -10.73,
-   "t40": -0.83
+   "chiusi": 37,
+   "aperti": 31,
+   "pnl": -52.74,
+   "rend_medio_pct": -8.55,
+   "t": -0.7,
+   "rend40_pct": -8.55,
+   "t40": -0.7
   },
   {
    "id": "fin_B12",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 0,
-   "aperti": 0,
+   "aperti": 1,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -133,13 +133,13 @@
     "type": "MODEL",
     "vol": "B"
    },
-   "chiusi": 0,
-   "aperti": 4,
-   "pnl": 0,
-   "rend_medio_pct": 0.0,
-   "t": 0.0,
-   "rend40_pct": 0.0,
-   "t40": 0.0
+   "chiusi": 3,
+   "aperti": 7,
+   "pnl": -15.0,
+   "rend_medio_pct": -100.0,
+   "t": -1732050.81,
+   "rend40_pct": -100.0,
+   "t40": -1732050.81
   },
   {
    "id": "fin_A12",
@@ -152,16 +152,88 @@
     "type": "MODEL",
     "vol": "A"
    },
-   "chiusi": 0,
-   "aperti": 7,
-   "pnl": 0,
-   "rend_medio_pct": 0.0,
-   "t": 0.0,
-   "rend40_pct": 0.0,
-   "t40": 0.0
+   "chiusi": 3,
+   "aperti": 4,
+   "pnl": -15.0,
+   "rend_medio_pct": -100.0,
+   "t": -1732050.81,
+   "rend40_pct": -100.0,
+   "t40": -1732050.81
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 14?",
+   "side": "Y",
+   "entry_price": 0.35,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:00:37"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 14?",
+   "side": "Y",
+   "entry_price": 0.6,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:00:37"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 14?",
+   "side": "Y",
+   "entry_price": 0.6,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:00:37"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be above $1,500 on December 14?",
+   "side": "N",
+   "entry_price": 0.72,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:00:36"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Solana be above $55 on December 14?",
+   "side": "Y",
+   "entry_price": 0.85,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:00:36"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be above $1,400 on December 14?",
+   "side": "Y",
+   "entry_price": 0.86,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:00:36"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of XRP be above $0.80 on December 14?",
+   "side": "N",
+   "entry_price": 0.66,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:00:36"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "AI bubble burst by June 30, 2027?",
+   "side": "Y",
+   "entry_price": 0.78,
+   "importo": 5.0,
+   "opened": "2026-12-12T16:45:24"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "AI bubble burst by June 30, 2027?",
+   "side": "N",
+   "entry_price": 0.23,
+   "importo": 5.0,
+   "opened": "2026-12-12T16:45:24"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Bangladesh Tour of South Africa T20s: South Africa vs Bangladesh",
@@ -193,38 +265,6 @@
    "entry_price": 0.39,
    "importo": 5.0,
    "opened": "2026-12-12T16:28:34"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC - Map 2 Winner",
-   "side": "Y",
-   "entry_price": 0.69,
-   "importo": 5.0,
-   "opened": "2026-12-12T16:11:46"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC - Map 2 Winner",
-   "side": "Y",
-   "entry_price": 0.69,
-   "importo": 5.0,
-   "opened": "2026-12-12T16:11:46"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC (BO3) - CCT Europe Playoffs",
-   "side": "N",
-   "entry_price": 0.7,
-   "importo": 5.0,
-   "opened": "2026-12-12T15:54:42"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC (BO3) - CCT Europe Playoffs",
-   "side": "N",
-   "entry_price": 0.7,
-   "importo": 5.0,
-   "opened": "2026-12-12T15:54:42"
   },
   {
    "rule_id": "d3de059f5c",
@@ -395,22 +435,6 @@
    "opened": "2026-12-12T14:11:13"
   },
   {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Valorant: Leviatán Esports vs All Gamers - Map 2 Winner",
-   "side": "N",
-   "entry_price": 0.63,
-   "importo": 5.0,
-   "opened": "2026-12-12T13:37:25"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Valorant: Leviatán Esports vs All Gamers - Map 2 Winner",
-   "side": "N",
-   "entry_price": 0.63,
-   "importo": 5.0,
-   "opened": "2026-12-12T13:37:25"
-  },
-  {
    "rule_id": "a042d572b3",
    "market_nome": "Will Google have the best AI model at the end of December 2026?",
    "side": "Y",
@@ -500,22 +524,6 @@
   },
   {
    "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be above $48,000 on December 12?",
-   "side": "Y",
-   "entry_price": 0.19,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:47:07"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be above $48,000 on December 12?",
-   "side": "Y",
-   "entry_price": 0.19,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:47:07"
-  },
-  {
-   "rule_id": "fin_B08",
    "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 13?",
    "side": "N",
    "entry_price": 0.44,
@@ -527,38 +535,6 @@
    "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 13?",
    "side": "N",
    "entry_price": 0.44,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:47:07"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 12?",
-   "side": "N",
-   "entry_price": 0.2,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:47:07"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 12?",
-   "side": "N",
-   "entry_price": 0.2,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:47:07"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 12?",
-   "side": "Y",
-   "entry_price": 0.19,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:47:07"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 12?",
-   "side": "Y",
-   "entry_price": 0.19,
    "importo": 5.0,
    "opened": "2026-12-12T10:47:07"
   },
@@ -575,14 +551,6 @@
    "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
    "side": "N",
    "entry_price": 0.71,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:34:14"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 12?",
-   "side": "Y",
-   "entry_price": 0.74,
    "importo": 5.0,
    "opened": "2026-12-12T10:34:14"
   },
@@ -641,9 +609,181 @@
    "entry_price": 0.09,
    "importo": 20.0,
    "opened": "2026-12-12T06:33:33"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Ethereum dip to $1,400 December 7-13?",
+   "side": "N",
+   "entry_price": 0.808,
+   "importo": 20.0,
+   "opened": "2026-12-12T06:33:33"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Russia x Ukraine prisoner exchange by December 15, 2026?",
+   "side": "Y",
+   "entry_price": 0.56,
+   "importo": 20.0,
+   "opened": "2026-12-12T05:58:56"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Anthropic default before 2028?",
+   "side": "Y",
+   "entry_price": 0.09,
+   "importo": 20.0,
+   "opened": "2026-12-12T05:41:41"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Natus Vincere Win the PGL Major Singapore 2026?",
+   "side": "Y",
+   "entry_price": 0.293,
+   "importo": 20.0,
+   "opened": "2026-12-12T03:41:26"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 12?",
+   "side": "N",
+   "entry_price": 0.21,
+   "exit_price": 0.01,
+   "pnl": -19.0476,
+   "closed": "2026-12-12T17:02:41",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 12?",
+   "side": "Y",
+   "entry_price": 0.74,
+   "exit_price": 0.999,
+   "pnl": 1.75,
+   "closed": "2026-12-12T17:02:41",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Valorant: Leviatán Esports vs All Gamers - Map 2 Winner",
+   "side": "N",
+   "entry_price": 0.63,
+   "exit_price": 1.0,
+   "pnl": 2.9365,
+   "closed": "2026-12-12T17:02:41",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Valorant: Leviatán Esports vs All Gamers - Map 2 Winner",
+   "side": "N",
+   "entry_price": 0.63,
+   "exit_price": 1.0,
+   "pnl": 2.9365,
+   "closed": "2026-12-12T17:02:41",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 12?",
+   "side": "Y",
+   "entry_price": 0.19,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-12T17:02:08",
+   "motivo": "risoluzione (candela Binance 47987.65)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 12?",
+   "side": "Y",
+   "entry_price": 0.19,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-12T17:02:07",
+   "motivo": "risoluzione (candela Binance 47987.65)"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 12?",
+   "side": "N",
+   "entry_price": 0.2,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-12T17:02:06",
+   "motivo": "risoluzione (candela Binance 47987.65)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 12?",
+   "side": "N",
+   "entry_price": 0.2,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-12T17:02:05",
+   "motivo": "risoluzione (candela Binance 47987.65)"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 12?",
+   "side": "Y",
+   "entry_price": 0.19,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-12T17:02:04",
+   "motivo": "risoluzione (candela Binance 47987.65)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 12?",
+   "side": "Y",
+   "entry_price": 0.19,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-12T17:02:03",
+   "motivo": "risoluzione (candela Binance 47987.65)"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC (BO3) - CCT Europe Playoffs",
+   "side": "N",
+   "entry_price": 0.7,
+   "exit_price": 0.999,
+   "pnl": 2.1358,
+   "closed": "2026-12-12T16:45:23",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC (BO3) - CCT Europe Playoffs",
+   "side": "N",
+   "entry_price": 0.7,
+   "exit_price": 0.999,
+   "pnl": 2.1358,
+   "closed": "2026-12-12T16:45:23",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC - Map 2 Winner",
+   "side": "Y",
+   "entry_price": 0.69,
+   "exit_price": 0.01,
+   "pnl": -4.9275,
+   "closed": "2026-12-12T16:45:23",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC - Map 2 Winner",
+   "side": "Y",
+   "entry_price": 0.69,
+   "exit_price": 0.01,
+   "pnl": -4.9275,
+   "closed": "2026-12-12T16:45:23",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Dota 2: Team Yandex vs Team Liquid - Game 1 Winner",
@@ -902,146 +1042,6 @@
    "exit_price": 0.995,
    "pnl": 10.6154,
    "closed": "2026-12-12T02:33:52",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "UFC 335: Sergei Pavlovich vs. Alex Pereira (Heavyweight, Main Card)",
-   "side": "N",
-   "entry_price": 0.38,
-   "exit_price": 0.37,
-   "pnl": -0.5263,
-   "closed": "2026-12-12T02:17:03",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $2.90?",
-   "side": "Y",
-   "entry_price": 0.51,
-   "exit_price": 0.46,
-   "pnl": -1.9608,
-   "closed": "2026-12-12T01:43:39",
-   "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "W15 Hamilton: Zayah Baker vs Junhan Zhang",
-   "side": "N",
-   "entry_price": 0.58,
-   "exit_price": 0.999,
-   "pnl": 14.4483,
-   "closed": "2026-12-12T00:01:39",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
-   "side": "N",
-   "entry_price": 0.2,
-   "exit_price": 0.0,
-   "pnl": -20.0,
-   "closed": "2026-12-11T22:54:46",
-   "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Russia x Ukraine ceasefire agreement by January 31, 2027?",
-   "side": "N",
-   "entry_price": 0.18,
-   "exit_price": 0.0,
-   "pnl": -20.0,
-   "closed": "2026-12-11T22:38:18",
-   "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin reach $52,000 December 7-13?",
-   "side": "Y",
-   "entry_price": 0.54,
-   "exit_price": 0.008,
-   "pnl": -19.7037,
-   "closed": "2026-12-11T21:15:27",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Game Handicap: TS (-1.5) vs LGD Gaming (+1.5)",
-   "side": "N",
-   "entry_price": 0.69,
-   "exit_price": 0.999,
-   "pnl": 8.9565,
-   "closed": "2026-12-11T20:25:39",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will GPT Astra 6.3+ be released on December 11, 2026?",
-   "side": "N",
-   "entry_price": 0.254,
-   "exit_price": 0.004,
-   "pnl": -19.685,
-   "closed": "2026-12-11T19:01:26",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
-   "side": "N",
-   "entry_price": 0.39,
-   "exit_price": 0.39,
-   "pnl": 0.0,
-   "closed": "2026-12-11T18:28:03",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
-   "side": "N",
-   "entry_price": 0.73,
-   "exit_price": 0.01,
-   "pnl": -19.726,
-   "closed": "2026-12-11T18:11:06",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Counter-Strike: Infinite vs Hype Tech (BO3) - CCT Europe Playoffs",
-   "side": "Y",
-   "entry_price": 0.66,
-   "exit_price": 0.99,
-   "pnl": 10.0,
-   "closed": "2026-12-11T17:54:25",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Counter-Strike: Infinite vs Hype Tech - Map 2 Winner",
-   "side": "Y",
-   "entry_price": 0.66,
-   "exit_price": 0.99,
-   "pnl": 10.0,
-   "closed": "2026-12-11T17:54:25",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin Up or Down on December 11?",
-   "side": "Y",
-   "entry_price": 0.27,
-   "exit_price": 0.0,
-   "pnl": -20.0,
-   "closed": "2026-12-11T17:21:02",
-   "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 11?",
-   "side": "N",
-   "entry_price": 0.41,
-   "exit_price": 0.01,
-   "pnl": -19.5122,
-   "closed": "2026-12-11T17:04:09",
    "motivo": "prezzo a fine corsa"
   }
  ]
