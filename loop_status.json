@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T03:37:01",
+ "generated_at": "2026-12-12T04:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 164,
+   "chiusi": 165,
    "aperti": 15,
-   "pnl": -23.47,
-   "rend_medio_pct": -0.72,
-   "t": -0.11,
-   "rend40_pct": -2.3,
-   "t40": -0.13
+   "pnl": -43.09,
+   "rend_medio_pct": -1.31,
+   "t": -0.19,
+   "rend40_pct": -4.84,
+   "t40": -0.27
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 523,
+   "chiusi": 525,
    "aperti": 15,
-   "pnl": 95.42,
-   "rend_medio_pct": 0.91,
-   "t": 0.22,
-   "rend40_pct": -6.87,
-   "t40": -0.37
+   "pnl": 99.6,
+   "rend_medio_pct": 0.95,
+   "t": 0.23,
+   "rend40_pct": -1.41,
+   "t40": -0.07
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Natus Vincere Win the PGL Major Singapore 2026?",
+   "side": "Y",
+   "entry_price": 0.293,
+   "importo": 20.0,
+   "opened": "2026-12-12T03:41:26"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Elon Musk post 140-164 tweets from December 10 to December 12, 2026?",
+   "side": "Y",
+   "entry_price": 0.167,
+   "importo": 20.0,
+   "opened": "2026-12-12T03:41:26"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Russia x Ukraine major prisoner exchange by December 15, 2026?",
+   "side": "N",
+   "entry_price": 0.46,
+   "importo": 20.0,
+   "opened": "2026-12-12T03:41:26"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Elon Musk post 115-139 tweets from December 10 to December 12, 2026?",
@@ -211,22 +235,6 @@
   },
   {
    "rule_id": "84fb9952fb",
-   "market_nome": "Spurs vs. Celtics",
-   "side": "Y",
-   "entry_price": 0.54,
-   "importo": 20.0,
-   "opened": "2026-12-11T16:30:58"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Spurs vs. Celtics",
-   "side": "N",
-   "entry_price": 0.47,
-   "importo": 20.0,
-   "opened": "2026-12-11T15:40:36"
-  },
-  {
-   "rule_id": "84fb9952fb",
    "market_nome": "Will Anthropic (ANT) 2027 revenue be above $160B?",
    "side": "Y",
    "entry_price": 0.3,
@@ -296,14 +304,6 @@
    "entry_price": 0.63,
    "importo": 20.0,
    "opened": "2026-12-11T04:41:53"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the price of Bitcoin be above $46,000 on December 12?",
-   "side": "N",
-   "entry_price": 0.36,
-   "importo": 20.0,
-   "opened": "2026-12-11T03:31:47"
   },
   {
    "rule_id": "84fb9952fb",
@@ -475,6 +475,36 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Spurs vs. Celtics",
+   "side": "N",
+   "entry_price": 0.47,
+   "exit_price": 0.999,
+   "pnl": 22.5106,
+   "closed": "2026-12-12T03:41:25",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Spurs vs. Celtics",
+   "side": "Y",
+   "entry_price": 0.54,
+   "exit_price": 0.01,
+   "pnl": -19.6296,
+   "closed": "2026-12-12T03:41:25",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 12?",
+   "side": "N",
+   "entry_price": 0.36,
+   "exit_price": 0.03,
+   "pnl": -18.3333,
+   "closed": "2026-12-12T03:41:24",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
@@ -844,36 +874,6 @@
    "pnl": -0.625,
    "closed": "2026-12-11T05:51:35",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Nuggets vs. Warriors",
-   "side": "Y",
-   "entry_price": 0.51,
-   "exit_price": 0.01,
-   "pnl": -19.6078,
-   "closed": "2026-12-11T05:33:59",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Nuggets vs. Warriors",
-   "side": "Y",
-   "entry_price": 0.55,
-   "exit_price": 0.01,
-   "pnl": -19.6364,
-   "closed": "2026-12-11T05:33:59",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
-   "side": "Y",
-   "entry_price": 0.18,
-   "exit_price": 0.15,
-   "pnl": -3.3333,
-   "closed": "2026-12-11T05:33:58",
-   "motivo": "uscita a tempo 72h"
   }
  ]
 }
