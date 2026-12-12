@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:07:01",
+ "generated_at": "2026-12-12T17:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 0,
-   "aperti": 1,
+   "aperti": 3,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 3,
-   "aperti": 7,
+   "aperti": 15,
    "pnl": -15.0,
    "rend_medio_pct": -100.0,
    "t": -1732050.81,
@@ -153,7 +153,7 @@
     "vol": "A"
    },
    "chiusi": 3,
-   "aperti": 4,
+   "aperti": 6,
    "pnl": -15.0,
    "rend_medio_pct": -100.0,
    "t": -1732050.81,
@@ -162,6 +162,102 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 13?",
+   "side": "Y",
+   "entry_price": 0.13,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:34:12"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be between $1,300 and $1,400 on December 14?",
+   "side": "N",
+   "entry_price": 0.88,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:30:13"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Solana be above $60 on December 14?",
+   "side": "N",
+   "entry_price": 0.8,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:26:12"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of XRP be between $0.80 and $0.90 on December 14?",
+   "side": "N",
+   "entry_price": 0.7,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:18:12"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Ethereum be above $1,500 on December 14?",
+   "side": "N",
+   "entry_price": 0.73,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:16:13"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 14?",
+   "side": "Y",
+   "entry_price": 0.84,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:16:13"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Ethereum be above $1,500 on December 13?",
+   "side": "Y",
+   "entry_price": 0.13,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:14:11"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 14?",
+   "side": "N",
+   "entry_price": 0.77,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:12:12"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Solana be between $60 and $70 on December 14?",
+   "side": "N",
+   "entry_price": 0.79,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:12:12"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Ethereum be above $1,400 on December 14?",
+   "side": "Y",
+   "entry_price": 0.84,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:12:11"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Solana be between $50 and $60 on December 14?",
+   "side": "Y",
+   "entry_price": 0.79,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:08:14"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 14?",
+   "side": "Y",
+   "entry_price": 0.68,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:08:13"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 14?",
@@ -545,102 +641,6 @@
    "entry_price": 0.22,
    "importo": 5.0,
    "opened": "2026-12-12T10:47:07"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
-   "side": "N",
-   "entry_price": 0.71,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:34:14"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
-   "side": "Y",
-   "entry_price": 0.59,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:34:14"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
-   "side": "N",
-   "entry_price": 0.45,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:34:13"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Ethereum reach $1,500 December 7-13?",
-   "side": "N",
-   "entry_price": 0.6,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:34:13"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Ethereum reach $1,500 December 7-13?",
-   "side": "Y",
-   "entry_price": 0.41,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:34:13"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
-   "side": "N",
-   "entry_price": 0.72,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:34:13"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Warriors vs. Cavaliers",
-   "side": "N",
-   "entry_price": 0.57,
-   "importo": 20.0,
-   "opened": "2026-12-12T09:40:58"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Anthropic default before 2028?",
-   "side": "Y",
-   "entry_price": 0.09,
-   "importo": 20.0,
-   "opened": "2026-12-12T06:33:33"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Ethereum dip to $1,400 December 7-13?",
-   "side": "N",
-   "entry_price": 0.808,
-   "importo": 20.0,
-   "opened": "2026-12-12T06:33:33"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Russia x Ukraine prisoner exchange by December 15, 2026?",
-   "side": "Y",
-   "entry_price": 0.56,
-   "importo": 20.0,
-   "opened": "2026-12-12T05:58:56"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Anthropic default before 2028?",
-   "side": "Y",
-   "entry_price": 0.09,
-   "importo": 20.0,
-   "opened": "2026-12-12T05:41:41"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Natus Vincere Win the PGL Major Singapore 2026?",
-   "side": "Y",
-   "entry_price": 0.293,
-   "importo": 20.0,
-   "opened": "2026-12-12T03:41:26"
   }
  ],
  "ultime_chiuse": [
