@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T13:07:01",
+ "generated_at": "2026-12-12T13:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 534,
-   "aperti": 17,
+   "aperti": 18,
    "pnl": 61.02,
    "rend_medio_pct": 0.48,
    "t": 0.12,
@@ -162,6 +162,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Google have the best AI model at the end of December 2026?",
+   "side": "Y",
+   "entry_price": 0.86,
+   "importo": 5.0,
+   "opened": "2026-12-12T13:20:43"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "KK Crvena Zvezda vs. Borac",
@@ -633,14 +641,6 @@
    "entry_price": 0.62,
    "importo": 20.0,
    "opened": "2026-12-09T21:37:25"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin reach $57,500 in December?",
-   "side": "Y",
-   "entry_price": 0.42,
-   "importo": 20.0,
-   "opened": "2026-12-09T18:15:24"
   }
  ],
  "ultime_chiuse": [
