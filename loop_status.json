@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:07:01",
+ "generated_at": "2026-12-12T16:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 537,
-   "aperti": 27,
-   "pnl": 49.84,
-   "rend_medio_pct": 0.24,
-   "t": 0.06,
-   "rend40_pct": -14.02,
-   "t40": -0.91
+   "chiusi": 538,
+   "aperti": 29,
+   "pnl": 57.65,
+   "rend_medio_pct": 0.53,
+   "t": 0.13,
+   "rend40_pct": -15.42,
+   "t40": -1.04
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 32,
-   "aperti": 33,
-   "pnl": -49.71,
-   "rend_medio_pct": -7.99,
-   "t": -0.61,
-   "rend40_pct": -7.99,
-   "t40": -0.61
+   "chiusi": 33,
+   "aperti": 35,
+   "pnl": -54.63,
+   "rend_medio_pct": -10.73,
+   "t": -0.83,
+   "rend40_pct": -10.73,
+   "t40": -0.83
   },
   {
    "id": "fin_B12",
@@ -164,6 +164,54 @@
  "aperte": [
   {
    "rule_id": "d3de059f5c",
+   "market_nome": "Bangladesh Tour of South Africa T20s: South Africa vs Bangladesh",
+   "side": "N",
+   "entry_price": 0.47,
+   "importo": 5.0,
+   "opened": "2026-12-12T16:28:34"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bangladesh Tour of South Africa T20s: South Africa vs Bangladesh",
+   "side": "Y",
+   "entry_price": 0.54,
+   "importo": 5.0,
+   "opened": "2026-12-12T16:28:34"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Game Handicap: TY (-1.5) vs Team Liquid (+1.5)",
+   "side": "Y",
+   "entry_price": 0.62,
+   "importo": 5.0,
+   "opened": "2026-12-12T16:28:34"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Game Handicap: TY (-1.5) vs Team Liquid (+1.5)",
+   "side": "N",
+   "entry_price": 0.39,
+   "importo": 5.0,
+   "opened": "2026-12-12T16:28:34"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC - Map 2 Winner",
+   "side": "Y",
+   "entry_price": 0.69,
+   "importo": 5.0,
+   "opened": "2026-12-12T16:11:46"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC - Map 2 Winner",
+   "side": "Y",
+   "entry_price": 0.69,
+   "importo": 5.0,
+   "opened": "2026-12-12T16:11:46"
+  },
+  {
+   "rule_id": "d3de059f5c",
    "market_nome": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC (BO3) - CCT Europe Playoffs",
    "side": "N",
    "entry_price": 0.7,
@@ -185,22 +233,6 @@
    "entry_price": 0.78,
    "importo": 5.0,
    "opened": "2026-12-12T15:54:42"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Dota 2: Team Yandex vs Team Liquid - Game 1 Winner",
-   "side": "N",
-   "entry_price": 0.62,
-   "importo": 5.0,
-   "opened": "2026-12-12T15:37:14"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Dota 2: Team Yandex vs Team Liquid - Game 1 Winner",
-   "side": "Y",
-   "entry_price": 0.39,
-   "importo": 5.0,
-   "opened": "2026-12-12T15:37:14"
   },
   {
    "rule_id": "d3de059f5c",
@@ -609,41 +641,29 @@
    "entry_price": 0.09,
    "importo": 20.0,
    "opened": "2026-12-12T06:33:33"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Ethereum dip to $1,400 December 7-13?",
-   "side": "N",
-   "entry_price": 0.808,
-   "importo": 20.0,
-   "opened": "2026-12-12T06:33:33"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 12?",
-   "side": "N",
-   "entry_price": 0.21,
-   "importo": 20.0,
-   "opened": "2026-12-12T05:58:56"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Russia x Ukraine prisoner exchange by December 15, 2026?",
-   "side": "Y",
-   "entry_price": 0.56,
-   "importo": 20.0,
-   "opened": "2026-12-12T05:58:56"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Anthropic default before 2028?",
-   "side": "Y",
-   "entry_price": 0.09,
-   "importo": 20.0,
-   "opened": "2026-12-12T05:41:41"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Dota 2: Team Yandex vs Team Liquid - Game 1 Winner",
+   "side": "N",
+   "entry_price": 0.62,
+   "exit_price": 0.01,
+   "pnl": -4.9194,
+   "closed": "2026-12-12T16:28:34",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Dota 2: Team Yandex vs Team Liquid - Game 1 Winner",
+   "side": "Y",
+   "entry_price": 0.39,
+   "exit_price": 0.999,
+   "pnl": 7.8077,
+   "closed": "2026-12-12T16:28:34",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC - Map 1 Winner",
@@ -1022,26 +1042,6 @@
    "exit_price": 0.01,
    "pnl": -19.5122,
    "closed": "2026-12-11T17:04:09",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the price of Bitcoin be above $46,000 on December 11?",
-   "side": "N",
-   "entry_price": 0.53,
-   "exit_price": 0.011,
-   "pnl": -19.5849,
-   "closed": "2026-12-11T16:47:44",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the price of Ethereum be above $1,500 on December 11?",
-   "side": "Y",
-   "entry_price": 0.2,
-   "exit_price": 0.01,
-   "pnl": -19.0,
-   "closed": "2026-12-11T16:47:43",
    "motivo": "prezzo a fine corsa"
   }
  ]
