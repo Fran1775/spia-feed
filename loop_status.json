@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T14:07:01",
+ "generated_at": "2026-12-12T14:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 166,
-   "aperti": 19,
+   "aperti": 22,
    "pnl": -63.09,
    "rend_medio_pct": -1.9,
    "t": -0.28,
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 534,
-   "aperti": 19,
+   "aperti": 24,
    "pnl": 61.02,
    "rend_medio_pct": 0.48,
    "t": 0.12,
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 30,
-   "aperti": 26,
+   "aperti": 28,
    "pnl": -52.56,
    "rend_medio_pct": -10.43,
    "t": -0.75,
@@ -162,6 +162,86 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Perplexity default before 2028?",
+   "side": "Y",
+   "entry_price": 0.14,
+   "importo": 5.0,
+   "opened": "2026-12-12T14:28:32"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Perplexity default before 2028?",
+   "side": "N",
+   "entry_price": 0.87,
+   "importo": 5.0,
+   "opened": "2026-12-12T14:28:32"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Poolside default before 2028?",
+   "side": "Y",
+   "entry_price": 0.16,
+   "importo": 5.0,
+   "opened": "2026-12-12T14:28:32"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Poolside default before 2028?",
+   "side": "N",
+   "entry_price": 0.85,
+   "importo": 5.0,
+   "opened": "2026-12-12T14:28:32"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Partizan vs. Spartak Subotica",
+   "side": "N",
+   "entry_price": 0.49,
+   "importo": 5.0,
+   "opened": "2026-12-12T14:11:14"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Partizan vs. Spartak Subotica",
+   "side": "Y",
+   "entry_price": 0.52,
+   "importo": 5.0,
+   "opened": "2026-12-12T14:11:14"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 13?",
+   "side": "Y",
+   "entry_price": 0.48,
+   "importo": 5.0,
+   "opened": "2026-12-12T14:11:13"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 13?",
+   "side": "Y",
+   "entry_price": 0.48,
+   "importo": 5.0,
+   "opened": "2026-12-12T14:11:13"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will AFC Bournemouth win on 2026-12-13?",
+   "side": "Y",
+   "entry_price": 0.18,
+   "importo": 5.0,
+   "opened": "2026-12-12T14:11:13"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will AFC Bournemouth win on 2026-12-13?",
+   "side": "Y",
+   "entry_price": 0.18,
+   "importo": 5.0,
+   "opened": "2026-12-12T14:11:13"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Valorant: Leviatán Esports vs All Gamers - Map 2 Winner",
@@ -561,86 +641,6 @@
    "entry_price": 0.3,
    "importo": 20.0,
    "opened": "2026-12-11T11:26:18"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Dejan Šoškić be the next Prime Minister of Serbia?",
-   "side": "Y",
-   "entry_price": 0.417,
-   "importo": 20.0,
-   "opened": "2026-12-11T05:51:37"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Spread: Lions (-9.5)",
-   "side": "Y",
-   "entry_price": 0.53,
-   "importo": 20.0,
-   "opened": "2026-12-11T05:34:01"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Anthropic (ANT) 2027 revenue be above $100B?",
-   "side": "Y",
-   "entry_price": 0.85,
-   "importo": 20.0,
-   "opened": "2026-12-11T05:34:01"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "UFC 335: Sergei Pavlovich vs. Alex Pereira (Heavyweight, Main Card)",
-   "side": "Y",
-   "entry_price": 0.63,
-   "importo": 20.0,
-   "opened": "2026-12-11T04:41:53"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-   "side": "Y",
-   "entry_price": 0.32,
-   "importo": 20.0,
-   "opened": "2026-12-11T02:03:54"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Anthropic (ANT) 2027 revenue be above $160B?",
-   "side": "N",
-   "entry_price": 0.71,
-   "importo": 20.0,
-   "opened": "2026-12-10T20:25:32"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-   "side": "Y",
-   "entry_price": 0.78,
-   "importo": 20.0,
-   "opened": "2026-12-10T11:08:40"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-   "side": "Y",
-   "entry_price": 0.67,
-   "importo": 20.0,
-   "opened": "2026-12-10T04:31:28"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Israel x Iran ceasefire continues through December 31?",
-   "side": "Y",
-   "entry_price": 0.89,
-   "importo": 20.0,
-   "opened": "2026-12-09T21:54:02"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H100 rental price in January 2027 be above $3.20?",
-   "side": "Y",
-   "entry_price": 0.25,
-   "importo": 20.0,
-   "opened": "2026-12-09T21:54:02"
   }
  ],
  "ultime_chiuse": [
