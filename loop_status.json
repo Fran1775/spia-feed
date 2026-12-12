@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T22:07:01",
+ "generated_at": "2026-12-12T22:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 167,
-   "aperti": 29,
+   "aperti": 30,
    "pnl": -62.24,
    "rend_medio_pct": -1.79,
    "t": -0.27,
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 548,
-   "aperti": 32,
+   "aperti": 34,
    "pnl": 22.4,
    "rend_medio_pct": 0.28,
    "t": 0.07,
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 44,
-   "aperti": 34,
+   "aperti": 35,
    "pnl": -52.73,
    "rend_medio_pct": -10.24,
    "t": -0.93,
@@ -162,6 +162,38 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "UFC 335: John Yannis vs. Malcolm Wellmaker (Featherweight, Early Prelims)",
+   "side": "Y",
+   "entry_price": 0.41,
+   "importo": 5.0,
+   "opened": "2026-12-12T22:23:53"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "UFC 335: John Yannis vs. Malcolm Wellmaker (Featherweight, Early Prelims)",
+   "side": "Y",
+   "entry_price": 0.41,
+   "importo": 5.0,
+   "opened": "2026-12-12T22:23:53"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 12, 5:00PM-6:00PM ET",
+   "side": "Y",
+   "entry_price": 0.74,
+   "importo": 5.0,
+   "opened": "2026-12-12T22:23:53"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin Up or Down - December 12, 5:00PM-6:00PM ET",
+   "side": "N",
+   "entry_price": 0.27,
+   "importo": 5.0,
+   "opened": "2026-12-12T22:23:53"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "UFC 335: Roque Conceição vs. Nilson Rojas (Flyweight, Early Prelims)",
@@ -609,38 +641,6 @@
    "entry_price": 0.55,
    "importo": 5.0,
    "opened": "2026-12-12T15:37:14"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 13?",
-   "side": "N",
-   "entry_price": 0.49,
-   "importo": 5.0,
-   "opened": "2026-12-12T15:22:14"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Russia x Ukraine major prisoner exchange by December 15, 2026?",
-   "side": "Y",
-   "entry_price": 0.38,
-   "importo": 5.0,
-   "opened": "2026-12-12T15:19:59"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "UFC 335: Angela Hill vs. Shanelle Dyer (Women's Strawweight, Early Prelims)",
-   "side": "Y",
-   "entry_price": 0.28,
-   "importo": 5.0,
-   "opened": "2026-12-12T15:19:59"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "UFC 335: Angela Hill vs. Shanelle Dyer (Women's Strawweight, Early Prelims)",
-   "side": "N",
-   "entry_price": 0.73,
-   "importo": 5.0,
-   "opened": "2026-12-12T15:19:59"
   }
  ],
  "ultime_chiuse": [
