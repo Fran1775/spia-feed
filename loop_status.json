@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T19:07:01",
+ "generated_at": "2026-12-12T19:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 40,
-   "aperti": 34,
+   "aperti": 35,
    "pnl": -59.6,
    "rend_medio_pct": -11.34,
    "t": -0.96,
@@ -162,6 +162,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Map Handicap: APG (-1.5) vs ex-RUSTEC (+1.5)",
+   "side": "N",
+   "entry_price": 0.75,
+   "importo": 5.0,
+   "opened": "2026-12-12T19:08:13"
+  },
   {
    "rule_id": "fin_B12",
    "market_nome": "Will the price of XRP be above $0.80 on December 14?",
@@ -628,14 +636,6 @@
   },
   {
    "rule_id": "d3de059f5c",
-   "market_nome": "KK Crvena Zvezda vs. Borac",
-   "side": "N",
-   "entry_price": 0.46,
-   "importo": 5.0,
-   "opened": "2026-12-12T13:04:09"
-  },
-  {
-   "rule_id": "a042d572b3",
    "market_nome": "KK Crvena Zvezda vs. Borac",
    "side": "N",
    "entry_price": 0.46,
