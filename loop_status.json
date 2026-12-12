@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T23:07:01",
+ "generated_at": "2026-12-12T23:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 168,
-   "aperti": 29,
-   "pnl": -59.79,
-   "rend_medio_pct": -1.48,
-   "t": -0.22,
-   "rend40_pct": -4.01,
-   "t40": -0.22
+   "chiusi": 169,
+   "aperti": 28,
+   "pnl": -46.95,
+   "rend_medio_pct": 0.04,
+   "t": 0.01,
+   "rend40_pct": 4.21,
+   "t40": 0.22
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 550,
-   "aperti": 33,
-   "pnl": 12.78,
-   "rend_medio_pct": -0.07,
-   "t": -0.02,
-   "rend40_pct": -17.6,
-   "t40": -1.31
+   "chiusi": 551,
+   "aperti": 32,
+   "pnl": 7.85,
+   "rend_medio_pct": -0.25,
+   "t": -0.06,
+   "rend40_pct": -21.32,
+   "t40": -1.58
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 45,
-   "aperti": 35,
-   "pnl": -51.49,
-   "rend_medio_pct": -9.46,
-   "t": -0.87,
-   "rend40_pct": -9.38,
-   "t40": -0.82
+   "chiusi": 46,
+   "aperti": 34,
+   "pnl": -71.15,
+   "rend_medio_pct": -11.39,
+   "t": -1.06,
+   "rend40_pct": -13.16,
+   "t40": -1.14
   },
   {
    "id": "fin_B12",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 0,
-   "aperti": 9,
+   "aperti": 10,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -162,6 +162,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Ethereum be between $1,300 and $1,400 on December 14?",
+   "side": "N",
+   "entry_price": 0.84,
+   "importo": 5.0,
+   "opened": "2026-12-12T23:18:12"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Knicks vs. Heat: O/U 220.5",
@@ -633,17 +641,39 @@
    "entry_price": 0.55,
    "importo": 5.0,
    "opened": "2026-12-12T15:37:14"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 13?",
-   "side": "N",
-   "entry_price": 0.49,
-   "importo": 5.0,
-   "opened": "2026-12-12T15:22:14"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "UFC 335: Angela Hill vs. Shanelle Dyer (Women's Strawweight, Early Prelims)",
+   "side": "Y",
+   "entry_price": 0.28,
+   "exit_price": 0.999,
+   "pnl": 12.8392,
+   "closed": "2026-12-12T23:18:22",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "UFC 335: Angela Hill vs. Shanelle Dyer (Women's Strawweight, Early Prelims)",
+   "side": "N",
+   "entry_price": 0.73,
+   "exit_price": 0.01,
+   "pnl": -4.9315,
+   "closed": "2026-12-12T23:18:22",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Israel military action against Syria by December 31, 2026?",
+   "side": "N",
+   "entry_price": 0.58,
+   "exit_price": 0.01,
+   "pnl": -19.6552,
+   "closed": "2026-12-12T23:18:19",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "La Paz: Lucas Da Silva vs Luciano Emanuel Ambrogi",
@@ -1012,36 +1042,6 @@
    "exit_price": 0.991,
    "pnl": 13.0333,
    "closed": "2026-12-12T15:37:13",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Elon Musk post 140-164 tweets from December 10 to December 12, 2026?",
-   "side": "Y",
-   "entry_price": 0.167,
-   "exit_price": 0.005,
-   "pnl": -19.4012,
-   "closed": "2026-12-12T15:37:13",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Elon Musk post 115-139 tweets from December 10 to December 12, 2026?",
-   "side": "Y",
-   "entry_price": 0.8,
-   "exit_price": 0.991,
-   "pnl": 1.1937,
-   "closed": "2026-12-12T15:37:13",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Counter-Strike: Nuclear TigeRES vs Acend (BO3) - CCT Europe Playoffs",
-   "side": "Y",
-   "entry_price": 0.76,
-   "exit_price": 0.999,
-   "pnl": 1.5723,
-   "closed": "2026-12-12T12:30:41",
    "motivo": "prezzo a fine corsa"
   }
  ]
