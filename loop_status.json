@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T23:37:01",
+ "generated_at": "2026-12-12T00:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 518,
+   "chiusi": 519,
    "aperti": 15,
-   "pnl": 82.29,
-   "rend_medio_pct": 0.79,
-   "t": 0.19,
-   "rend40_pct": -5.91,
-   "t40": -0.31
+   "pnl": 96.74,
+   "rend_medio_pct": 0.93,
+   "t": 0.22,
+   "rend40_pct": -2.81,
+   "t40": -0.15
   },
   {
    "id": "d3de059f5c",
@@ -107,19 +107,19 @@
  "aperte": [
   {
    "rule_id": "a042d572b3",
+   "market_nome": "Iran full airspace closure by December 15, 2026?",
+   "side": "N",
+   "entry_price": 0.33,
+   "importo": 20.0,
+   "opened": "2026-12-12T00:01:39"
+  },
+  {
+   "rule_id": "a042d572b3",
    "market_nome": "No change in Bank of England’s interest rates after December 2026 meeting?",
    "side": "N",
    "entry_price": 0.866,
    "importo": 20.0,
    "opened": "2026-12-11T22:54:47"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "W15 Hamilton: Zayah Baker vs Junhan Zhang",
-   "side": "N",
-   "entry_price": 0.58,
-   "importo": 20.0,
-   "opened": "2026-12-11T22:38:18"
   },
   {
    "rule_id": "d3de059f5c",
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "W15 Hamilton: Zayah Baker vs Junhan Zhang",
+   "side": "N",
+   "entry_price": 0.58,
+   "exit_price": 0.999,
+   "pnl": 14.4483,
+   "closed": "2026-12-12T00:01:39",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
@@ -862,16 +872,6 @@
    "entry_price": 0.64,
    "exit_price": 0.999,
    "pnl": 11.2188,
-   "closed": "2026-12-11T02:38:59",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Knicks vs. Hornets",
-   "side": "N",
-   "entry_price": 0.37,
-   "exit_price": 0.01,
-   "pnl": -19.4595,
    "closed": "2026-12-11T02:38:59",
    "motivo": "prezzo a fine corsa"
   }
