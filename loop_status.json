@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T22:37:01",
+ "generated_at": "2026-12-12T23:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 167,
-   "aperti": 30,
-   "pnl": -62.24,
-   "rend_medio_pct": -1.79,
-   "t": -0.27,
-   "rend40_pct": -5.34,
-   "t40": -0.3
+   "chiusi": 168,
+   "aperti": 29,
+   "pnl": -59.79,
+   "rend_medio_pct": -1.48,
+   "t": -0.22,
+   "rend40_pct": -4.01,
+   "t40": -0.22
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 548,
-   "aperti": 34,
-   "pnl": 22.4,
-   "rend_medio_pct": 0.28,
-   "t": 0.07,
-   "rend40_pct": -17.74,
-   "t40": -1.32
+   "chiusi": 550,
+   "aperti": 33,
+   "pnl": 12.78,
+   "rend_medio_pct": -0.07,
+   "t": -0.02,
+   "rend40_pct": -17.6,
+   "t40": -1.31
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 44,
+   "chiusi": 45,
    "aperti": 35,
-   "pnl": -52.73,
-   "rend_medio_pct": -10.24,
-   "t": -0.93,
-   "rend40_pct": -12.5,
-   "t40": -1.07
+   "pnl": -51.49,
+   "rend_medio_pct": -9.46,
+   "t": -0.87,
+   "rend40_pct": -9.38,
+   "t40": -0.82
   },
   {
    "id": "fin_B12",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 0,
-   "aperti": 8,
+   "aperti": 9,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -163,6 +163,30 @@
  ],
  "aperte": [
   {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Knicks vs. Heat: O/U 220.5",
+   "side": "N",
+   "entry_price": 0.48,
+   "importo": 5.0,
+   "opened": "2026-12-12T22:41:51"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Knicks vs. Heat: O/U 220.5",
+   "side": "N",
+   "entry_price": 0.48,
+   "importo": 5.0,
+   "opened": "2026-12-12T22:41:51"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Solana be between $50 and $60 on December 14?",
+   "side": "Y",
+   "entry_price": 0.81,
+   "importo": 5.0,
+   "opened": "2026-12-12T22:38:12"
+  },
+  {
    "rule_id": "84fb9952fb",
    "market_nome": "UFC 335: John Yannis vs. Malcolm Wellmaker (Featherweight, Early Prelims)",
    "side": "Y",
@@ -193,22 +217,6 @@
    "entry_price": 0.27,
    "importo": 5.0,
    "opened": "2026-12-12T22:23:53"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "UFC 335: Roque Conceição vs. Nilson Rojas (Flyweight, Early Prelims)",
-   "side": "Y",
-   "entry_price": 0.67,
-   "importo": 5.0,
-   "opened": "2026-12-12T22:06:07"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "UFC 335: Roque Conceição vs. Nilson Rojas (Flyweight, Early Prelims)",
-   "side": "N",
-   "entry_price": 0.34,
-   "importo": 5.0,
-   "opened": "2026-12-12T22:06:07"
   },
   {
    "rule_id": "fin_B08",
@@ -249,22 +257,6 @@
    "entry_price": 0.76,
    "importo": 5.0,
    "opened": "2026-12-12T21:34:11"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "La Paz: Lucas Da Silva vs Luciano Emanuel Ambrogi",
-   "side": "Y",
-   "entry_price": 0.8,
-   "importo": 5.0,
-   "opened": "2026-12-12T21:30:16"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "La Paz: Lucas Da Silva vs Luciano Emanuel Ambrogi",
-   "side": "N",
-   "entry_price": 0.21,
-   "importo": 5.0,
-   "opened": "2026-12-12T21:30:16"
   },
   {
    "rule_id": "84fb9952fb",
@@ -641,9 +633,57 @@
    "entry_price": 0.55,
    "importo": 5.0,
    "opened": "2026-12-12T15:37:14"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 13?",
+   "side": "N",
+   "entry_price": 0.49,
+   "importo": 5.0,
+   "opened": "2026-12-12T15:22:14"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "La Paz: Lucas Da Silva vs Luciano Emanuel Ambrogi",
+   "side": "Y",
+   "entry_price": 0.8,
+   "exit_price": 0.999,
+   "pnl": 1.2438,
+   "closed": "2026-12-12T22:41:50",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "La Paz: Lucas Da Silva vs Luciano Emanuel Ambrogi",
+   "side": "N",
+   "entry_price": 0.21,
+   "exit_price": 0.01,
+   "pnl": -4.7619,
+   "closed": "2026-12-12T22:41:50",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "UFC 335: Roque Conceição vs. Nilson Rojas (Flyweight, Early Prelims)",
+   "side": "Y",
+   "entry_price": 0.67,
+   "exit_price": 0.999,
+   "pnl": 2.4552,
+   "closed": "2026-12-12T22:41:50",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "UFC 335: Roque Conceição vs. Nilson Rojas (Flyweight, Early Prelims)",
+   "side": "N",
+   "entry_price": 0.34,
+   "exit_price": 0.01,
+   "pnl": -4.8529,
+   "closed": "2026-12-12T22:41:50",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "La Paz: Mateus Cardoso Alves vs Luis Carlos Alvarez",
@@ -1002,46 +1042,6 @@
    "exit_price": 0.999,
    "pnl": 1.5723,
    "closed": "2026-12-12T12:30:41",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Counter-Strike: Nuclear TigeRES vs Acend (BO3) - CCT Europe Playoffs",
-   "side": "Y",
-   "entry_price": 0.76,
-   "exit_price": 0.999,
-   "pnl": 1.5723,
-   "closed": "2026-12-12T12:30:41",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Counter-Strike: Spirit Academy Green vs NAVI Junior - Map 2 Winner",
-   "side": "Y",
-   "entry_price": 0.55,
-   "exit_price": 0.01,
-   "pnl": -4.9091,
-   "closed": "2026-12-12T11:06:11",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Counter-Strike: Spirit Academy Green vs NAVI Junior - Map 2 Winner",
-   "side": "Y",
-   "entry_price": 0.55,
-   "exit_price": 0.01,
-   "pnl": -4.9091,
-   "closed": "2026-12-12T11:06:11",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will G2 Win the PGL Major Singapore 2026?",
-   "side": "Y",
-   "entry_price": 0.109,
-   "exit_price": 0.002,
-   "pnl": -19.633,
-   "closed": "2026-12-12T10:47:33",
    "motivo": "prezzo a fine corsa"
   }
  ]
