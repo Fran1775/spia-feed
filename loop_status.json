@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T10:07:01",
+ "generated_at": "2026-12-12T10:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -47,7 +47,7 @@
    "id": "84fb9952fb",
    "nome": "Liquidita' raddoppiata, compra YES",
    "stato": "prova",
-   "importo": 20.0,
+   "importo": 5.0,
    "origine": "iniziale",
    "params": {
     "dir": "YES",
@@ -68,14 +68,14 @@
    "id": "a042d572b3",
    "nome": "Controllo casuale",
    "stato": "prova",
-   "importo": 20.0,
+   "importo": 5.0,
    "origine": "iniziale",
    "params": {
     "dir": "RANDOM",
     "exit_h": 24
    },
    "chiusi": 531,
-   "aperti": 15,
+   "aperti": 16,
    "pnl": 83.99,
    "rend_medio_pct": 0.79,
    "t": 0.19,
@@ -86,7 +86,7 @@
    "id": "d3de059f5c",
    "nome": "p0.20-0.80 mom>=20 FOLLOW ris",
    "stato": "prova",
-   "importo": 20.0,
+   "importo": 5.0,
    "origine": "backtest",
    "params": {
     "dir": "FOLLOW",
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 28,
-   "aperti": 15,
+   "aperti": 22,
    "pnl": -49.23,
    "rend_medio_pct": -8.79,
    "t": -0.61,
@@ -105,6 +105,70 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Elon Musk post 115-139 tweets from December 10 to December 12, 2026?",
+   "side": "Y",
+   "entry_price": 0.8,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:34:14"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
+   "side": "N",
+   "entry_price": 0.71,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:34:14"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 12?",
+   "side": "Y",
+   "entry_price": 0.74,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:34:14"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
+   "side": "Y",
+   "entry_price": 0.59,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:34:14"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+   "side": "N",
+   "entry_price": 0.45,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:34:13"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Ethereum reach $1,500 December 7-13?",
+   "side": "N",
+   "entry_price": 0.6,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:34:13"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Ethereum reach $1,500 December 7-13?",
+   "side": "Y",
+   "entry_price": 0.41,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:34:13"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+   "side": "N",
+   "entry_price": 0.72,
+   "importo": 5.0,
+   "opened": "2026-12-12T10:34:13"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Warriors vs. Cavaliers",
