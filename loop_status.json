@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T13:37:01",
+ "generated_at": "2026-12-12T14:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 534,
-   "aperti": 18,
+   "aperti": 19,
    "pnl": 61.02,
    "rend_medio_pct": 0.48,
    "t": 0.12,
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 30,
-   "aperti": 25,
+   "aperti": 26,
    "pnl": -52.56,
    "rend_medio_pct": -10.43,
    "t": -0.75,
@@ -162,6 +162,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Valorant: Leviatán Esports vs All Gamers - Map 2 Winner",
+   "side": "N",
+   "entry_price": 0.63,
+   "importo": 5.0,
+   "opened": "2026-12-12T13:37:25"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Valorant: Leviatán Esports vs All Gamers - Map 2 Winner",
+   "side": "N",
+   "entry_price": 0.63,
+   "importo": 5.0,
+   "opened": "2026-12-12T13:37:25"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Google have the best AI model at the end of December 2026?",
@@ -625,22 +641,6 @@
    "entry_price": 0.25,
    "importo": 20.0,
    "opened": "2026-12-09T21:54:02"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Spread: Raiders (-3.5)",
-   "side": "Y",
-   "entry_price": 0.42,
-   "importo": 20.0,
-   "opened": "2026-12-09T21:54:02"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
-   "side": "Y",
-   "entry_price": 0.62,
-   "importo": 20.0,
-   "opened": "2026-12-09T21:37:25"
   }
  ],
  "ultime_chiuse": [
