@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T11:07:01",
+ "generated_at": "2026-12-12T11:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 166,
-   "aperti": 16,
+   "aperti": 17,
    "pnl": -63.09,
    "rend_medio_pct": -1.9,
    "t": -0.28,
@@ -162,6 +162,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Warriors vs. Cavaliers",
+   "side": "Y",
+   "entry_price": 0.44,
+   "importo": 5.0,
+   "opened": "2026-12-12T11:23:09"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
@@ -633,14 +641,6 @@
    "entry_price": 0.81,
    "importo": 20.0,
    "opened": "2026-12-09T14:55:02"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin dip to $44,000 December 7-13?",
-   "side": "N",
-   "entry_price": 0.8,
-   "importo": 20.0,
-   "opened": "2026-12-09T12:41:21"
   }
  ],
  "ultime_chiuse": [
