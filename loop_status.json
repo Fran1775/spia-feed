@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T03:07:01",
+ "generated_at": "2026-12-12T03:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 522,
+   "chiusi": 523,
    "aperti": 15,
-   "pnl": 106.45,
-   "rend_medio_pct": 1.02,
-   "t": 0.24,
-   "rend40_pct": -4.7,
-   "t40": -0.25
+   "pnl": 95.42,
+   "rend_medio_pct": 0.91,
+   "t": 0.22,
+   "rend40_pct": -6.87,
+   "t40": -0.37
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Elon Musk post 115-139 tweets from December 10 to December 12, 2026?",
+   "side": "Y",
+   "entry_price": 0.6,
+   "importo": 20.0,
+   "opened": "2026-12-12T03:07:35"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Kings vs. Sharks",
@@ -298,14 +306,6 @@
    "opened": "2026-12-11T03:31:47"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
-   "side": "N",
-   "entry_price": 0.78,
-   "importo": 20.0,
-   "opened": "2026-12-11T02:56:24"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will there be no change in Fed interest rates after the January 2027 meeting?",
    "side": "Y",
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
+   "side": "N",
+   "entry_price": 0.78,
+   "exit_price": 0.35,
+   "pnl": -11.0257,
+   "closed": "2026-12-12T03:07:33",
+   "motivo": "uscita a tempo 24h"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Spread: Lions (-9.5)",
@@ -864,16 +874,6 @@
    "pnl": -3.3333,
    "closed": "2026-12-11T05:33:58",
    "motivo": "uscita a tempo 72h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Valorant: Team Envy vs T1 (BO3) - Red Bull Home Ground Group Brimstone",
-   "side": "Y",
-   "entry_price": 0.68,
-   "exit_price": 0.999,
-   "pnl": 9.3824,
-   "closed": "2026-12-11T05:16:27",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
