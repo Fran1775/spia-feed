@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T18:07:01",
+ "generated_at": "2026-12-12T18:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 166,
-   "aperti": 26,
-   "pnl": -63.09,
-   "rend_medio_pct": -1.9,
-   "t": -0.28,
-   "rend40_pct": -7.01,
-   "t40": -0.39
+   "chiusi": 167,
+   "aperti": 25,
+   "pnl": -62.24,
+   "rend_medio_pct": -1.79,
+   "t": -0.27,
+   "rend40_pct": -5.34,
+   "t40": -0.3
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 544,
+   "chiusi": 545,
    "aperti": 26,
-   "pnl": 42.38,
-   "rend_medio_pct": 0.48,
-   "t": 0.12,
-   "rend40_pct": -19.85,
-   "t40": -1.6
+   "pnl": 37.47,
+   "rend_medio_pct": 0.3,
+   "t": 0.07,
+   "rend40_pct": -22.31,
+   "t40": -1.78
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 39,
-   "aperti": 31,
-   "pnl": -54.6,
-   "rend_medio_pct": -9.07,
-   "t": -0.76,
-   "rend40_pct": -9.07,
-   "t40": -0.76
+   "chiusi": 40,
+   "aperti": 32,
+   "pnl": -59.6,
+   "rend_medio_pct": -11.34,
+   "t": -0.96,
+   "rend40_pct": -11.34,
+   "t40": -0.96
   },
   {
    "id": "fin_B12",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 0,
-   "aperti": 3,
+   "aperti": 5,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -162,6 +162,46 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Iran full airspace closure by December 31?",
+   "side": "Y",
+   "entry_price": 0.52,
+   "importo": 5.0,
+   "opened": "2026-12-12T18:32:17"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin dip to $46,000 December 7-13?",
+   "side": "N",
+   "entry_price": 0.73,
+   "importo": 5.0,
+   "opened": "2026-12-12T18:32:17"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin dip to $46,000 December 7-13?",
+   "side": "N",
+   "entry_price": 0.73,
+   "importo": 5.0,
+   "opened": "2026-12-12T18:32:17"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 14?",
+   "side": "Y",
+   "entry_price": 0.36,
+   "importo": 5.0,
+   "opened": "2026-12-12T18:16:12"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 14?",
+   "side": "Y",
+   "entry_price": 0.69,
+   "importo": 5.0,
+   "opened": "2026-12-12T18:12:12"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 13?",
@@ -377,14 +417,6 @@
    "entry_price": 0.54,
    "importo": 5.0,
    "opened": "2026-12-12T16:28:34"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the price of Bitcoin be above $48,000 on December 12?",
-   "side": "Y",
-   "entry_price": 0.78,
-   "importo": 5.0,
-   "opened": "2026-12-12T15:54:42"
   },
   {
    "rule_id": "d3de059f5c",
@@ -609,41 +641,39 @@
    "entry_price": 0.53,
    "importo": 5.0,
    "opened": "2026-12-12T11:06:12"
-  },
+  }
+ ],
+ "ultime_chiuse": [
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will FC Barcelona win on 2026-12-12?",
    "side": "Y",
    "entry_price": 0.85,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:49:42"
+   "exit_price": 0.995,
+   "pnl": 0.853,
+   "closed": "2026-12-12T18:32:16",
+   "motivo": "prezzo a fine corsa"
   },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will FC Barcelona win on 2026-12-12?",
    "side": "N",
    "entry_price": 0.16,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:49:42"
+   "exit_price": 0.003,
+   "pnl": -4.9062,
+   "closed": "2026-12-12T18:32:16",
+   "motivo": "prezzo a fine corsa"
   },
   {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Ethereum be above $1,400 on December 13?",
-   "side": "N",
-   "entry_price": 0.05,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:47:07"
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 12?",
+   "side": "Y",
+   "entry_price": 0.78,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-12T18:14:09",
+   "motivo": "risoluzione"
   },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 13?",
-   "side": "N",
-   "entry_price": 0.44,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:47:07"
-  }
- ],
- "ultime_chiuse": [
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Game Handicap: TY (-1.5) vs Team Liquid (+1.5)",
@@ -1012,36 +1042,6 @@
    "exit_price": 0.85,
    "pnl": 0.0,
    "closed": "2026-12-12T05:41:40",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Spurs vs. Celtics",
-   "side": "N",
-   "entry_price": 0.47,
-   "exit_price": 0.999,
-   "pnl": 22.5106,
-   "closed": "2026-12-12T03:41:25",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Spurs vs. Celtics",
-   "side": "Y",
-   "entry_price": 0.54,
-   "exit_price": 0.01,
-   "pnl": -19.6296,
-   "closed": "2026-12-12T03:41:25",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the price of Bitcoin be above $46,000 on December 12?",
-   "side": "N",
-   "entry_price": 0.36,
-   "exit_price": 0.03,
-   "pnl": -18.3333,
-   "closed": "2026-12-12T03:41:24",
    "motivo": "uscita a tempo 24h"
   }
  ]
