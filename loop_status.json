@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T20:07:01",
+ "generated_at": "2026-12-12T20:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 41,
-   "aperti": 35,
-   "pnl": -64.52,
-   "rend_medio_pct": -13.46,
-   "t": -1.15,
-   "rend40_pct": -11.33,
-   "t40": -0.96
+   "chiusi": 42,
+   "aperti": 34,
+   "pnl": -62.86,
+   "rend_medio_pct": -12.35,
+   "t": -1.08,
+   "rend40_pct": -12.31,
+   "t40": -1.06
   },
   {
    "id": "fin_B12",
@@ -193,14 +193,6 @@
    "entry_price": 0.51,
    "importo": 5.0,
    "opened": "2026-12-12T19:44:00"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Map Handicap: APG (-1.5) vs ex-RUSTEC (+1.5)",
-   "side": "N",
-   "entry_price": 0.75,
-   "importo": 5.0,
-   "opened": "2026-12-12T19:08:13"
   },
   {
    "rule_id": "fin_B12",
@@ -641,9 +633,27 @@
    "entry_price": 0.18,
    "importo": 5.0,
    "opened": "2026-12-12T14:11:13"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Google have the best AI model at the end of December 2026?",
+   "side": "Y",
+   "entry_price": 0.86,
+   "importo": 5.0,
+   "opened": "2026-12-12T13:20:43"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Map Handicap: APG (-1.5) vs ex-RUSTEC (+1.5)",
+   "side": "N",
+   "entry_price": 0.75,
+   "exit_price": 1.0,
+   "pnl": 1.6667,
+   "closed": "2026-12-12T20:19:14",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Missouri State Bears vs. Tarleton State Texans",
@@ -1031,16 +1041,6 @@
    "entry_price": 0.24,
    "exit_price": 0.22,
    "pnl": -1.6667,
-   "closed": "2026-12-12T05:58:55",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the price of Bitcoin be above $48,000 on December 12?",
-   "side": "Y",
-   "entry_price": 0.27,
-   "exit_price": 0.17,
-   "pnl": -7.4074,
    "closed": "2026-12-12T05:58:55",
    "motivo": "uscita a tempo 24h"
   }
