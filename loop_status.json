@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:37:01",
+ "generated_at": "2026-12-12T18:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 542,
+   "chiusi": 544,
    "aperti": 26,
-   "pnl": 38.75,
-   "rend_medio_pct": 0.35,
-   "t": 0.09,
-   "rend40_pct": -26.58,
-   "t40": -2.3
+   "pnl": 42.38,
+   "rend_medio_pct": 0.48,
+   "t": 0.12,
+   "rend40_pct": -19.85,
+   "t40": -1.6
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 37,
+   "chiusi": 39,
    "aperti": 31,
-   "pnl": -52.74,
-   "rend_medio_pct": -8.55,
-   "t": -0.7,
-   "rend40_pct": -8.55,
-   "t40": -0.7
+   "pnl": -54.6,
+   "rend_medio_pct": -9.07,
+   "t": -0.76,
+   "rend40_pct": -9.07,
+   "t40": -0.76
   },
   {
    "id": "fin_B12",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 3,
-   "aperti": 15,
+   "aperti": 16,
    "pnl": -15.0,
    "rend_medio_pct": -100.0,
    "t": -1732050.81,
@@ -153,7 +153,7 @@
     "vol": "A"
    },
    "chiusi": 3,
-   "aperti": 6,
+   "aperti": 7,
    "pnl": -15.0,
    "rend_medio_pct": -100.0,
    "t": -1732050.81,
@@ -162,6 +162,38 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 13?",
+   "side": "Y",
+   "entry_price": 0.8,
+   "importo": 5.0,
+   "opened": "2026-12-12T18:06:19"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will OpenAI IPO by June 30, 2027?",
+   "side": "Y",
+   "entry_price": 0.48,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:56:19"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will OpenAI IPO by June 30, 2027?",
+   "side": "N",
+   "entry_price": 0.53,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:56:19"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 14?",
+   "side": "N",
+   "entry_price": 0.41,
+   "importo": 5.0,
+   "opened": "2026-12-12T17:46:11"
+  },
   {
    "rule_id": "fin_A12",
    "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 13?",
@@ -343,22 +375,6 @@
    "market_nome": "Bangladesh Tour of South Africa T20s: South Africa vs Bangladesh",
    "side": "Y",
    "entry_price": 0.54,
-   "importo": 5.0,
-   "opened": "2026-12-12T16:28:34"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Game Handicap: TY (-1.5) vs Team Liquid (+1.5)",
-   "side": "Y",
-   "entry_price": 0.62,
-   "importo": 5.0,
-   "opened": "2026-12-12T16:28:34"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Game Handicap: TY (-1.5) vs Team Liquid (+1.5)",
-   "side": "N",
-   "entry_price": 0.39,
    "importo": 5.0,
    "opened": "2026-12-12T16:28:34"
   },
@@ -625,25 +641,49 @@
    "entry_price": 0.44,
    "importo": 5.0,
    "opened": "2026-12-12T10:47:07"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 13?",
-   "side": "N",
-   "entry_price": 0.44,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:47:07"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 13?",
-   "side": "N",
-   "entry_price": 0.22,
-   "importo": 5.0,
-   "opened": "2026-12-12T10:47:07"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Game Handicap: TY (-1.5) vs Team Liquid (+1.5)",
+   "side": "Y",
+   "entry_price": 0.62,
+   "exit_price": 0.999,
+   "pnl": 3.0564,
+   "closed": "2026-12-12T17:56:18",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Game Handicap: TY (-1.5) vs Team Liquid (+1.5)",
+   "side": "N",
+   "entry_price": 0.39,
+   "exit_price": 0.01,
+   "pnl": -4.8718,
+   "closed": "2026-12-12T17:56:18",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Dota 2: Team Yandex vs Team Liquid - Game 2 Winner",
+   "side": "N",
+   "entry_price": 0.64,
+   "exit_price": 0.01,
+   "pnl": -4.9219,
+   "closed": "2026-12-12T17:56:18",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Dota 2: Team Yandex vs Team Liquid - Game 2 Winner",
+   "side": "Y",
+   "entry_price": 0.37,
+   "exit_price": 0.999,
+   "pnl": 8.5,
+   "closed": "2026-12-12T17:56:18",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 12?",
@@ -1003,46 +1043,6 @@
    "pnl": -18.3333,
    "closed": "2026-12-12T03:41:24",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
-   "side": "N",
-   "entry_price": 0.78,
-   "exit_price": 0.35,
-   "pnl": -11.0257,
-   "closed": "2026-12-12T03:07:33",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Spread: Lions (-9.5)",
-   "side": "Y",
-   "entry_price": 0.53,
-   "exit_price": 0.52,
-   "pnl": -0.3774,
-   "closed": "2026-12-12T02:50:48",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
-   "side": "Y",
-   "entry_price": 0.6,
-   "exit_price": 0.01,
-   "pnl": -19.6667,
-   "closed": "2026-12-12T02:50:47",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Flames vs. Flyers",
-   "side": "N",
-   "entry_price": 0.65,
-   "exit_price": 0.995,
-   "pnl": 10.6154,
-   "closed": "2026-12-12T02:33:52",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
