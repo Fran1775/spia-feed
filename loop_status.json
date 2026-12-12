@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T06:07:01",
+ "generated_at": "2026-12-12T06:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 165,
+   "chiusi": 166,
    "aperti": 15,
-   "pnl": -43.09,
-   "rend_medio_pct": -1.31,
-   "t": -0.19,
-   "rend40_pct": -4.84,
-   "t40": -0.27
+   "pnl": -63.09,
+   "rend_medio_pct": -1.9,
+   "t": -0.28,
+   "rend40_pct": -7.01,
+   "t40": -0.39
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 529,
+   "chiusi": 530,
    "aperti": 15,
-   "pnl": 91.76,
-   "rend_medio_pct": 0.87,
-   "t": 0.21,
-   "rend40_pct": -1.49,
-   "t40": -0.08
+   "pnl": 71.76,
+   "rend_medio_pct": 0.68,
+   "t": 0.16,
+   "rend40_pct": -3.36,
+   "t40": -0.18
   },
   {
    "id": "d3de059f5c",
@@ -105,6 +105,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Anthropic default before 2028?",
+   "side": "Y",
+   "entry_price": 0.09,
+   "importo": 20.0,
+   "opened": "2026-12-12T06:33:33"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Ethereum dip to $1,400 December 7-13?",
+   "side": "N",
+   "entry_price": 0.808,
+   "importo": 20.0,
+   "opened": "2026-12-12T06:33:33"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Namibia vs Canada",
@@ -170,28 +186,12 @@
    "opened": "2026-12-12T03:07:35"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Kings vs. Sharks",
-   "side": "Y",
-   "entry_price": 0.54,
-   "importo": 20.0,
-   "opened": "2026-12-12T02:50:50"
-  },
-  {
    "rule_id": "a042d572b3",
    "market_nome": "Gadi Eisenkot announced resignation or removal by December 31, 2027?",
    "side": "N",
    "entry_price": 0.79,
    "importo": 20.0,
    "opened": "2026-12-12T02:50:50"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Kings vs. Sharks",
-   "side": "Y",
-   "entry_price": 0.54,
-   "importo": 20.0,
-   "opened": "2026-12-12T02:33:52"
   },
   {
    "rule_id": "a042d572b3",
@@ -475,6 +475,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Kings vs. Sharks",
+   "side": "Y",
+   "entry_price": 0.54,
+   "exit_price": 0.0,
+   "pnl": -20.0,
+   "closed": "2026-12-12T06:33:32",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Kings vs. Sharks",
+   "side": "Y",
+   "entry_price": 0.54,
+   "exit_price": 0.0,
+   "pnl": -20.0,
+   "closed": "2026-12-12T06:33:32",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Taylor Swift pregnant before 2027?",
@@ -853,26 +873,6 @@
    "exit_price": 0.999,
    "pnl": 19.96,
    "closed": "2026-12-11T08:49:31",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Rockets vs. Clippers",
-   "side": "N",
-   "entry_price": 0.22,
-   "exit_price": 0.002,
-   "pnl": -19.8182,
-   "closed": "2026-12-11T05:51:36",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Timberwolves vs. Kings",
-   "side": "Y",
-   "entry_price": 0.81,
-   "exit_price": 0.01,
-   "pnl": -19.7531,
-   "closed": "2026-12-11T05:51:36",
    "motivo": "prezzo a fine corsa"
   }
  ]
