@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T20:37:01",
+ "generated_at": "2026-12-12T21:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 167,
-   "aperti": 25,
+   "aperti": 26,
    "pnl": -62.24,
    "rend_medio_pct": -1.79,
    "t": -0.27,
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 546,
-   "aperti": 28,
+   "aperti": 30,
    "pnl": 46.35,
    "rend_medio_pct": 0.63,
    "t": 0.15,
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 42,
-   "aperti": 34,
+   "aperti": 35,
    "pnl": -62.86,
    "rend_medio_pct": -12.35,
    "t": -1.08,
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 0,
-   "aperti": 6,
+   "aperti": 7,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -162,6 +162,46 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Predators vs. Kraken",
+   "side": "Y",
+   "entry_price": 0.62,
+   "importo": 5.0,
+   "opened": "2026-12-12T20:54:41"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Predators vs. Kraken",
+   "side": "Y",
+   "entry_price": 0.62,
+   "importo": 5.0,
+   "opened": "2026-12-12T20:54:41"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of XRP be between $0.80 and $0.90 on December 14?",
+   "side": "N",
+   "entry_price": 0.72,
+   "importo": 5.0,
+   "opened": "2026-12-12T20:42:12"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "La Paz: Mateus Cardoso Alves vs Luis Carlos Alvarez",
+   "side": "N",
+   "entry_price": 0.81,
+   "importo": 5.0,
+   "opened": "2026-12-12T20:37:07"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "La Paz: Mateus Cardoso Alves vs Luis Carlos Alvarez",
+   "side": "Y",
+   "entry_price": 0.2,
+   "importo": 5.0,
+   "opened": "2026-12-12T20:37:07"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 13?",
@@ -601,46 +641,6 @@
    "entry_price": 0.52,
    "importo": 5.0,
    "opened": "2026-12-12T14:11:14"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the price of Bitcoin be above $48,000 on December 13?",
-   "side": "Y",
-   "entry_price": 0.48,
-   "importo": 5.0,
-   "opened": "2026-12-12T14:11:13"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the price of Bitcoin be above $48,000 on December 13?",
-   "side": "Y",
-   "entry_price": 0.48,
-   "importo": 5.0,
-   "opened": "2026-12-12T14:11:13"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will AFC Bournemouth win on 2026-12-13?",
-   "side": "Y",
-   "entry_price": 0.18,
-   "importo": 5.0,
-   "opened": "2026-12-12T14:11:13"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will AFC Bournemouth win on 2026-12-13?",
-   "side": "Y",
-   "entry_price": 0.18,
-   "importo": 5.0,
-   "opened": "2026-12-12T14:11:13"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Google have the best AI model at the end of December 2026?",
-   "side": "Y",
-   "entry_price": 0.86,
-   "importo": 5.0,
-   "opened": "2026-12-12T13:20:43"
   }
  ],
  "ultime_chiuse": [
