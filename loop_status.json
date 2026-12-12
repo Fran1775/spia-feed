@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T12:37:01",
+ "generated_at": "2026-12-12T13:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 534,
-   "aperti": 16,
+   "aperti": 17,
    "pnl": 61.02,
    "rend_medio_pct": 0.48,
    "t": 0.12,
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 30,
-   "aperti": 23,
+   "aperti": 25,
    "pnl": -52.56,
    "rend_medio_pct": -10.43,
    "t": -0.75,
@@ -162,6 +162,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "KK Crvena Zvezda vs. Borac",
+   "side": "N",
+   "entry_price": 0.46,
+   "importo": 5.0,
+   "opened": "2026-12-12T13:04:09"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "KK Crvena Zvezda vs. Borac",
+   "side": "N",
+   "entry_price": 0.46,
+   "importo": 5.0,
+   "opened": "2026-12-12T13:04:09"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Ethereum dip to $1,400 December 7-13?",
+   "side": "N",
+   "entry_price": 0.803,
+   "importo": 5.0,
+   "opened": "2026-12-12T12:47:28"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Ethereum dip to $1,400 December 7-13?",
@@ -617,30 +641,6 @@
    "entry_price": 0.42,
    "importo": 20.0,
    "opened": "2026-12-09T18:15:24"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin dip to $45,000 in December?",
-   "side": "N",
-   "entry_price": 0.51,
-   "importo": 20.0,
-   "opened": "2026-12-09T17:58:32"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin dip to $42,500 in December?",
-   "side": "N",
-   "entry_price": 0.672,
-   "importo": 20.0,
-   "opened": "2026-12-09T16:51:44"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin dip to $40,000 in December?",
-   "side": "N",
-   "entry_price": 0.782,
-   "importo": 20.0,
-   "opened": "2026-12-09T16:35:06"
   }
  ],
  "ultime_chiuse": [
