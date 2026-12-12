@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T19:37:01",
+ "generated_at": "2026-12-12T20:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 545,
+   "chiusi": 546,
    "aperti": 28,
-   "pnl": 37.47,
-   "rend_medio_pct": 0.3,
-   "t": 0.07,
-   "rend40_pct": -22.31,
-   "t40": -1.78
+   "pnl": 46.35,
+   "rend_medio_pct": 0.63,
+   "t": 0.15,
+   "rend40_pct": -17.77,
+   "t40": -1.32
   },
   {
    "id": "d3de059f5c",
@@ -95,12 +95,12 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 40,
+   "chiusi": 41,
    "aperti": 35,
-   "pnl": -59.6,
-   "rend_medio_pct": -11.34,
-   "t": -0.96,
-   "rend40_pct": -11.34,
+   "pnl": -64.52,
+   "rend_medio_pct": -13.46,
+   "t": -1.15,
+   "rend40_pct": -11.33,
    "t40": -0.96
   },
   {
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 3,
-   "aperti": 16,
+   "aperti": 18,
    "pnl": -15.0,
    "rend_medio_pct": -100.0,
    "t": -1732050.81,
@@ -163,6 +163,38 @@
  ],
  "aperte": [
   {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 13?",
+   "side": "Y",
+   "entry_price": 0.87,
+   "importo": 5.0,
+   "opened": "2026-12-12T20:00:15"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be above $1,500 on December 13?",
+   "side": "N",
+   "entry_price": 0.87,
+   "importo": 5.0,
+   "opened": "2026-12-12T19:56:19"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Spread: Timberwolves (-1.5)",
+   "side": "Y",
+   "entry_price": 0.51,
+   "importo": 5.0,
+   "opened": "2026-12-12T19:44:00"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Spread: Timberwolves (-1.5)",
+   "side": "Y",
+   "entry_price": 0.51,
+   "importo": 5.0,
+   "opened": "2026-12-12T19:44:00"
+  },
+  {
    "rule_id": "d3de059f5c",
    "market_nome": "Map Handicap: APG (-1.5) vs ex-RUSTEC (+1.5)",
    "side": "N",
@@ -177,22 +209,6 @@
    "entry_price": 0.73,
    "importo": 5.0,
    "opened": "2026-12-12T18:58:11"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Missouri State Bears vs. Tarleton State Texans",
-   "side": "Y",
-   "entry_price": 0.65,
-   "importo": 5.0,
-   "opened": "2026-12-12T18:50:32"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Missouri State Bears vs. Tarleton State Texans",
-   "side": "N",
-   "entry_price": 0.36,
-   "importo": 5.0,
-   "opened": "2026-12-12T18:50:32"
   },
   {
    "rule_id": "d3de059f5c",
@@ -625,25 +641,29 @@
    "entry_price": 0.18,
    "importo": 5.0,
    "opened": "2026-12-12T14:11:13"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Google have the best AI model at the end of December 2026?",
-   "side": "Y",
-   "entry_price": 0.86,
-   "importo": 5.0,
-   "opened": "2026-12-12T13:20:43"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "KK Crvena Zvezda vs. Borac",
-   "side": "N",
-   "entry_price": 0.46,
-   "importo": 5.0,
-   "opened": "2026-12-12T13:04:09"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Missouri State Bears vs. Tarleton State Texans",
+   "side": "Y",
+   "entry_price": 0.65,
+   "exit_price": 0.01,
+   "pnl": -4.9231,
+   "closed": "2026-12-12T20:01:16",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Missouri State Bears vs. Tarleton State Texans",
+   "side": "N",
+   "entry_price": 0.36,
+   "exit_price": 0.999,
+   "pnl": 8.875,
+   "closed": "2026-12-12T20:01:16",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will FC Barcelona win on 2026-12-12?",
@@ -1022,26 +1042,6 @@
    "exit_price": 0.17,
    "pnl": -7.4074,
    "closed": "2026-12-12T05:58:55",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the Fed Pause-Hike-Hike in the next three decisions (Oct-Dec-Jan)?",
-   "side": "Y",
-   "entry_price": 0.678,
-   "exit_price": 0.72,
-   "pnl": 1.2389,
-   "closed": "2026-12-12T05:58:55",
-   "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Anthropic (ANT) 2027 revenue be above $100B?",
-   "side": "Y",
-   "entry_price": 0.85,
-   "exit_price": 0.85,
-   "pnl": 0.0,
-   "closed": "2026-12-12T05:41:40",
    "motivo": "uscita a tempo 24h"
   }
  ]
