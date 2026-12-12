@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:37:01",
+ "generated_at": "2026-12-12T10:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 530,
+   "chiusi": 531,
    "aperti": 15,
-   "pnl": 71.76,
-   "rend_medio_pct": 0.68,
-   "t": 0.16,
-   "rend40_pct": -3.36,
-   "t40": -0.18
+   "pnl": 83.99,
+   "rend_medio_pct": 0.79,
+   "t": 0.19,
+   "rend40_pct": 0.58,
+   "t40": 0.03
   },
   {
    "id": "d3de059f5c",
@@ -106,6 +106,14 @@
  ],
  "aperte": [
   {
+   "rule_id": "a042d572b3",
+   "market_nome": "Warriors vs. Cavaliers",
+   "side": "N",
+   "entry_price": 0.57,
+   "importo": 20.0,
+   "opened": "2026-12-12T09:40:58"
+  },
+  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Anthropic default before 2028?",
    "side": "Y",
@@ -120,14 +128,6 @@
    "entry_price": 0.808,
    "importo": 20.0,
    "opened": "2026-12-12T06:33:33"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Namibia vs Canada",
-   "side": "N",
-   "entry_price": 0.62,
-   "importo": 20.0,
-   "opened": "2026-12-12T05:58:56"
   },
   {
    "rule_id": "a042d572b3",
@@ -475,6 +475,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Namibia vs Canada",
+   "side": "N",
+   "entry_price": 0.62,
+   "exit_price": 0.999,
+   "pnl": 12.2258,
+   "closed": "2026-12-12T09:40:58",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Kings vs. Sharks",
@@ -864,16 +874,6 @@
    "pnl": -0.2655,
    "closed": "2026-12-11T10:34:32",
    "motivo": "uscita a tempo 24h"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Elon Musk post 340-359 tweets from December 4 to December 11, 2026?",
-   "side": "N",
-   "entry_price": 0.5,
-   "exit_price": 0.999,
-   "pnl": 19.96,
-   "closed": "2026-12-11T08:49:31",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
