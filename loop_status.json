@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T00:37:01",
+ "generated_at": "2026-12-13T01:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 552,
-   "aperti": 34,
+   "aperti": 35,
    "pnl": 15.03,
    "rend_medio_pct": 0.01,
    "t": 0.0,
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 46,
-   "aperti": 37,
+   "aperti": 38,
    "pnl": -71.15,
    "rend_medio_pct": -11.39,
    "t": -1.06,
@@ -162,6 +162,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "O/U 2.5 Rounds",
+   "side": "N",
+   "entry_price": 0.41,
+   "importo": 5.0,
+   "opened": "2026-12-13T00:53:59"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "O/U 2.5 Rounds",
+   "side": "N",
+   "entry_price": 0.41,
+   "importo": 5.0,
+   "opened": "2026-12-13T00:53:59"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Iran full airspace closure by December 15, 2026?",
@@ -623,22 +639,6 @@
    "market_nome": "Will the price of Solana be above $55 on December 14?",
    "side": "Y",
    "entry_price": 0.85,
-   "importo": 5.0,
-   "opened": "2026-12-12T17:00:36"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be above $1,400 on December 14?",
-   "side": "Y",
-   "entry_price": 0.86,
-   "importo": 5.0,
-   "opened": "2026-12-12T17:00:36"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be above $0.80 on December 14?",
-   "side": "N",
-   "entry_price": 0.66,
    "importo": 5.0,
    "opened": "2026-12-12T17:00:36"
   }
