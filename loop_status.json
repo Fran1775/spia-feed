@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T03:07:01",
+ "generated_at": "2026-12-13T03:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 170,
-   "aperti": 30,
-   "pnl": -39.76,
-   "rend_medio_pct": 0.89,
-   "t": 0.13,
-   "rend40_pct": 10.22,
-   "t40": 0.53
+   "chiusi": 171,
+   "aperti": 29,
+   "pnl": -33.48,
+   "rend_medio_pct": 1.62,
+   "t": 0.24,
+   "rend40_pct": 14.47,
+   "t40": 0.75
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 552,
-   "aperti": 38,
-   "pnl": 15.03,
-   "rend_medio_pct": 0.01,
-   "t": 0.0,
-   "rend40_pct": -18.98,
-   "t40": -1.36
+   "chiusi": 554,
+   "aperti": 37,
+   "pnl": -0.78,
+   "rend_medio_pct": -0.02,
+   "t": -0.01,
+   "rend40_pct": -16.96,
+   "t40": -1.19
   },
   {
    "id": "d3de059f5c",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 0,
-   "aperti": 10,
+   "aperti": 11,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -162,6 +162,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Solana be above $60 on December 14?",
+   "side": "N",
+   "entry_price": 0.81,
+   "importo": 5.0,
+   "opened": "2026-12-13T03:18:11"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Bitcoin be above $50,000 on December 14?",
@@ -633,17 +641,39 @@
    "entry_price": 0.13,
    "importo": 5.0,
    "opened": "2026-12-12T17:14:11"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 14?",
-   "side": "N",
-   "entry_price": 0.77,
-   "importo": 5.0,
-   "opened": "2026-12-12T17:12:12"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "UFC 335: King Green vs. Jared Gordon (Catch Weight, Main Card)",
+   "side": "N",
+   "entry_price": 0.55,
+   "exit_price": 0.999,
+   "pnl": 4.0818,
+   "closed": "2026-12-13T03:29:19",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Warriors vs. Cavaliers",
+   "side": "N",
+   "entry_price": 0.57,
+   "exit_price": 0.003,
+   "pnl": -19.8947,
+   "closed": "2026-12-13T03:29:18",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Warriors vs. Cavaliers",
+   "side": "Y",
+   "entry_price": 0.44,
+   "exit_price": 0.993,
+   "pnl": 6.2841,
+   "closed": "2026-12-13T03:29:18",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "UFC 335: John Yannis vs. Malcolm Wellmaker (Featherweight, Early Prelims)",
@@ -1012,36 +1042,6 @@
    "exit_price": 0.01,
    "pnl": -4.9275,
    "closed": "2026-12-12T16:45:23",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Dota 2: Team Yandex vs Team Liquid - Game 1 Winner",
-   "side": "N",
-   "entry_price": 0.62,
-   "exit_price": 0.01,
-   "pnl": -4.9194,
-   "closed": "2026-12-12T16:28:34",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Dota 2: Team Yandex vs Team Liquid - Game 1 Winner",
-   "side": "Y",
-   "entry_price": 0.39,
-   "exit_price": 0.999,
-   "pnl": 7.8077,
-   "closed": "2026-12-12T16:28:34",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC - Map 1 Winner",
-   "side": "N",
-   "entry_price": 0.75,
-   "exit_price": 0.999,
-   "pnl": 1.66,
-   "closed": "2026-12-12T15:54:42",
    "motivo": "prezzo a fine corsa"
   }
  ]
