@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T14:07:01",
+ "generated_at": "2026-12-13T14:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 172,
-   "aperti": 35,
+   "aperti": 36,
    "pnl": -53.16,
    "rend_medio_pct": 1.04,
    "t": 0.15,
@@ -162,6 +162,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Partizan vs. Spartak Subotica",
+   "side": "Y",
+   "entry_price": 0.51,
+   "importo": 5.0,
+   "opened": "2026-12-13T14:08:13"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Kai Cenat's Marvel marathon peak viewers be between 110,000 and 129,999?",
@@ -631,14 +639,6 @@
    "market_nome": "Iran full airspace closure by December 31?",
    "side": "Y",
    "entry_price": 0.52,
-   "importo": 5.0,
-   "opened": "2026-12-12T18:32:17"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin dip to $46,000 December 7-13?",
-   "side": "N",
-   "entry_price": 0.73,
    "importo": 5.0,
    "opened": "2026-12-12T18:32:17"
   }
