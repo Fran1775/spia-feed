@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T02:37:01",
+ "generated_at": "2026-12-13T03:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 170,
-   "aperti": 29,
+   "aperti": 30,
    "pnl": -39.76,
    "rend_medio_pct": 0.89,
    "t": 0.13,
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 552,
-   "aperti": 37,
+   "aperti": 38,
    "pnl": 15.03,
    "rend_medio_pct": 0.01,
    "t": 0.0,
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 3,
-   "aperti": 23,
+   "aperti": 24,
    "pnl": -15.0,
    "rend_medio_pct": -100.0,
    "t": -1732050.81,
@@ -162,6 +162,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $50,000 on December 14?",
+   "side": "N",
+   "entry_price": 0.89,
+   "importo": 5.0,
+   "opened": "2026-12-13T03:02:12"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
+   "side": "Y",
+   "entry_price": 0.27,
+   "importo": 5.0,
+   "opened": "2026-12-13T02:50:22"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
+   "side": "Y",
+   "entry_price": 0.27,
+   "importo": 5.0,
+   "opened": "2026-12-13T02:50:22"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Bitcoin Up or Down - December 12, 8:00PM-12:00AM ET",
@@ -617,30 +641,6 @@
    "entry_price": 0.77,
    "importo": 5.0,
    "opened": "2026-12-12T17:12:12"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be between $60 and $70 on December 14?",
-   "side": "N",
-   "entry_price": 0.79,
-   "importo": 5.0,
-   "opened": "2026-12-12T17:12:12"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Ethereum be above $1,400 on December 14?",
-   "side": "Y",
-   "entry_price": 0.84,
-   "importo": 5.0,
-   "opened": "2026-12-12T17:12:11"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be between $50 and $60 on December 14?",
-   "side": "Y",
-   "entry_price": 0.79,
-   "importo": 5.0,
-   "opened": "2026-12-12T17:08:14"
   }
  ],
  "ultime_chiuse": [
