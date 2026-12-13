@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T04:37:01",
+ "generated_at": "2026-12-13T05:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 554,
-   "aperti": 37,
-   "pnl": -0.78,
-   "rend_medio_pct": -0.02,
-   "t": -0.01,
-   "rend40_pct": -16.96,
-   "t40": -1.19
+   "chiusi": 555,
+   "aperti": 36,
+   "pnl": 0.83,
+   "rend_medio_pct": 0.03,
+   "t": 0.01,
+   "rend40_pct": -13.69,
+   "t40": -0.97
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 46,
+   "chiusi": 47,
    "aperti": 40,
-   "pnl": -71.15,
-   "rend_medio_pct": -11.39,
-   "t": -1.06,
-   "rend40_pct": -13.16,
-   "t40": -1.14
+   "pnl": -69.53,
+   "rend_medio_pct": -10.46,
+   "t": -0.99,
+   "rend40_pct": -12.63,
+   "t40": -1.09
   },
   {
    "id": "fin_B12",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 0,
-   "aperti": 11,
+   "aperti": 12,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 3,
-   "aperti": 24,
+   "aperti": 25,
    "pnl": -15.0,
    "rend_medio_pct": -100.0,
    "t": -1732050.81,
@@ -162,6 +162,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 13?",
+   "side": "Y",
+   "entry_price": 0.72,
+   "importo": 5.0,
+   "opened": "2026-12-13T05:02:12"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 14?",
+   "side": "Y",
+   "entry_price": 0.44,
+   "importo": 5.0,
+   "opened": "2026-12-13T05:02:12"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+   "side": "Y",
+   "entry_price": 0.67,
+   "importo": 5.0,
+   "opened": "2026-12-13T04:47:36"
+  },
   {
    "rule_id": "fin_B12",
    "market_nome": "Will the price of Solana be above $60 on December 14?",
@@ -193,22 +217,6 @@
    "entry_price": 0.27,
    "importo": 5.0,
    "opened": "2026-12-13T02:50:22"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down - December 12, 8:00PM-12:00AM ET",
-   "side": "Y",
-   "entry_price": 0.75,
-   "importo": 5.0,
-   "opened": "2026-12-13T02:31:12"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin Up or Down - December 12, 8:00PM-12:00AM ET",
-   "side": "Y",
-   "entry_price": 0.75,
-   "importo": 5.0,
-   "opened": "2026-12-13T02:31:12"
   },
   {
    "rule_id": "d3de059f5c",
@@ -633,17 +641,29 @@
    "entry_price": 0.84,
    "importo": 5.0,
    "opened": "2026-12-12T17:16:13"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Ethereum be above $1,500 on December 13?",
-   "side": "Y",
-   "entry_price": 0.13,
-   "importo": 5.0,
-   "opened": "2026-12-12T17:14:11"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 12, 8:00PM-12:00AM ET",
+   "side": "Y",
+   "entry_price": 0.75,
+   "exit_price": 0.992,
+   "pnl": 1.6134,
+   "closed": "2026-12-13T04:47:36",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin Up or Down - December 12, 8:00PM-12:00AM ET",
+   "side": "Y",
+   "entry_price": 0.75,
+   "exit_price": 0.992,
+   "pnl": 1.6134,
+   "closed": "2026-12-13T04:47:36",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "UFC 335: Sergei Pavlovich vs. Alex Pereira (Heavyweight, Main Card)",
@@ -1021,26 +1041,6 @@
    "entry_price": 0.7,
    "exit_price": 0.999,
    "pnl": 2.1358,
-   "closed": "2026-12-12T16:45:23",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC (BO3) - CCT Europe Playoffs",
-   "side": "N",
-   "entry_price": 0.7,
-   "exit_price": 0.999,
-   "pnl": 2.1358,
-   "closed": "2026-12-12T16:45:23",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC - Map 2 Winner",
-   "side": "Y",
-   "entry_price": 0.69,
-   "exit_price": 0.01,
-   "pnl": -4.9275,
    "closed": "2026-12-12T16:45:23",
    "motivo": "prezzo a fine corsa"
   }
