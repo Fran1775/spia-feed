@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T16:07:01",
+ "generated_at": "2026-12-13T16:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 174,
-   "aperti": 39,
+   "aperti": 40,
    "pnl": -77.47,
    "rend_medio_pct": -0.1,
    "t": -0.01,
@@ -74,12 +74,12 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 557,
+   "chiusi": 558,
    "aperti": 40,
-   "pnl": -2.97,
-   "rend_medio_pct": -0.1,
-   "t": -0.03,
-   "rend40_pct": -14.21,
+   "pnl": -7.91,
+   "rend_medio_pct": -0.28,
+   "t": -0.07,
+   "rend40_pct": -14.19,
    "t40": -1.01
   },
   {
@@ -162,6 +162,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Spread: Chiefs (-2.5)",
+   "side": "N",
+   "entry_price": 0.51,
+   "importo": 5.0,
+   "opened": "2026-12-13T16:17:36"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Texans vs. Commanders: O/U 46.5",
+   "side": "Y",
+   "entry_price": 0.46,
+   "importo": 5.0,
+   "opened": "2026-12-13T16:17:36"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H200 rental price in February 2027 be above $6.00?",
@@ -289,14 +305,6 @@
    "entry_price": 0.84,
    "importo": 5.0,
    "opened": "2026-12-13T08:12:11"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the price of Ethereum be above $1,500 on December 13?",
-   "side": "Y",
-   "entry_price": 0.38,
-   "importo": 5.0,
-   "opened": "2026-12-13T06:28:27"
   },
   {
    "rule_id": "84fb9952fb",
@@ -633,17 +641,19 @@
    "entry_price": 0.62,
    "importo": 5.0,
    "opened": "2026-12-12T20:54:41"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of XRP be between $0.80 and $0.90 on December 14?",
-   "side": "N",
-   "entry_price": 0.72,
-   "importo": 5.0,
-   "opened": "2026-12-12T20:42:12"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the price of Ethereum be above $1,500 on December 13?",
+   "side": "Y",
+   "entry_price": 0.38,
+   "exit_price": 0.004,
+   "pnl": -4.9474,
+   "closed": "2026-12-13T16:17:35",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Sri Lanka Tour of India ODIs: India vs Sri Lanka",
@@ -1033,16 +1043,6 @@
    "pnl": 2.9365,
    "closed": "2026-12-12T17:02:41",
    "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 12?",
-   "side": "Y",
-   "entry_price": 0.19,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-12T17:02:08",
-   "motivo": "risoluzione (candela Binance 47987.65)"
   }
  ]
 }
