@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T13:07:01",
+ "generated_at": "2026-12-13T13:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 172,
-   "aperti": 33,
+   "aperti": 35,
    "pnl": -53.16,
    "rend_medio_pct": 1.04,
    "t": 0.15,
@@ -162,6 +162,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Kai Cenat's Marvel marathon peak viewers be between 110,000 and 129,999?",
+   "side": "Y",
+   "entry_price": 0.808,
+   "importo": 5.0,
+   "opened": "2026-12-13T13:13:25"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "KK Crvena Zvezda vs. Borac",
+   "side": "Y",
+   "entry_price": 0.52,
+   "importo": 5.0,
+   "opened": "2026-12-13T13:13:25"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Nottingham Forest FC win on 2026-12-13?",
@@ -625,22 +641,6 @@
    "entry_price": 0.73,
    "importo": 5.0,
    "opened": "2026-12-12T18:32:17"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Bitcoin dip to $46,000 December 7-13?",
-   "side": "N",
-   "entry_price": 0.73,
-   "importo": 5.0,
-   "opened": "2026-12-12T18:32:17"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 14?",
-   "side": "Y",
-   "entry_price": 0.36,
-   "importo": 5.0,
-   "opened": "2026-12-12T18:16:12"
   }
  ],
  "ultime_chiuse": [
