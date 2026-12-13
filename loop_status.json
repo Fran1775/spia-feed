@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T00:07:01",
+ "generated_at": "2026-12-13T00:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 170,
-   "aperti": 27,
+   "aperti": 28,
    "pnl": -39.76,
    "rend_medio_pct": 0.89,
    "t": 0.13,
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 552,
-   "aperti": 33,
+   "aperti": 34,
    "pnl": 15.03,
    "rend_medio_pct": 0.01,
    "t": 0.0,
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 46,
-   "aperti": 36,
+   "aperti": 37,
    "pnl": -71.15,
    "rend_medio_pct": -11.39,
    "t": -1.06,
@@ -162,6 +162,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Iran full airspace closure by December 15, 2026?",
+   "side": "N",
+   "entry_price": 0.619,
+   "importo": 5.0,
+   "opened": "2026-12-13T00:34:42"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "UFC 335: Charles Oliveira vs. Diego Lopes (Lightweight, Main Card)",
+   "side": "Y",
+   "entry_price": 0.59,
+   "importo": 5.0,
+   "opened": "2026-12-13T00:15:14"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "UFC 335: Charles Oliveira vs. Diego Lopes (Lightweight, Main Card)",
+   "side": "Y",
+   "entry_price": 0.59,
+   "importo": 5.0,
+   "opened": "2026-12-13T00:15:14"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Bitcoin Up or Down - December 12, 4:00PM-8:00PM ET",
@@ -617,30 +641,6 @@
    "entry_price": 0.66,
    "importo": 5.0,
    "opened": "2026-12-12T17:00:36"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "AI bubble burst by June 30, 2027?",
-   "side": "Y",
-   "entry_price": 0.78,
-   "importo": 5.0,
-   "opened": "2026-12-12T16:45:24"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "AI bubble burst by June 30, 2027?",
-   "side": "N",
-   "entry_price": 0.23,
-   "importo": 5.0,
-   "opened": "2026-12-12T16:45:24"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Bangladesh Tour of South Africa T20s: South Africa vs Bangladesh",
-   "side": "N",
-   "entry_price": 0.47,
-   "importo": 5.0,
-   "opened": "2026-12-12T16:28:34"
   }
  ],
  "ultime_chiuse": [
