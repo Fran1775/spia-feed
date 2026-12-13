@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T04:07:02",
+ "generated_at": "2026-12-13T04:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 171,
-   "aperti": 29,
-   "pnl": -33.48,
-   "rend_medio_pct": 1.62,
-   "t": 0.24,
-   "rend40_pct": 14.47,
-   "t40": 0.75
+   "chiusi": 172,
+   "aperti": 28,
+   "pnl": -53.16,
+   "rend_medio_pct": 1.04,
+   "t": 0.15,
+   "rend40_pct": 13.43,
+   "t40": 0.69
   },
   {
    "id": "a042d572b3",
@@ -645,6 +645,16 @@
  ],
  "ultime_chiuse": [
   {
+   "rule_id": "84fb9952fb",
+   "market_nome": "UFC 335: Sergei Pavlovich vs. Alex Pereira (Heavyweight, Main Card)",
+   "side": "Y",
+   "entry_price": 0.63,
+   "exit_price": 0.01,
+   "pnl": -19.6825,
+   "closed": "2026-12-13T04:27:15",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
    "rule_id": "a042d572b3",
    "market_nome": "UFC 335: King Green vs. Jared Gordon (Catch Weight, Main Card)",
    "side": "N",
@@ -1026,16 +1036,6 @@
   },
   {
    "rule_id": "d3de059f5c",
-   "market_nome": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC - Map 2 Winner",
-   "side": "Y",
-   "entry_price": 0.69,
-   "exit_price": 0.01,
-   "pnl": -4.9275,
-   "closed": "2026-12-12T16:45:23",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
    "market_nome": "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC - Map 2 Winner",
    "side": "Y",
    "entry_price": 0.69,
