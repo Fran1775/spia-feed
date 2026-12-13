@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T06:07:01",
+ "generated_at": "2026-12-13T06:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 172,
-   "aperti": 28,
+   "aperti": 30,
    "pnl": -53.16,
    "rend_medio_pct": 1.04,
    "t": 0.15,
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 555,
-   "aperti": 38,
+   "aperti": 40,
    "pnl": 0.83,
    "rend_medio_pct": 0.03,
    "t": 0.01,
@@ -162,6 +162,38 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the price of Ethereum be above $1,500 on December 13?",
+   "side": "Y",
+   "entry_price": 0.38,
+   "importo": 5.0,
+   "opened": "2026-12-13T06:28:27"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H200 rental price in March 2027 be above $7.00?",
+   "side": "Y",
+   "entry_price": 0.29,
+   "importo": 5.0,
+   "opened": "2026-12-13T06:28:27"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Colts vs. Eagles",
+   "side": "Y",
+   "entry_price": 0.42,
+   "importo": 5.0,
+   "opened": "2026-12-13T06:09:03"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Colts vs. Eagles",
+   "side": "Y",
+   "entry_price": 0.42,
+   "importo": 5.0,
+   "opened": "2026-12-13T06:09:03"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Bitcoin Up or Down on December 13?",
@@ -609,38 +641,6 @@
    "entry_price": 0.41,
    "importo": 5.0,
    "opened": "2026-12-12T17:46:11"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 13?",
-   "side": "Y",
-   "entry_price": 0.13,
-   "importo": 5.0,
-   "opened": "2026-12-12T17:34:12"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,300 and $1,400 on December 14?",
-   "side": "N",
-   "entry_price": 0.88,
-   "importo": 5.0,
-   "opened": "2026-12-12T17:30:13"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be above $60 on December 14?",
-   "side": "N",
-   "entry_price": 0.8,
-   "importo": 5.0,
-   "opened": "2026-12-12T17:26:12"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be between $0.80 and $0.90 on December 14?",
-   "side": "N",
-   "entry_price": 0.7,
-   "importo": 5.0,
-   "opened": "2026-12-12T17:18:12"
   }
  ],
  "ultime_chiuse": [
