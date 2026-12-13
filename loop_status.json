@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T11:37:01",
+ "generated_at": "2026-12-13T12:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 172,
-   "aperti": 31,
+   "aperti": 32,
    "pnl": -53.16,
    "rend_medio_pct": 1.04,
    "t": 0.15,
@@ -162,6 +162,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will OpenAI default before 2028?",
+   "side": "Y",
+   "entry_price": 0.1,
+   "importo": 5.0,
+   "opened": "2026-12-13T11:37:52"
+  },
   {
    "rule_id": "fin_B12",
    "market_nome": "Will the price of Bitcoin be above $46,000 on December 14?",
@@ -633,14 +641,6 @@
    "entry_price": 0.69,
    "importo": 5.0,
    "opened": "2026-12-12T18:12:12"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 13?",
-   "side": "Y",
-   "entry_price": 0.8,
-   "importo": 5.0,
-   "opened": "2026-12-12T18:06:19"
   }
  ],
  "ultime_chiuse": [
