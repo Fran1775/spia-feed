@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T21:37:01",
+ "generated_at": "2026-12-13T22:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 174,
+   "chiusi": 175,
    "aperti": 40,
-   "pnl": -77.47,
-   "rend_medio_pct": -0.1,
-   "t": -0.01,
-   "rend40_pct": 9.9,
-   "t40": 0.5
+   "pnl": -97.47,
+   "rend_medio_pct": -0.67,
+   "t": -0.1,
+   "rend40_pct": 4.9,
+   "t40": 0.25
   },
   {
    "id": "a042d572b3",
@@ -162,6 +162,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Bills vs. Packers: O/U 50.5",
+   "side": "Y",
+   "entry_price": 0.54,
+   "importo": 5.0,
+   "opened": "2026-12-13T21:40:31"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Basquet Coruna vs. Kosner Baskonia",
@@ -633,17 +641,19 @@
    "entry_price": 0.74,
    "importo": 5.0,
    "opened": "2026-12-12T23:56:23"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin Up or Down - December 12, 4:00PM-8:00PM ET",
-   "side": "Y",
-   "entry_price": 0.27,
-   "importo": 5.0,
-   "opened": "2026-12-12T23:56:23"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Spread: Lions (-9.5)",
+   "side": "Y",
+   "entry_price": 0.53,
+   "exit_price": 0.0,
+   "pnl": -20.0,
+   "closed": "2026-12-13T21:40:29",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Bitcoin dip to $44,000 December 7-13?",
@@ -1032,16 +1042,6 @@
    "exit_price": 0.01,
    "pnl": -19.6552,
    "closed": "2026-12-12T23:18:19",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "La Paz: Lucas Da Silva vs Luciano Emanuel Ambrogi",
-   "side": "Y",
-   "entry_price": 0.8,
-   "exit_price": 0.999,
-   "pnl": 1.2438,
-   "closed": "2026-12-12T22:41:50",
    "motivo": "prezzo a fine corsa"
   }
  ]
