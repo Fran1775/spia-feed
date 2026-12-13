@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T17:37:01",
+ "generated_at": "2026-12-13T18:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 51,
+   "chiusi": 52,
    "aperti": 40,
-   "pnl": -48.08,
-   "rend_medio_pct": -6.43,
-   "t": -0.61,
-   "rend40_pct": -13.08,
-   "t40": -1.05
+   "pnl": -43.43,
+   "rend_medio_pct": -5.86,
+   "t": -0.57,
+   "rend40_pct": -13.12,
+   "t40": -1.06
   },
   {
    "id": "fin_B12",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 11,
-   "aperti": 31,
+   "aperti": 32,
    "pnl": -19.6,
    "rend_medio_pct": -35.64,
    "t": -2.01,
@@ -162,6 +162,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Basquet Coruna vs. Kosner Baskonia",
+   "side": "N",
+   "entry_price": 0.77,
+   "importo": 5.0,
+   "opened": "2026-12-13T17:49:23"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 15?",
+   "side": "Y",
+   "entry_price": 0.33,
+   "importo": 5.0,
+   "opened": "2026-12-13T17:44:12"
+  },
   {
    "rule_id": "fin_B12",
    "market_nome": "Will the price of Bitcoin be above $46,000 on December 15?",
@@ -625,25 +641,19 @@
    "entry_price": 0.27,
    "importo": 5.0,
    "opened": "2026-12-12T23:56:23"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "O/U 2.5 Rounds",
-   "side": "N",
-   "entry_price": 0.3,
-   "importo": 5.0,
-   "opened": "2026-12-12T23:56:22"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "O/U 2.5 Rounds",
-   "side": "N",
-   "entry_price": 0.3,
-   "importo": 5.0,
-   "opened": "2026-12-12T23:56:22"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin dip to $44,000 December 7-13?",
+   "side": "N",
+   "entry_price": 0.8,
+   "exit_price": 0.986,
+   "pnl": 4.65,
+   "closed": "2026-12-13T17:49:18",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "fin_A12",
    "market_nome": "Will the price of Bitcoin be above $48,000 on December 13?",
@@ -1031,16 +1041,6 @@
    "entry_price": 0.8,
    "exit_price": 0.999,
    "pnl": 1.2438,
-   "closed": "2026-12-12T22:41:50",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "La Paz: Lucas Da Silva vs Luciano Emanuel Ambrogi",
-   "side": "N",
-   "entry_price": 0.21,
-   "exit_price": 0.01,
-   "pnl": -4.7619,
    "closed": "2026-12-12T22:41:50",
    "motivo": "prezzo a fine corsa"
   }
