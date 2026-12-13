@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T02:07:01",
+ "generated_at": "2026-12-13T02:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 552,
-   "aperti": 35,
+   "aperti": 37,
    "pnl": 15.03,
    "rend_medio_pct": 0.01,
    "t": 0.0,
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 46,
-   "aperti": 38,
+   "aperti": 40,
    "pnl": -71.15,
    "rend_medio_pct": -11.39,
    "t": -1.06,
@@ -162,6 +162,38 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 12, 8:00PM-12:00AM ET",
+   "side": "Y",
+   "entry_price": 0.75,
+   "importo": 5.0,
+   "opened": "2026-12-13T02:31:12"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin Up or Down - December 12, 8:00PM-12:00AM ET",
+   "side": "Y",
+   "entry_price": 0.75,
+   "importo": 5.0,
+   "opened": "2026-12-13T02:31:12"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Charlotte FC be runner-up in the 2026 MLS?",
+   "side": "N",
+   "entry_price": 0.77,
+   "importo": 5.0,
+   "opened": "2026-12-13T02:11:50"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Charlotte FC be runner-up in the 2026 MLS?",
+   "side": "N",
+   "entry_price": 0.77,
+   "importo": 5.0,
+   "opened": "2026-12-13T02:11:50"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 14?",
@@ -609,38 +641,6 @@
    "entry_price": 0.79,
    "importo": 5.0,
    "opened": "2026-12-12T17:08:14"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 14?",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 5.0,
-   "opened": "2026-12-12T17:08:13"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 14?",
-   "side": "Y",
-   "entry_price": 0.35,
-   "importo": 5.0,
-   "opened": "2026-12-12T17:00:37"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 14?",
-   "side": "Y",
-   "entry_price": 0.6,
-   "importo": 5.0,
-   "opened": "2026-12-12T17:00:37"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 14?",
-   "side": "Y",
-   "entry_price": 0.6,
-   "importo": 5.0,
-   "opened": "2026-12-12T17:00:37"
   }
  ],
  "ultime_chiuse": [
