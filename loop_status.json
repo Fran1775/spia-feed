@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T22:07:02",
+ "generated_at": "2026-12-14T22:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 570,
+   "chiusi": 571,
    "aperti": 40,
-   "pnl": 39.37,
-   "rend_medio_pct": 0.21,
-   "t": 0.05,
-   "rend40_pct": -5.92,
-   "t40": -0.35
+   "pnl": 34.47,
+   "rend_medio_pct": 0.04,
+   "t": 0.01,
+   "rend40_pct": -9.9,
+   "t40": -0.58
   },
   {
    "id": "d3de059f5c",
@@ -163,18 +163,18 @@
  ],
  "aperte": [
   {
+   "rule_id": "a042d572b3",
+   "market_nome": "Blumenau: Enzo Camargo Lima vs Bruno Malacarne",
+   "side": "N",
+   "entry_price": 0.88,
+   "importo": 5.0,
+   "opened": "2026-12-14T22:21:23"
+  },
+  {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
    "side": "Y",
    "entry_price": 0.73,
-   "importo": 5.0,
-   "opened": "2026-12-14T22:02:58"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "La Paz 2: Juan Pablo Ficovich vs Juan Sebastian Gomez",
-   "side": "N",
-   "entry_price": 0.52,
    "importo": 5.0,
    "opened": "2026-12-14T22:02:58"
   },
@@ -645,6 +645,16 @@
  ],
  "ultime_chiuse": [
   {
+   "rule_id": "a042d572b3",
+   "market_nome": "La Paz 2: Juan Pablo Ficovich vs Juan Sebastian Gomez",
+   "side": "N",
+   "entry_price": 0.52,
+   "exit_price": 0.01,
+   "pnl": -4.9038,
+   "closed": "2026-12-14T22:21:22",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
    "rule_id": "d3de059f5c",
    "market_nome": "Iran full airspace closure by December 15, 2026?",
    "side": "N",
@@ -1033,16 +1043,6 @@
    "pnl": 0.814,
    "closed": "2026-12-14T17:02:13",
    "motivo": "risoluzione (candela Binance 1448.62)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be above $55 on December 14?",
-   "side": "Y",
-   "entry_price": 0.85,
-   "exit_price": 1.0,
-   "pnl": 0.8824,
-   "closed": "2026-12-14T17:02:12",
-   "motivo": "risoluzione (candela Binance 57.17)"
   }
  ]
 }
