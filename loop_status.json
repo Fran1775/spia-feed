@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T04:07:01",
+ "generated_at": "2026-12-14T04:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 54,
-   "aperti": 39,
+   "aperti": 40,
    "pnl": -40.58,
    "rend_medio_pct": -4.59,
    "t": -0.46,
@@ -162,6 +162,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Nepal vs Canada",
+   "side": "Y",
+   "entry_price": 0.77,
+   "importo": 5.0,
+   "opened": "2026-12-14T04:31:48"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Bkk Radnicki Belgrade vs. Kk Tamis",
@@ -628,14 +636,6 @@
   },
   {
    "rule_id": "84fb9952fb",
-   "market_nome": "Colts vs. Eagles",
-   "side": "Y",
-   "entry_price": 0.42,
-   "importo": 5.0,
-   "opened": "2026-12-13T06:09:03"
-  },
-  {
-   "rule_id": "a042d572b3",
    "market_nome": "Colts vs. Eagles",
    "side": "Y",
    "entry_price": 0.42,
