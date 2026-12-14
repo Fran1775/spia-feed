@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T01:37:01",
+ "generated_at": "2026-12-14T02:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 11,
-   "aperti": 36,
+   "aperti": 37,
    "pnl": -19.6,
    "rend_medio_pct": -35.64,
    "t": -2.01,
@@ -162,6 +162,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 15?",
+   "side": "N",
+   "entry_price": 0.65,
+   "importo": 5.0,
+   "opened": "2026-12-14T01:58:12"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Anthropic (ANT) 2027 revenue be above $140B?",
@@ -633,14 +641,6 @@
    "entry_price": 0.44,
    "importo": 5.0,
    "opened": "2026-12-13T05:02:12"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
-   "side": "Y",
-   "entry_price": 0.67,
-   "importo": 5.0,
-   "opened": "2026-12-13T04:47:36"
   }
  ],
  "ultime_chiuse": [
