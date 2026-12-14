@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T11:37:01",
+ "generated_at": "2026-12-14T12:07:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 564,
+   "chiusi": 565,
    "aperti": 40,
-   "pnl": -5.99,
-   "rend_medio_pct": -0.32,
-   "t": -0.08,
-   "rend40_pct": -14.13,
-   "t40": -0.92
+   "pnl": -10.99,
+   "rend_medio_pct": -0.5,
+   "t": -0.12,
+   "rend40_pct": -19.45,
+   "t40": -1.29
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 56,
+   "chiusi": 57,
    "aperti": 40,
-   "pnl": -35.81,
-   "rend_medio_pct": -2.72,
-   "t": -0.28,
-   "rend40_pct": -2.85,
-   "t40": -0.24
+   "pnl": -40.81,
+   "rend_medio_pct": -4.43,
+   "t": -0.45,
+   "rend40_pct": -6.27,
+   "t40": -0.52
   },
   {
    "id": "fin_B12",
@@ -162,6 +162,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Ethereum Up or Down on December 14?",
+   "side": "N",
+   "entry_price": 0.71,
+   "importo": 5.0,
+   "opened": "2026-12-14T11:59:32"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Ethereum Up or Down on December 14?",
+   "side": "N",
+   "entry_price": 0.71,
+   "importo": 5.0,
+   "opened": "2026-12-14T11:59:32"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Elon Musk post 65-89 tweets from December 12 to December 14, 2026?",
@@ -625,25 +641,29 @@
    "entry_price": 0.808,
    "importo": 5.0,
    "opened": "2026-12-13T13:13:25"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "KK Crvena Zvezda vs. Borac",
-   "side": "Y",
-   "entry_price": 0.52,
-   "importo": 5.0,
-   "opened": "2026-12-13T13:13:25"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Nottingham Forest FC win on 2026-12-13?",
-   "side": "Y",
-   "entry_price": 0.46,
-   "importo": 5.0,
-   "opened": "2026-12-13T12:54:56"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Spread: Hornets (-1.5)",
+   "side": "N",
+   "entry_price": 0.51,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-14T11:59:31",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Spread: Hornets (-1.5)",
+   "side": "N",
+   "entry_price": 0.51,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-14T11:39:54",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Ethereum reach $1,500 December 7-13?",
@@ -1022,26 +1042,6 @@
    "exit_price": 0.98,
    "pnl": 17.6923,
    "closed": "2026-12-13T14:45:31",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down - December 12, 8:00PM-12:00AM ET",
-   "side": "Y",
-   "entry_price": 0.75,
-   "exit_price": 0.992,
-   "pnl": 1.6134,
-   "closed": "2026-12-13T04:47:36",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin Up or Down - December 12, 8:00PM-12:00AM ET",
-   "side": "Y",
-   "entry_price": 0.75,
-   "exit_price": 0.992,
-   "pnl": 1.6134,
-   "closed": "2026-12-13T04:47:36",
    "motivo": "prezzo a fine corsa"
   }
  ]
