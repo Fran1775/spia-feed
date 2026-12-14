@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T08:07:01",
+ "generated_at": "2026-12-14T08:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 54,
+   "chiusi": 55,
    "aperti": 40,
-   "pnl": -40.58,
-   "rend_medio_pct": -4.59,
-   "t": -0.46,
-   "rend40_pct": -6.73,
-   "t40": -0.56
+   "pnl": -39.14,
+   "rend_medio_pct": -3.98,
+   "t": -0.4,
+   "rend40_pct": -3.54,
+   "t40": -0.3
   },
   {
    "id": "fin_B12",
@@ -163,6 +163,14 @@
  ],
  "aperte": [
   {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 14, 3:15AM-3:30AM ET",
+   "side": "N",
+   "entry_price": 0.84,
+   "importo": 5.0,
+   "opened": "2026-12-14T08:24:00"
+  },
+  {
    "rule_id": "fin_B12",
    "market_nome": "Will the price of XRP be above $0.80 on December 15?",
    "side": "N",
@@ -185,14 +193,6 @@
    "entry_price": 0.68,
    "importo": 5.0,
    "opened": "2026-12-14T07:22:12"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Nepal vs Canada",
-   "side": "Y",
-   "entry_price": 0.77,
-   "importo": 5.0,
-   "opened": "2026-12-14T04:31:48"
   },
   {
    "rule_id": "a042d572b3",
@@ -646,6 +646,16 @@
  "ultime_chiuse": [
   {
    "rule_id": "d3de059f5c",
+   "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Nepal vs Canada",
+   "side": "Y",
+   "entry_price": 0.77,
+   "exit_price": 0.992,
+   "pnl": 1.4416,
+   "closed": "2026-12-14T08:24:00",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
    "market_nome": "Will Bitcoin dip to $46,000 December 7-13?",
    "side": "N",
    "entry_price": 0.73,
@@ -1032,16 +1042,6 @@
    "exit_price": 0.999,
    "pnl": 4.0818,
    "closed": "2026-12-13T03:29:19",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Warriors vs. Cavaliers",
-   "side": "N",
-   "entry_price": 0.57,
-   "exit_price": 0.003,
-   "pnl": -19.8947,
-   "closed": "2026-12-13T03:29:18",
    "motivo": "prezzo a fine corsa"
   }
  ]
