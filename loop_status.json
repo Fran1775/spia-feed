@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T12:07:02",
+ "generated_at": "2026-12-14T12:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 57,
+   "chiusi": 58,
    "aperti": 40,
-   "pnl": -40.81,
-   "rend_medio_pct": -4.43,
-   "t": -0.45,
-   "rend40_pct": -6.27,
-   "t40": -0.52
+   "pnl": -36.0,
+   "rend_medio_pct": -2.69,
+   "t": -0.28,
+   "rend40_pct": -4.65,
+   "t40": -0.38
   },
   {
    "id": "fin_B12",
@@ -153,7 +153,7 @@
     "vol": "A"
    },
    "chiusi": 10,
-   "aperti": 1,
+   "aperti": 2,
    "pnl": -39.8,
    "rend_medio_pct": -79.59,
    "t": -4.11,
@@ -162,6 +162,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "US x Iran effective ceasefire continues through December 15, 2026?",
+   "side": "N",
+   "entry_price": 0.36,
+   "importo": 5.0,
+   "opened": "2026-12-14T12:19:05"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 14?",
+   "side": "Y",
+   "entry_price": 0.69,
+   "importo": 5.0,
+   "opened": "2026-12-14T12:16:21"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Ethereum Up or Down on December 14?",
@@ -625,25 +641,19 @@
    "entry_price": 0.49,
    "importo": 5.0,
    "opened": "2026-12-13T15:04:06"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Partizan vs. Spartak Subotica",
-   "side": "Y",
-   "entry_price": 0.51,
-   "importo": 5.0,
-   "opened": "2026-12-13T14:08:13"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Kai Cenat's Marvel marathon peak viewers be between 110,000 and 129,999?",
-   "side": "Y",
-   "entry_price": 0.808,
-   "importo": 5.0,
-   "opened": "2026-12-13T13:13:25"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Spread: Timberwolves (-1.5)",
+   "side": "Y",
+   "entry_price": 0.51,
+   "exit_price": 1.0,
+   "pnl": 4.8039,
+   "closed": "2026-12-14T12:19:05",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Spread: Hornets (-1.5)",
@@ -1032,16 +1042,6 @@
    "exit_price": 0.009,
    "pnl": -19.3857,
    "closed": "2026-12-13T14:45:32",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will FURIA Win the PGL Major Singapore 2026?",
-   "side": "Y",
-   "entry_price": 0.52,
-   "exit_price": 0.98,
-   "pnl": 17.6923,
-   "closed": "2026-12-13T14:45:31",
    "motivo": "prezzo a fine corsa"
   }
  ]
