@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:37:01",
+ "generated_at": "2026-12-14T19:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 63,
+   "chiusi": 64,
    "aperti": 40,
-   "pnl": -31.24,
-   "rend_medio_pct": -0.97,
-   "t": -0.1,
-   "rend40_pct": -1.05,
-   "t40": -0.09
+   "pnl": -29.4,
+   "rend_medio_pct": -0.38,
+   "t": -0.04,
+   "rend40_pct": -1.2,
+   "t40": -0.11
   },
   {
    "id": "fin_B12",
@@ -164,11 +164,11 @@
  "aperte": [
   {
    "rule_id": "d3de059f5c",
-   "market_nome": "Guanzate: Federico Arnaboldi vs Benjamin Willwerth",
+   "market_nome": "Will Avengers: Doomsday be the top grossing movie of 2026?",
    "side": "N",
-   "entry_price": 0.73,
+   "entry_price": 0.707,
    "importo": 5.0,
-   "opened": "2026-12-14T18:14:50"
+   "opened": "2026-12-14T18:51:46"
   },
   {
    "rule_id": "fin_B08",
@@ -646,6 +646,16 @@
  "ultime_chiuse": [
   {
    "rule_id": "d3de059f5c",
+   "market_nome": "Guanzate: Federico Arnaboldi vs Benjamin Willwerth",
+   "side": "N",
+   "entry_price": 0.73,
+   "exit_price": 0.999,
+   "pnl": 1.8425,
+   "closed": "2026-12-14T18:51:46",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
    "market_nome": "Counter-Strike: Team Nemesis vs Sökerorg (BO3) - ESL Challenger League Europe Finals Playoffs",
    "side": "N",
    "entry_price": 0.697,
@@ -1026,16 +1036,6 @@
   },
   {
    "rule_id": "d3de059f5c",
-   "market_nome": "Ethereum Up or Down on December 14?",
-   "side": "N",
-   "entry_price": 0.71,
-   "exit_price": 0.996,
-   "pnl": 2.0141,
-   "closed": "2026-12-14T17:00:07",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
    "market_nome": "Ethereum Up or Down on December 14?",
    "side": "N",
    "entry_price": 0.71,
