@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T13:37:01",
+ "generated_at": "2026-12-14T14:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 566,
+   "chiusi": 567,
    "aperti": 40,
-   "pnl": -6.19,
-   "rend_medio_pct": -0.32,
-   "t": -0.08,
-   "rend40_pct": -17.05,
-   "t40": -1.11
+   "pnl": 1.96,
+   "rend_medio_pct": -0.04,
+   "t": -0.01,
+   "rend40_pct": -12.76,
+   "t40": -0.8
   },
   {
    "id": "d3de059f5c",
@@ -164,11 +164,11 @@
  "aperte": [
   {
    "rule_id": "a042d572b3",
-   "market_nome": "Limoges: Jenny Lim vs Lucrezia Stefanini",
-   "side": "Y",
-   "entry_price": 0.38,
+   "market_nome": "Will Anthropic (ANT) 2027 revenue be above $140B?",
+   "side": "N",
+   "entry_price": 0.52,
    "importo": 5.0,
-   "opened": "2026-12-14T12:38:10"
+   "opened": "2026-12-14T13:53:52"
   },
   {
    "rule_id": "d3de059f5c",
@@ -646,6 +646,16 @@
  "ultime_chiuse": [
   {
    "rule_id": "a042d572b3",
+   "market_nome": "Limoges: Jenny Lim vs Lucrezia Stefanini",
+   "side": "Y",
+   "entry_price": 0.38,
+   "exit_price": 0.999,
+   "pnl": 8.1447,
+   "closed": "2026-12-14T13:53:52",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
    "market_nome": "Spread: Timberwolves (-1.5)",
    "side": "Y",
    "entry_price": 0.51,
@@ -1026,16 +1036,6 @@
   },
   {
    "rule_id": "84fb9952fb",
-   "market_nome": "Will AFC Bournemouth win on 2026-12-13?",
-   "side": "Y",
-   "entry_price": 0.18,
-   "exit_price": 0.003,
-   "pnl": -4.9167,
-   "closed": "2026-12-13T15:22:42",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
    "market_nome": "Will AFC Bournemouth win on 2026-12-13?",
    "side": "Y",
    "entry_price": 0.18,
