@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T17:07:01",
+ "generated_at": "2026-12-14T17:37:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 177,
+   "chiusi": 178,
    "aperti": 40,
-   "pnl": -122.17,
-   "rend_medio_pct": -1.76,
-   "t": -0.26,
-   "rend40_pct": 1.72,
-   "t40": 0.09
+   "pnl": -121.01,
+   "rend_medio_pct": -1.62,
+   "t": -0.24,
+   "rend40_pct": 2.16,
+   "t40": 0.11
   },
   {
    "id": "a042d572b3",
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 62,
-   "aperti": 38,
+   "aperti": 40,
    "pnl": -26.25,
    "rend_medio_pct": 0.62,
    "t": 0.07,
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 30,
-   "aperti": 19,
+   "aperti": 20,
    "pnl": 11.56,
    "rend_medio_pct": 7.7,
    "t": 0.68,
@@ -162,6 +162,38 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 16?",
+   "side": "Y",
+   "entry_price": 0.54,
+   "importo": 5.0,
+   "opened": "2026-12-14T17:20:14"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Elon Musk post 300-319 tweets from December 8 to December 15, 2026?",
+   "side": "Y",
+   "entry_price": 0.46,
+   "importo": 5.0,
+   "opened": "2026-12-14T17:18:22"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Counter-Strike: Team Nemesis vs Sökerorg (BO3) - ESL Challenger League Europe Finals Playoffs",
+   "side": "N",
+   "entry_price": 0.697,
+   "importo": 5.0,
+   "opened": "2026-12-14T17:18:21"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Saudi Arabia recognize Israel by December 31, 2027?",
+   "side": "Y",
+   "entry_price": 0.2,
+   "importo": 5.0,
+   "opened": "2026-12-14T17:18:21"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 16?",
@@ -609,41 +641,19 @@
    "entry_price": 0.49,
    "importo": 5.0,
    "opened": "2026-12-13T15:04:06"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Partizan vs. Spartak Subotica",
-   "side": "Y",
-   "entry_price": 0.51,
-   "importo": 5.0,
-   "opened": "2026-12-13T14:08:13"
-  },
+  }
+ ],
+ "ultime_chiuse": [
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Kai Cenat's Marvel marathon peak viewers be between 110,000 and 129,999?",
    "side": "Y",
    "entry_price": 0.808,
-   "importo": 5.0,
-   "opened": "2026-12-13T13:13:25"
+   "exit_price": 0.995,
+   "pnl": 1.1572,
+   "closed": "2026-12-14T17:18:21",
+   "motivo": "prezzo a fine corsa"
   },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "KK Crvena Zvezda vs. Borac",
-   "side": "Y",
-   "entry_price": 0.52,
-   "importo": 5.0,
-   "opened": "2026-12-13T13:13:25"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Nottingham Forest FC win on 2026-12-13?",
-   "side": "Y",
-   "entry_price": 0.46,
-   "importo": 5.0,
-   "opened": "2026-12-13T12:54:56"
-  }
- ],
- "ultime_chiuse": [
   {
    "rule_id": "fin_A12",
    "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 14?",
@@ -1032,16 +1042,6 @@
    "exit_price": 0.998,
    "pnl": 1.3975,
    "closed": "2026-12-14T17:00:07",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Elon Musk post 65-89 tweets from December 12 to December 14, 2026?",
-   "side": "Y",
-   "entry_price": 0.49,
-   "exit_price": 0.991,
-   "pnl": 5.1123,
-   "closed": "2026-12-14T16:41:38",
    "motivo": "prezzo a fine corsa"
   }
  ]
