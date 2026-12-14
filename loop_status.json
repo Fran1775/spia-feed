@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T02:07:01",
+ "generated_at": "2026-12-14T02:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 562,
+   "chiusi": 563,
    "aperti": 40,
-   "pnl": -2.77,
-   "rend_medio_pct": -0.21,
-   "t": -0.05,
-   "rend40_pct": -16.19,
-   "t40": -1.06
+   "pnl": -0.99,
+   "rend_medio_pct": -0.14,
+   "t": -0.03,
+   "rend40_pct": -13.93,
+   "t40": -0.91
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 53,
-   "aperti": 40,
-   "pnl": -42.35,
-   "rend_medio_pct": -5.35,
-   "t": -0.52,
-   "rend40_pct": -10.08,
-   "t40": -0.82
+   "chiusi": 54,
+   "aperti": 39,
+   "pnl": -40.58,
+   "rend_medio_pct": -4.59,
+   "t": -0.46,
+   "rend40_pct": -6.73,
+   "t40": -0.56
   },
   {
    "id": "fin_B12",
@@ -162,6 +162,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bkk Radnicki Belgrade vs. Kk Tamis",
+   "side": "N",
+   "entry_price": 0.51,
+   "importo": 5.0,
+   "opened": "2026-12-14T02:35:07"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Bitcoin be above $48,000 on December 15?",
@@ -633,17 +641,29 @@
    "entry_price": 0.42,
    "importo": 5.0,
    "opened": "2026-12-13T06:09:03"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 14?",
-   "side": "Y",
-   "entry_price": 0.44,
-   "importo": 5.0,
-   "opened": "2026-12-13T05:02:12"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin dip to $46,000 December 7-13?",
+   "side": "N",
+   "entry_price": 0.73,
+   "exit_price": 0.989,
+   "pnl": 1.774,
+   "closed": "2026-12-14T02:35:06",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin dip to $46,000 December 7-13?",
+   "side": "N",
+   "entry_price": 0.73,
+   "exit_price": 0.989,
+   "pnl": 1.774,
+   "closed": "2026-12-14T02:35:06",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Ethereum dip to $1,400 December 7-13?",
@@ -1022,26 +1042,6 @@
    "exit_price": 0.003,
    "pnl": -19.8947,
    "closed": "2026-12-13T03:29:18",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Warriors vs. Cavaliers",
-   "side": "Y",
-   "entry_price": 0.44,
-   "exit_price": 0.993,
-   "pnl": 6.2841,
-   "closed": "2026-12-13T03:29:18",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "UFC 335: John Yannis vs. Malcolm Wellmaker (Featherweight, Early Prelims)",
-   "side": "Y",
-   "entry_price": 0.41,
-   "exit_price": 0.999,
-   "pnl": 7.1829,
-   "closed": "2026-12-12T23:56:22",
    "motivo": "prezzo a fine corsa"
   }
  ]
