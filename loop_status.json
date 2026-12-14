@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T07:07:01",
+ "generated_at": "2026-12-14T07:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 0,
-   "aperti": 23,
+   "aperti": 26,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -162,6 +162,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of XRP be above $0.80 on December 15?",
+   "side": "N",
+   "entry_price": 0.67,
+   "importo": 5.0,
+   "opened": "2026-12-14T07:28:12"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 15?",
+   "side": "N",
+   "entry_price": 0.6,
+   "importo": 5.0,
+   "opened": "2026-12-14T07:28:12"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 14?",
+   "side": "N",
+   "entry_price": 0.68,
+   "importo": 5.0,
+   "opened": "2026-12-14T07:22:12"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Nepal vs Canada",
@@ -617,30 +641,6 @@
    "entry_price": 0.31,
    "importo": 5.0,
    "opened": "2026-12-13T10:20:41"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $50,000 and $52,000 on December 14?",
-   "side": "N",
-   "entry_price": 0.84,
-   "importo": 5.0,
-   "opened": "2026-12-13T08:12:11"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H200 rental price in March 2027 be above $7.00?",
-   "side": "Y",
-   "entry_price": 0.29,
-   "importo": 5.0,
-   "opened": "2026-12-13T06:28:27"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Colts vs. Eagles",
-   "side": "Y",
-   "entry_price": 0.42,
-   "importo": 5.0,
-   "opened": "2026-12-13T06:09:03"
   }
  ],
  "ultime_chiuse": [
