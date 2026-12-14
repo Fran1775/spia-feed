@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:07:01",
+ "generated_at": "2026-12-14T18:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,12 +95,12 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 62,
+   "chiusi": 63,
    "aperti": 40,
-   "pnl": -26.25,
-   "rend_medio_pct": 0.62,
-   "t": 0.07,
-   "rend40_pct": -1.06,
+   "pnl": -31.24,
+   "rend_medio_pct": -0.97,
+   "t": -0.1,
+   "rend40_pct": -1.05,
    "t40": -0.09
   },
   {
@@ -163,6 +163,14 @@
  ],
  "aperte": [
   {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Guanzate: Federico Arnaboldi vs Benjamin Willwerth",
+   "side": "N",
+   "entry_price": 0.73,
+   "importo": 5.0,
+   "opened": "2026-12-14T18:14:50"
+  },
+  {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 16?",
    "side": "Y",
@@ -177,14 +185,6 @@
    "entry_price": 0.46,
    "importo": 5.0,
    "opened": "2026-12-14T17:18:22"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Counter-Strike: Team Nemesis vs Sökerorg (BO3) - ESL Challenger League Europe Finals Playoffs",
-   "side": "N",
-   "entry_price": 0.697,
-   "importo": 5.0,
-   "opened": "2026-12-14T17:18:21"
   },
   {
    "rule_id": "84fb9952fb",
@@ -645,6 +645,16 @@
  ],
  "ultime_chiuse": [
   {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Counter-Strike: Team Nemesis vs Sökerorg (BO3) - ESL Challenger League Europe Finals Playoffs",
+   "side": "N",
+   "entry_price": 0.697,
+   "exit_price": 0.002,
+   "pnl": -4.9857,
+   "closed": "2026-12-14T18:14:49",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Kai Cenat's Marvel marathon peak viewers be between 110,000 and 129,999?",
    "side": "Y",
@@ -1031,16 +1041,6 @@
    "entry_price": 0.71,
    "exit_price": 0.996,
    "pnl": 2.0141,
-   "closed": "2026-12-14T17:00:07",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down - December 14, 11:00AM-12:00PM ET",
-   "side": "N",
-   "entry_price": 0.78,
-   "exit_price": 0.998,
-   "pnl": 1.3975,
    "closed": "2026-12-14T17:00:07",
    "motivo": "prezzo a fine corsa"
   }
