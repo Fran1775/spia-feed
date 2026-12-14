@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T22:37:01",
+ "generated_at": "2026-12-14T23:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 571,
+   "chiusi": 572,
    "aperti": 40,
-   "pnl": 34.47,
-   "rend_medio_pct": 0.04,
-   "t": 0.01,
-   "rend40_pct": -9.9,
-   "t40": -0.58
+   "pnl": 35.15,
+   "rend_medio_pct": 0.07,
+   "t": 0.02,
+   "rend40_pct": -7.11,
+   "t40": -0.42
   },
   {
    "id": "d3de059f5c",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 15,
-   "aperti": 12,
+   "aperti": 13,
    "pnl": 25.5,
    "rend_medio_pct": 33.99,
    "t": 2.52,
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 30,
-   "aperti": 20,
+   "aperti": 21,
    "pnl": 11.56,
    "rend_medio_pct": 7.7,
    "t": 0.68,
@@ -163,12 +163,28 @@
  ],
  "aperte": [
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Blumenau: Enzo Camargo Lima vs Bruno Malacarne",
-   "side": "N",
-   "entry_price": 0.88,
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $44,000 on December 15?",
+   "side": "Y",
+   "entry_price": 0.752,
    "importo": 5.0,
-   "opened": "2026-12-14T22:21:23"
+   "opened": "2026-12-14T22:58:12"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 15?",
+   "side": "Y",
+   "entry_price": 0.45,
+   "importo": 5.0,
+   "opened": "2026-12-14T22:48:11"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "76ers vs. Magic",
+   "side": "Y",
+   "entry_price": 0.54,
+   "importo": 5.0,
+   "opened": "2026-12-14T22:39:57"
   },
   {
    "rule_id": "d3de059f5c",
@@ -625,25 +641,19 @@
    "entry_price": 0.7,
    "importo": 5.0,
    "opened": "2026-12-13T15:59:35"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Titans vs. Lions",
-   "side": "Y",
-   "entry_price": 0.19,
-   "importo": 5.0,
-   "opened": "2026-12-13T15:41:26"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Titans vs. Lions: O/U 54.5",
-   "side": "Y",
-   "entry_price": 0.49,
-   "importo": 5.0,
-   "opened": "2026-12-13T15:22:43"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Blumenau: Enzo Camargo Lima vs Bruno Malacarne",
+   "side": "N",
+   "entry_price": 0.88,
+   "exit_price": 0.999,
+   "pnl": 0.6761,
+   "closed": "2026-12-14T22:39:57",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "La Paz 2: Juan Pablo Ficovich vs Juan Sebastian Gomez",
@@ -1033,16 +1043,6 @@
    "pnl": 2.5758,
    "closed": "2026-12-14T17:02:14",
    "motivo": "risoluzione (candela Binance 0.7669)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be above $1,400 on December 14?",
-   "side": "Y",
-   "entry_price": 0.86,
-   "exit_price": 1.0,
-   "pnl": 0.814,
-   "closed": "2026-12-14T17:02:13",
-   "motivo": "risoluzione (candela Binance 1448.62)"
   }
  ]
 }
