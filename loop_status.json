@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T09:07:01",
+ "generated_at": "2026-12-14T09:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 0,
-   "aperti": 26,
+   "aperti": 27,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -162,6 +162,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 14?",
+   "side": "N",
+   "entry_price": 0.8,
+   "importo": 5.0,
+   "opened": "2026-12-14T09:34:12"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Bitcoin Up or Down - December 14, 3:15AM-3:30AM ET",
@@ -633,14 +641,6 @@
    "entry_price": 0.84,
    "importo": 5.0,
    "opened": "2026-12-13T10:30:14"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Rams vs. 49ers",
-   "side": "Y",
-   "entry_price": 0.31,
-   "importo": 5.0,
-   "opened": "2026-12-13T10:20:41"
   }
  ],
  "ultime_chiuse": [
