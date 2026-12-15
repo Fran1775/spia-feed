@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T19:07:01",
+ "generated_at": "2026-12-15T19:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 577,
+   "chiusi": 578,
    "aperti": 40,
-   "pnl": 23.55,
-   "rend_medio_pct": -0.22,
-   "t": -0.05,
-   "rend40_pct": -6.31,
-   "t40": -0.37
+   "pnl": 25.44,
+   "rend_medio_pct": -0.15,
+   "t": -0.04,
+   "rend40_pct": -9.27,
+   "t40": -0.56
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 74,
+   "chiusi": 75,
    "aperti": 40,
-   "pnl": -34.86,
-   "rend_medio_pct": 2.17,
-   "t": 0.25,
-   "rend40_pct": 11.8,
-   "t40": 1.0
+   "pnl": -32.97,
+   "rend_medio_pct": 2.65,
+   "t": 0.31,
+   "rend40_pct": 15.21,
+   "t40": 1.33
   },
   {
    "id": "fin_B12",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 53,
-   "aperti": 9,
+   "aperti": 10,
    "pnl": -5.07,
    "rend_medio_pct": -1.91,
    "t": -0.22,
@@ -162,6 +162,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be above $1,500 on December 17?",
+   "side": "Y",
+   "entry_price": 0.09,
+   "importo": 5.0,
+   "opened": "2026-12-15T19:28:11"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Jaguars vs. Texans",
+   "side": "Y",
+   "entry_price": 0.37,
+   "importo": 5.0,
+   "opened": "2026-12-15T19:13:50"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin reach $48,000 December 14-20?",
+   "side": "N",
+   "entry_price": 0.54,
+   "importo": 5.0,
+   "opened": "2026-12-15T19:13:50"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 17?",
@@ -209,22 +233,6 @@
    "entry_price": 0.13,
    "importo": 5.0,
    "opened": "2026-12-15T14:35:39"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
-   "side": "Y",
-   "entry_price": 0.725,
-   "importo": 5.0,
-   "opened": "2026-12-15T14:18:21"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
-   "side": "Y",
-   "entry_price": 0.725,
-   "importo": 5.0,
-   "opened": "2026-12-15T14:18:21"
   },
   {
    "rule_id": "d3de059f5c",
@@ -633,17 +641,29 @@
    "entry_price": 0.67,
    "importo": 5.0,
    "opened": "2026-12-13T04:47:36"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
-   "side": "Y",
-   "entry_price": 0.27,
-   "importo": 5.0,
-   "opened": "2026-12-13T02:50:22"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
+   "side": "Y",
+   "entry_price": 0.725,
+   "exit_price": 0.999,
+   "pnl": 1.8897,
+   "closed": "2026-12-15T19:13:49",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
+   "side": "Y",
+   "entry_price": 0.725,
+   "exit_price": 0.999,
+   "pnl": 1.8897,
+   "closed": "2026-12-15T19:13:49",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "fin_A12",
    "market_nome": "Will the price of Ethereum be above $1,400 on December 15?",
@@ -1022,26 +1042,6 @@
    "exit_price": 0.0,
    "pnl": -5.0,
    "closed": "2026-12-15T17:02:14",
-   "motivo": "risoluzione (candela Binance 1384.99)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,300 and $1,400 on December 15?",
-   "side": "N",
-   "entry_price": 0.86,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-15T17:02:13",
-   "motivo": "risoluzione (candela Binance 1384.99)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be above $1,400 on December 15?",
-   "side": "Y",
-   "entry_price": 0.83,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-15T17:02:12",
    "motivo": "risoluzione (candela Binance 1384.99)"
   }
  ]
