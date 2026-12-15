@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T11:37:01",
+ "generated_at": "2026-12-15T12:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 68,
+   "chiusi": 69,
    "aperti": 40,
-   "pnl": -46.9,
-   "rend_medio_pct": -1.18,
-   "t": -0.13,
-   "rend40_pct": 4.15,
-   "t40": 0.37
+   "pnl": -43.44,
+   "rend_medio_pct": -0.16,
+   "t": -0.02,
+   "rend40_pct": 8.33,
+   "t40": 0.75
   },
   {
    "id": "fin_B12",
@@ -162,6 +162,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 15?",
+   "side": "N",
+   "entry_price": 0.71,
+   "importo": 5.0,
+   "opened": "2026-12-15T11:40:13"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the price of Bitcoin be above $46,000 on December 15?",
@@ -633,17 +641,19 @@
    "entry_price": 0.77,
    "importo": 5.0,
    "opened": "2026-12-13T17:49:23"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 15?",
-   "side": "Y",
-   "entry_price": 0.33,
-   "importo": 5.0,
-   "opened": "2026-12-13T17:44:12"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
+   "side": "Y",
+   "entry_price": 0.59,
+   "exit_price": 0.998,
+   "pnl": 3.4577,
+   "closed": "2026-12-15T11:40:10",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Russia x Ukraine prisoner exchange by December 15, 2026?",
@@ -1033,16 +1043,6 @@
    "pnl": 0.9524,
    "closed": "2026-12-14T17:02:20",
    "motivo": "risoluzione (candela Binance 1448.62)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be between $50 and $60 on December 14?",
-   "side": "Y",
-   "entry_price": 0.79,
-   "exit_price": 1.0,
-   "pnl": 1.3291,
-   "closed": "2026-12-14T17:02:19",
-   "motivo": "risoluzione (candela Binance 57.17)"
   }
  ]
 }
