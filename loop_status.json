@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T06:37:01",
+ "generated_at": "2026-12-15T07:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 15,
-   "aperti": 14,
+   "aperti": 19,
    "pnl": 25.5,
    "rend_medio_pct": 33.99,
    "t": 2.52,
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 30,
-   "aperti": 29,
+   "aperti": 31,
    "pnl": 11.56,
    "rend_medio_pct": 7.7,
    "t": 0.68,
@@ -153,7 +153,7 @@
     "vol": "A"
    },
    "chiusi": 12,
-   "aperti": 1,
+   "aperti": 4,
    "pnl": -42.55,
    "rend_medio_pct": -70.92,
    "t": -3.71,
@@ -162,6 +162,86 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be above $40,000 on December 16?",
+   "side": "Y",
+   "entry_price": 0.864,
+   "importo": 5.0,
+   "opened": "2026-12-15T06:56:12"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Ethereum be between $1,300 and $1,400 on December 15?",
+   "side": "Y",
+   "entry_price": 0.69,
+   "importo": 5.0,
+   "opened": "2026-12-15T06:54:12"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be above $42,000 on December 15?",
+   "side": "Y",
+   "entry_price": 0.809,
+   "importo": 5.0,
+   "opened": "2026-12-15T06:50:13"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be above $1,300 on December 15?",
+   "side": "Y",
+   "entry_price": 0.879,
+   "importo": 5.0,
+   "opened": "2026-12-15T06:50:13"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be between $1,300 and $1,400 on December 16?",
+   "side": "Y",
+   "entry_price": 0.48,
+   "importo": 5.0,
+   "opened": "2026-12-15T06:48:15"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be above $42,000 on December 16?",
+   "side": "Y",
+   "entry_price": 0.726,
+   "importo": 5.0,
+   "opened": "2026-12-15T06:48:14"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be between $42,000 and $44,000 on December 15?",
+   "side": "Y",
+   "entry_price": 0.381,
+   "importo": 5.0,
+   "opened": "2026-12-15T06:46:11"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be between $42,000 and $44,000 on December 16?",
+   "side": "Y",
+   "entry_price": 0.263,
+   "importo": 5.0,
+   "opened": "2026-12-15T06:42:13"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Ethereum be between $1,300 and $1,400 on December 15?",
+   "side": "Y",
+   "entry_price": 0.7,
+   "importo": 5.0,
+   "opened": "2026-12-15T06:42:13"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be between $42,000 and $44,000 on December 15?",
+   "side": "Y",
+   "entry_price": 0.365,
+   "importo": 5.0,
+   "opened": "2026-12-15T06:40:14"
+  },
   {
    "rule_id": "fin_B12",
    "market_nome": "Will the price of Bitcoin be above $42,000 on December 15?",
@@ -561,86 +641,6 @@
    "entry_price": 0.82,
    "importo": 5.0,
    "opened": "2026-12-13T17:02:27"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,300 and $1,400 on December 15?",
-   "side": "N",
-   "entry_price": 0.86,
-   "importo": 5.0,
-   "opened": "2026-12-13T17:00:19"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 15?",
-   "side": "Y",
-   "entry_price": 0.52,
-   "importo": 5.0,
-   "opened": "2026-12-13T17:00:19"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 15?",
-   "side": "Y",
-   "entry_price": 0.52,
-   "importo": 5.0,
-   "opened": "2026-12-13T17:00:19"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 15?",
-   "side": "Y",
-   "entry_price": 0.67,
-   "importo": 5.0,
-   "opened": "2026-12-13T17:00:19"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 15?",
-   "side": "Y",
-   "entry_price": 0.34,
-   "importo": 5.0,
-   "opened": "2026-12-13T17:00:19"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 15?",
-   "side": "Y",
-   "entry_price": 0.34,
-   "importo": 5.0,
-   "opened": "2026-12-13T17:00:19"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be between $50 and $60 on December 15?",
-   "side": "Y",
-   "entry_price": 0.8,
-   "importo": 5.0,
-   "opened": "2026-12-13T17:00:19"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be above $46,000 on December 15?",
-   "side": "Y",
-   "entry_price": 0.78,
-   "importo": 5.0,
-   "opened": "2026-12-13T17:00:18"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be above $50,000 on December 15?",
-   "side": "N",
-   "entry_price": 0.87,
-   "importo": 5.0,
-   "opened": "2026-12-13T17:00:18"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be above $0.80 on December 15?",
-   "side": "N",
-   "entry_price": 0.69,
-   "importo": 5.0,
-   "opened": "2026-12-13T17:00:18"
   }
  ],
  "ultime_chiuse": [
