@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T06:07:01",
+ "generated_at": "2026-12-15T06:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 15,
-   "aperti": 13,
+   "aperti": 14,
    "pnl": 25.5,
    "rend_medio_pct": 33.99,
    "t": 2.52,
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 30,
-   "aperti": 26,
+   "aperti": 29,
    "pnl": 11.56,
    "rend_medio_pct": 7.7,
    "t": 0.68,
@@ -162,6 +162,38 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be above $42,000 on December 15?",
+   "side": "Y",
+   "entry_price": 0.866,
+   "importo": 5.0,
+   "opened": "2026-12-15T06:28:12"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $40,000 on December 16?",
+   "side": "Y",
+   "entry_price": 0.91,
+   "importo": 5.0,
+   "opened": "2026-12-15T06:28:12"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $42,000 and $44,000 on December 15?",
+   "side": "Y",
+   "entry_price": 0.349,
+   "importo": 5.0,
+   "opened": "2026-12-15T06:26:12"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $40,000 and $42,000 on December 15?",
+   "side": "N",
+   "entry_price": 0.907,
+   "importo": 5.0,
+   "opened": "2026-12-15T06:24:14"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Bitcoin be between $42,000 and $44,000 on December 16?",
@@ -607,38 +639,6 @@
    "market_nome": "Will the price of XRP be above $0.80 on December 15?",
    "side": "N",
    "entry_price": 0.69,
-   "importo": 5.0,
-   "opened": "2026-12-13T17:00:18"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be above $55 on December 15?",
-   "side": "Y",
-   "entry_price": 0.79,
-   "importo": 5.0,
-   "opened": "2026-12-13T17:00:18"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be above $1,500 on December 15?",
-   "side": "N",
-   "entry_price": 0.68,
-   "importo": 5.0,
-   "opened": "2026-12-13T17:00:18"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be above $60 on December 15?",
-   "side": "N",
-   "entry_price": 0.8,
-   "importo": 5.0,
-   "opened": "2026-12-13T17:00:18"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Ethereum be above $1,400 on December 15?",
-   "side": "Y",
-   "entry_price": 0.83,
    "importo": 5.0,
    "opened": "2026-12-13T17:00:18"
   }
