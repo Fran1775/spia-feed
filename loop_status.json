@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T04:07:01",
+ "generated_at": "2026-12-15T04:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 572,
+   "chiusi": 573,
    "aperti": 40,
-   "pnl": 35.15,
-   "rend_medio_pct": 0.07,
-   "t": 0.02,
-   "rend40_pct": -7.11,
-   "t40": -0.42
+   "pnl": 37.83,
+   "rend_medio_pct": 0.16,
+   "t": 0.04,
+   "rend40_pct": -3.31,
+   "t40": -0.2
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 65,
+   "chiusi": 67,
    "aperti": 40,
-   "pnl": -26.35,
-   "rend_medio_pct": 0.57,
-   "t": 0.06,
-   "rend40_pct": -0.29,
-   "t40": -0.03
+   "pnl": -50.82,
+   "rend_medio_pct": -2.37,
+   "t": -0.26,
+   "rend40_pct": -0.27,
+   "t40": -0.02
   },
   {
    "id": "fin_B12",
@@ -153,7 +153,7 @@
     "vol": "A"
    },
    "chiusi": 12,
-   "aperti": 0,
+   "aperti": 1,
    "pnl": -42.55,
    "rend_medio_pct": -70.92,
    "t": -3.71,
@@ -162,6 +162,38 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 15?",
+   "side": "Y",
+   "entry_price": 0.47,
+   "importo": 5.0,
+   "opened": "2026-12-15T04:16:12"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be above $44,000 on December 16?",
+   "side": "N",
+   "entry_price": 0.34,
+   "importo": 5.0,
+   "opened": "2026-12-15T04:10:06"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the Buffalo Bills win the 2027 NFL league championship?",
+   "side": "Y",
+   "entry_price": 0.17,
+   "importo": 5.0,
+   "opened": "2026-12-15T04:10:05"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be above $44,000 on December 15?",
+   "side": "N",
+   "entry_price": 0.277,
+   "importo": 5.0,
+   "opened": "2026-12-15T04:10:05"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Bitcoin be above $44,000 on December 15?",
@@ -609,41 +641,39 @@
    "entry_price": 0.19,
    "importo": 5.0,
    "opened": "2026-12-13T16:53:30"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Spread: Chiefs (-2.5)",
-   "side": "N",
-   "entry_price": 0.51,
-   "importo": 5.0,
-   "opened": "2026-12-13T16:17:36"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Texans vs. Commanders: O/U 46.5",
-   "side": "Y",
-   "entry_price": 0.46,
-   "importo": 5.0,
-   "opened": "2026-12-13T16:17:36"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H200 rental price in February 2027 be above $6.00?",
-   "side": "Y",
-   "entry_price": 0.45,
-   "importo": 5.0,
-   "opened": "2026-12-13T15:59:36"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Rams vs. 49ers",
-   "side": "N",
-   "entry_price": 0.7,
-   "importo": 5.0,
-   "opened": "2026-12-13T15:59:35"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+   "side": "N",
+   "entry_price": 0.36,
+   "exit_price": 0.01,
+   "pnl": -4.8611,
+   "closed": "2026-12-15T04:10:02",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+   "side": "Y",
+   "entry_price": 0.65,
+   "exit_price": 0.999,
+   "pnl": 2.6846,
+   "closed": "2026-12-15T04:10:02",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin dip to $45,000 in December?",
+   "side": "N",
+   "entry_price": 0.51,
+   "exit_price": 0.01,
+   "pnl": -19.6078,
+   "closed": "2026-12-15T04:09:59",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Blumenau: Enzo Camargo Lima vs Bruno Malacarne",
@@ -1013,36 +1043,6 @@
    "pnl": 3.3333,
    "closed": "2026-12-14T17:02:17",
    "motivo": "risoluzione (candela Binance 1448.62)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 14?",
-   "side": "Y",
-   "entry_price": 0.6,
-   "exit_price": 1.0,
-   "pnl": 3.3333,
-   "closed": "2026-12-14T17:02:16",
-   "motivo": "risoluzione (candela Binance 1448.62)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 14?",
-   "side": "Y",
-   "entry_price": 0.35,
-   "exit_price": 1.0,
-   "pnl": 9.2857,
-   "closed": "2026-12-14T17:02:15",
-   "motivo": "risoluzione (candela Binance 46849.0)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be above $0.80 on December 14?",
-   "side": "N",
-   "entry_price": 0.66,
-   "exit_price": 1.0,
-   "pnl": 2.5758,
-   "closed": "2026-12-14T17:02:14",
-   "motivo": "risoluzione (candela Binance 0.7669)"
   }
  ]
 }
