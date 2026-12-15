@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T20:37:01",
+ "generated_at": "2026-12-15T21:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 178,
+   "chiusi": 179,
    "aperti": 40,
-   "pnl": -121.01,
-   "rend_medio_pct": -1.62,
-   "t": -0.24,
-   "rend40_pct": 2.16,
-   "t40": 0.11
+   "pnl": -119.63,
+   "rend_medio_pct": -1.45,
+   "t": -0.22,
+   "rend40_pct": 5.27,
+   "t40": 0.27
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 578,
+   "chiusi": 579,
    "aperti": 40,
-   "pnl": 25.44,
-   "rend_medio_pct": -0.15,
-   "t": -0.04,
-   "rend40_pct": -9.27,
-   "t40": -0.56
+   "pnl": 20.51,
+   "rend_medio_pct": -0.32,
+   "t": -0.08,
+   "rend40_pct": -12.8,
+   "t40": -0.78
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 75,
+   "chiusi": 76,
    "aperti": 40,
-   "pnl": -32.97,
-   "rend_medio_pct": 2.65,
-   "t": 0.31,
-   "rend40_pct": 15.21,
-   "t40": 1.33
+   "pnl": -13.21,
+   "rend_medio_pct": 3.91,
+   "t": 0.45,
+   "rend40_pct": 16.81,
+   "t40": 1.45
   },
   {
    "id": "fin_B12",
@@ -162,6 +162,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "OpenAI's Broadcom chip serves a public model before 2028?",
+   "side": "Y",
+   "entry_price": 0.74,
+   "importo": 5.0,
+   "opened": "2026-12-15T20:59:48"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will OpenAI have the best AI model at the end of December 2026?",
+   "side": "Y",
+   "entry_price": 0.757,
+   "importo": 5.0,
+   "opened": "2026-12-15T20:59:47"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will OpenAI have the best AI model at the end of December 2026?",
+   "side": "N",
+   "entry_price": 0.244,
+   "importo": 5.0,
+   "opened": "2026-12-15T20:59:47"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Ethereum be above $1,500 on December 17?",
@@ -617,33 +641,39 @@
    "entry_price": 0.29,
    "importo": 5.0,
    "opened": "2026-12-13T06:28:27"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Colts vs. Eagles",
-   "side": "Y",
-   "entry_price": 0.42,
-   "importo": 5.0,
-   "opened": "2026-12-13T06:09:03"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Colts vs. Eagles",
-   "side": "Y",
-   "entry_price": 0.42,
-   "importo": 5.0,
-   "opened": "2026-12-13T06:09:03"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
-   "side": "Y",
-   "entry_price": 0.67,
-   "importo": 5.0,
-   "opened": "2026-12-13T04:47:36"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "AI bubble burst by June 30, 2027?",
+   "side": "Y",
+   "entry_price": 0.78,
+   "exit_price": 0.996,
+   "pnl": 1.3847,
+   "closed": "2026-12-15T20:59:47",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "AI bubble burst by June 30, 2027?",
+   "side": "N",
+   "entry_price": 0.23,
+   "exit_price": 0.003,
+   "pnl": -4.9348,
+   "closed": "2026-12-15T20:59:47",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "AI bubble burst in 2026?",
+   "side": "Y",
+   "entry_price": 0.5,
+   "exit_price": 0.994,
+   "pnl": 19.76,
+   "closed": "2026-12-15T20:59:44",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
@@ -1013,36 +1043,6 @@
    "pnl": -5.0,
    "closed": "2026-12-15T17:02:18",
    "motivo": "risoluzione (candela Binance 44995.02)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 15?",
-   "side": "Y",
-   "entry_price": 0.67,
-   "exit_price": 1.0,
-   "pnl": 2.4627,
-   "closed": "2026-12-15T17:02:17",
-   "motivo": "risoluzione (candela Binance 0.7445)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 15?",
-   "side": "Y",
-   "entry_price": 0.52,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-15T17:02:16",
-   "motivo": "risoluzione (candela Binance 1384.99)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 15?",
-   "side": "Y",
-   "entry_price": 0.52,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-15T17:02:14",
-   "motivo": "risoluzione (candela Binance 1384.99)"
   }
  ]
 }
