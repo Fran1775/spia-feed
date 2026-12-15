@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:07:01",
+ "generated_at": "2026-12-15T15:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -153,7 +153,7 @@
     "vol": "A"
    },
    "chiusi": 12,
-   "aperti": 6,
+   "aperti": 7,
    "pnl": -42.55,
    "rend_medio_pct": -70.92,
    "t": -3.71,
@@ -162,6 +162,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Ethereum be above $1,400 on December 15?",
+   "side": "N",
+   "entry_price": 0.82,
+   "importo": 5.0,
+   "opened": "2026-12-15T15:32:15"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will FC Barcelona win on 2026-12-15?",
@@ -633,14 +641,6 @@
    "entry_price": 0.79,
    "importo": 5.0,
    "opened": "2026-12-13T23:12:12"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Solana be above $55 on December 15?",
-   "side": "Y",
-   "entry_price": 0.82,
-   "importo": 5.0,
-   "opened": "2026-12-13T23:06:12"
   }
  ],
  "ultime_chiuse": [
