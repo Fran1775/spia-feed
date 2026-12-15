@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:37:01",
+ "generated_at": "2026-12-15T06:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 30,
-   "aperti": 24,
+   "aperti": 26,
    "pnl": 11.56,
    "rend_medio_pct": 7.7,
    "t": 0.68,
@@ -162,6 +162,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $42,000 and $44,000 on December 16?",
+   "side": "Y",
+   "entry_price": 0.251,
+   "importo": 5.0,
+   "opened": "2026-12-15T06:04:12"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 16?",
+   "side": "N",
+   "entry_price": 0.74,
+   "importo": 5.0,
+   "opened": "2026-12-15T06:02:12"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 16?",
@@ -625,22 +641,6 @@
    "entry_price": 0.83,
    "importo": 5.0,
    "opened": "2026-12-13T17:00:18"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be above $1,400 on December 15?",
-   "side": "Y",
-   "entry_price": 0.83,
-   "importo": 5.0,
-   "opened": "2026-12-13T17:00:18"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Falcons vs. Browns",
-   "side": "Y",
-   "entry_price": 0.38,
-   "importo": 5.0,
-   "opened": "2026-12-13T16:53:31"
   }
  ],
  "ultime_chiuse": [
