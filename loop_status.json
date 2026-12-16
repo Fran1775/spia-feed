@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:37:01",
+ "generated_at": "2026-12-16T20:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -153,7 +153,7 @@
     "vol": "A"
    },
    "chiusi": 23,
-   "aperti": 0,
+   "aperti": 1,
    "pnl": -23.32,
    "rend_medio_pct": -20.27,
    "t": -1.2,
@@ -162,6 +162,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Solana be between $50 and $60 on December 18?",
+   "side": "Y",
+   "entry_price": 0.77,
+   "importo": 5.0,
+   "opened": "2026-12-16T19:52:11"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 18?",
@@ -633,14 +641,6 @@
    "entry_price": 0.1,
    "importo": 5.0,
    "opened": "2026-12-13T11:37:52"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Rams vs. 49ers",
-   "side": "Y",
-   "entry_price": 0.31,
-   "importo": 5.0,
-   "opened": "2026-12-13T10:20:41"
   }
  ],
  "ultime_chiuse": [
