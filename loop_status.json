@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:07:01",
+ "generated_at": "2026-12-16T05:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 179,
+   "chiusi": 180,
    "aperti": 40,
-   "pnl": -119.63,
-   "rend_medio_pct": -1.45,
-   "t": -0.22,
-   "rend40_pct": 5.27,
-   "t40": 0.27
+   "pnl": -124.55,
+   "rend_medio_pct": -1.99,
+   "t": -0.3,
+   "rend40_pct": 1.64,
+   "t40": 0.08
   },
   {
    "id": "a042d572b3",
@@ -74,11 +74,11 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 579,
+   "chiusi": 580,
    "aperti": 40,
-   "pnl": 20.51,
-   "rend_medio_pct": -0.32,
-   "t": -0.08,
+   "pnl": 15.58,
+   "rend_medio_pct": -0.49,
+   "t": -0.12,
    "rend40_pct": -12.8,
    "t40": -0.78
   },
@@ -162,6 +162,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Ethereum dip to $1,300 in December?",
+   "side": "Y",
+   "entry_price": 0.6,
+   "importo": 5.0,
+   "opened": "2026-12-16T05:31:28"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 415m and 430m?",
+   "side": "N",
+   "entry_price": 0.83,
+   "importo": 5.0,
+   "opened": "2026-12-16T05:31:28"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "OpenAI's Broadcom chip serves a public model before 2028?",
@@ -625,25 +641,29 @@
    "entry_price": 0.1,
    "importo": 5.0,
    "opened": "2026-12-13T11:37:52"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Rams vs. 49ers",
-   "side": "Y",
-   "entry_price": 0.31,
-   "importo": 5.0,
-   "opened": "2026-12-13T10:20:41"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn H200 rental price in March 2027 be above $7.00?",
-   "side": "Y",
-   "entry_price": 0.29,
-   "importo": 5.0,
-   "opened": "2026-12-13T06:28:27"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
+   "side": "Y",
+   "entry_price": 0.27,
+   "exit_price": 0.004,
+   "pnl": -4.9259,
+   "closed": "2026-12-16T05:31:28",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
+   "side": "Y",
+   "entry_price": 0.27,
+   "exit_price": 0.004,
+   "pnl": -4.9259,
+   "closed": "2026-12-16T05:31:28",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "AI bubble burst by June 30, 2027?",
@@ -1023,26 +1043,6 @@
    "pnl": 1.25,
    "closed": "2026-12-15T17:02:21",
    "motivo": "risoluzione (candela Binance 55.47)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 15?",
-   "side": "Y",
-   "entry_price": 0.34,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-15T17:02:19",
-   "motivo": "risoluzione (candela Binance 44995.02)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 15?",
-   "side": "Y",
-   "entry_price": 0.34,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-15T17:02:18",
-   "motivo": "risoluzione (candela Binance 44995.02)"
   }
  ]
 }
