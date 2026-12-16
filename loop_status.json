@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:07:01",
+ "generated_at": "2026-12-16T09:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 32,
-   "aperti": 3,
+   "aperti": 4,
    "pnl": 26.24,
    "rend_medio_pct": 16.4,
    "t": 1.45,
@@ -153,7 +153,7 @@
     "vol": "A"
    },
    "chiusi": 19,
-   "aperti": 0,
+   "aperti": 2,
    "pnl": -35.11,
    "rend_medio_pct": -36.95,
    "t": -2.08,
@@ -162,6 +162,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be between $42,000 and $44,000 on December 16?",
+   "side": "Y",
+   "entry_price": 0.434,
+   "importo": 5.0,
+   "opened": "2026-12-16T09:22:20"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Ethereum be between $1,300 and $1,400 on December 16?",
+   "side": "Y",
+   "entry_price": 0.74,
+   "importo": 5.0,
+   "opened": "2026-12-16T09:20:16"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Ethereum be between $1,300 and $1,400 on December 16?",
+   "side": "Y",
+   "entry_price": 0.74,
+   "importo": 5.0,
+   "opened": "2026-12-16T09:20:16"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Ethereum dip to $1,300 in December?",
@@ -617,30 +641,6 @@
    "entry_price": 0.51,
    "importo": 5.0,
    "opened": "2026-12-13T14:08:13"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "KK Crvena Zvezda vs. Borac",
-   "side": "Y",
-   "entry_price": 0.52,
-   "importo": 5.0,
-   "opened": "2026-12-13T13:13:25"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Nottingham Forest FC win on 2026-12-13?",
-   "side": "Y",
-   "entry_price": 0.46,
-   "importo": 5.0,
-   "opened": "2026-12-13T12:54:56"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will OpenAI default before 2028?",
-   "side": "Y",
-   "entry_price": 0.1,
-   "importo": 5.0,
-   "opened": "2026-12-13T11:37:52"
   }
  ],
  "ultime_chiuse": [
