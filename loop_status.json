@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:07:01",
+ "generated_at": "2026-12-16T17:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 63,
-   "aperti": 3,
+   "aperti": 4,
    "pnl": 11.87,
    "rend_medio_pct": 3.77,
    "t": 0.41,
@@ -162,6 +162,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Solana be between $50 and $60 on December 17?",
+   "side": "Y",
+   "entry_price": 0.89,
+   "importo": 5.0,
+   "opened": "2026-12-16T17:12:12"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Solana be between $50 and $60 on December 18?",
@@ -628,14 +636,6 @@
   },
   {
    "rule_id": "d3de059f5c",
-   "market_nome": "O/U 2.5 Rounds",
-   "side": "N",
-   "entry_price": 0.41,
-   "importo": 5.0,
-   "opened": "2026-12-13T00:53:59"
-  },
-  {
-   "rule_id": "a042d572b3",
    "market_nome": "O/U 2.5 Rounds",
    "side": "N",
    "entry_price": 0.41,
