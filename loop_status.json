@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:37:01",
+ "generated_at": "2026-12-16T16:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 76,
+   "chiusi": 77,
    "aperti": 40,
-   "pnl": -13.21,
-   "rend_medio_pct": 3.91,
-   "t": 0.45,
-   "rend40_pct": 16.81,
-   "t40": 1.45
+   "pnl": -3.8,
+   "rend_medio_pct": 6.3,
+   "t": 0.72,
+   "rend40_pct": 20.04,
+   "t40": 1.63
   },
   {
    "id": "fin_B12",
@@ -162,6 +162,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Blumenau: Thiago Cigarran vs Tsz Fu Wong",
+   "side": "N",
+   "entry_price": 0.285,
+   "importo": 5.0,
+   "opened": "2026-12-16T16:03:54"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Ethereum be above $1,300 on December 16?",
@@ -427,14 +435,6 @@
    "opened": "2026-12-15T04:52:11"
   },
   {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the price of Bitcoin be above $44,000 on December 16?",
-   "side": "N",
-   "entry_price": 0.34,
-   "importo": 5.0,
-   "opened": "2026-12-15T04:10:06"
-  },
-  {
    "rule_id": "a042d572b3",
    "market_nome": "Will the Buffalo Bills win the 2027 NFL league championship?",
    "side": "Y",
@@ -644,6 +644,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be above $44,000 on December 16?",
+   "side": "N",
+   "entry_price": 0.34,
+   "exit_price": 0.98,
+   "pnl": 9.4118,
+   "closed": "2026-12-16T16:03:54",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
@@ -1032,16 +1042,6 @@
    "exit_price": 1.0,
    "pnl": 1.0976,
    "closed": "2026-12-15T17:02:22",
-   "motivo": "risoluzione (candela Binance 55.47)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be between $50 and $60 on December 15?",
-   "side": "Y",
-   "entry_price": 0.8,
-   "exit_price": 1.0,
-   "pnl": 1.25,
-   "closed": "2026-12-15T17:02:21",
    "motivo": "risoluzione (candela Binance 55.47)"
   }
  ]
