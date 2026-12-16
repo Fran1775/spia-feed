@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:37:01",
+ "generated_at": "2026-12-16T18:07:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 38,
-   "aperti": 0,
+   "aperti": 1,
    "pnl": 48.2,
    "rend_medio_pct": 25.37,
    "t": 2.16,
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 63,
-   "aperti": 4,
+   "aperti": 5,
    "pnl": 11.87,
    "rend_medio_pct": 3.77,
    "t": 0.41,
@@ -162,6 +162,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Solana be between $50 and $60 on December 18?",
+   "side": "Y",
+   "entry_price": 0.75,
+   "importo": 5.0,
+   "opened": "2026-12-16T18:06:13"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Solana be above $50 on December 18?",
+   "side": "Y",
+   "entry_price": 0.814,
+   "importo": 5.0,
+   "opened": "2026-12-16T17:46:13"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Solana be between $50 and $60 on December 17?",
@@ -625,22 +641,6 @@
    "entry_price": 0.77,
    "importo": 5.0,
    "opened": "2026-12-13T02:11:50"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
-   "side": "Y",
-   "entry_price": 0.65,
-   "importo": 5.0,
-   "opened": "2026-12-13T01:32:41"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "O/U 2.5 Rounds",
-   "side": "N",
-   "entry_price": 0.41,
-   "importo": 5.0,
-   "opened": "2026-12-13T00:53:59"
   }
  ],
  "ultime_chiuse": [
