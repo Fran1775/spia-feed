@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:07:01",
+ "generated_at": "2026-12-17T12:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 590,
-   "aperti": 40,
-   "pnl": 30.74,
-   "rend_medio_pct": 0.03,
-   "t": 0.01,
-   "rend40_pct": 1.47,
-   "t40": 0.09
+   "chiusi": 592,
+   "aperti": 39,
+   "pnl": -8.78,
+   "rend_medio_pct": -0.3,
+   "t": -0.08,
+   "rend40_pct": -4.59,
+   "t40": -0.27
   },
   {
    "id": "d3de059f5c",
@@ -174,7 +174,7 @@
     "pmin": 0.2
    },
    "chiusi": 3,
-   "aperti": 16,
+   "aperti": 17,
    "pnl": 2.92,
    "rend_medio_pct": 19.5,
    "t": 0.4,
@@ -204,6 +204,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "49ers vs. Chargers",
+   "side": "N",
+   "entry_price": 0.16,
+   "importo": 5.0,
+   "opened": "2026-12-17T12:08:08"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will Bitcoin dip to $42,500 in December?",
+   "side": "N",
+   "entry_price": 0.431,
+   "importo": 5.0,
+   "opened": "2026-12-17T12:08:08"
+  },
   {
    "rule_id": "96811d443f",
    "market_nome": "Will Bitcoin dip to $40,000 by December 31, 2026?",
@@ -667,25 +683,29 @@
    "entry_price": 0.38,
    "importo": 5.0,
    "opened": "2026-12-16T18:18:13"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be between $40 and $50 on December 18?",
-   "side": "N",
-   "entry_price": 0.809,
-   "importo": 5.0,
-   "opened": "2026-12-16T18:12:13"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be above $50 on December 17?",
-   "side": "Y",
-   "entry_price": 0.879,
-   "importo": 5.0,
-   "opened": "2026-12-16T18:10:34"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+   "side": "Y",
+   "entry_price": 0.79,
+   "exit_price": 0.01,
+   "pnl": -19.7468,
+   "closed": "2026-12-17T12:08:04",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "No change in Bank of England’s interest rates after December 2026 meeting?",
+   "side": "N",
+   "entry_price": 0.866,
+   "exit_price": 0.01,
+   "pnl": -19.7691,
+   "closed": "2026-12-17T12:08:04",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Big Bash League: Hobart Hurricanes vs Brisbane Heat",
@@ -1064,26 +1084,6 @@
    "exit_price": 1.0,
    "pnl": 0.787,
    "closed": "2026-12-16T17:02:13",
-   "motivo": "risoluzione (candela Binance 42883.94)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,300 and $1,400 on December 16?",
-   "side": "Y",
-   "entry_price": 0.48,
-   "exit_price": 1.0,
-   "pnl": 5.4167,
-   "closed": "2026-12-16T17:02:12",
-   "motivo": "risoluzione (candela Binance 1312.8)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be above $42,000 on December 16?",
-   "side": "Y",
-   "entry_price": 0.726,
-   "exit_price": 1.0,
-   "pnl": 1.8871,
-   "closed": "2026-12-16T17:02:11",
    "motivo": "risoluzione (candela Binance 42883.94)"
   }
  ]
