@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T05:07:01",
+ "generated_at": "2026-12-17T05:37:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 182,
+   "chiusi": 183,
    "aperti": 40,
-   "pnl": -115.38,
-   "rend_medio_pct": -0.96,
-   "t": -0.14,
-   "rend40_pct": 10.51,
-   "t40": 0.52
+   "pnl": -120.38,
+   "rend_medio_pct": -1.5,
+   "t": -0.23,
+   "rend40_pct": 9.61,
+   "t40": 0.48
   },
   {
    "id": "a042d572b3",
@@ -174,7 +174,7 @@
     "pmin": 0.2
    },
    "chiusi": 0,
-   "aperti": 8,
+   "aperti": 10,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -195,7 +195,7 @@
     "pmin": 0.2
    },
    "chiusi": 0,
-   "aperti": 8,
+   "aperti": 10,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -204,6 +204,46 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 17?",
+   "side": "Y",
+   "entry_price": 0.64,
+   "importo": 5.0,
+   "opened": "2026-12-17T05:19:27"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 17?",
+   "side": "Y",
+   "entry_price": 0.64,
+   "importo": 5.0,
+   "opened": "2026-12-17T05:19:27"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn B200 rental price in March 2027 be above $10.00?",
+   "side": "Y",
+   "entry_price": 0.25,
+   "importo": 5.0,
+   "opened": "2026-12-17T05:19:26"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Teyonah Parris as Monica Rambeau?",
+   "side": "N",
+   "entry_price": 0.57,
+   "importo": 5.0,
+   "opened": "2026-12-17T05:19:26"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Teyonah Parris as Monica Rambeau?",
+   "side": "N",
+   "entry_price": 0.57,
+   "importo": 5.0,
+   "opened": "2026-12-17T05:19:26"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will the match end in a draw?",
@@ -643,49 +683,19 @@
    "entry_price": 0.13,
    "importo": 5.0,
    "opened": "2026-12-15T14:35:39"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin dip to $40,000 December 14-20?",
-   "side": "Y",
-   "entry_price": 0.36,
-   "importo": 5.0,
-   "opened": "2026-12-15T07:26:19"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the Buffalo Bills win the 2027 NFL league championship?",
-   "side": "Y",
-   "entry_price": 0.17,
-   "importo": 5.0,
-   "opened": "2026-12-15T04:10:05"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "76ers vs. Magic",
-   "side": "Y",
-   "entry_price": 0.54,
-   "importo": 5.0,
-   "opened": "2026-12-14T22:39:57"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
-   "side": "Y",
-   "entry_price": 0.73,
-   "importo": 5.0,
-   "opened": "2026-12-14T22:02:58"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Elon Musk post 300-319 tweets from December 8 to December 15, 2026?",
-   "side": "Y",
-   "entry_price": 0.46,
-   "importo": 5.0,
-   "opened": "2026-12-14T17:18:22"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "UFC 335: Charles Oliveira vs. Diego Lopes (Lightweight, Main Card)",
+   "side": "Y",
+   "entry_price": 0.59,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-17T05:19:26",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Bitcoin Up or Down - December 12, 4:00PM-8:00PM ET",
@@ -1074,16 +1084,6 @@
    "exit_price": 0.003,
    "pnl": -4.9348,
    "closed": "2026-12-15T20:59:47",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "AI bubble burst in 2026?",
-   "side": "Y",
-   "entry_price": 0.5,
-   "exit_price": 0.994,
-   "pnl": 19.76,
-   "closed": "2026-12-15T20:59:44",
    "motivo": "prezzo a fine corsa"
   }
  ]
