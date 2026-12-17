@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T03:37:01",
+ "generated_at": "2026-12-17T04:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 583,
+   "chiusi": 584,
    "aperti": 40,
-   "pnl": 19.76,
-   "rend_medio_pct": -0.34,
-   "t": -0.09,
-   "rend40_pct": -7.36,
-   "t40": -0.44
+   "pnl": 25.17,
+   "rend_medio_pct": -0.16,
+   "t": -0.04,
+   "rend40_pct": -8.91,
+   "t40": -0.54
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 81,
-   "aperti": 39,
-   "pnl": 0.36,
-   "rend_medio_pct": 7.02,
-   "t": 0.82,
-   "rend40_pct": 28.02,
-   "t40": 2.4
+   "chiusi": 82,
+   "aperti": 40,
+   "pnl": 12.02,
+   "rend_medio_pct": 9.78,
+   "t": 1.1,
+   "rend40_pct": 33.02,
+   "t40": 2.59
   },
   {
    "id": "fin_B12",
@@ -174,7 +174,7 @@
     "pmin": 0.2
    },
    "chiusi": 0,
-   "aperti": 2,
+   "aperti": 4,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -195,7 +195,7 @@
     "pmin": 0.2
    },
    "chiusi": 0,
-   "aperti": 2,
+   "aperti": 4,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -204,6 +204,62 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+   "side": "N",
+   "entry_price": 0.571,
+   "importo": 5.0,
+   "opened": "2026-12-17T04:05:31"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+   "side": "N",
+   "entry_price": 0.571,
+   "importo": 5.0,
+   "opened": "2026-12-17T04:05:31"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+   "side": "N",
+   "entry_price": 0.571,
+   "importo": 5.0,
+   "opened": "2026-12-17T04:05:31"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 16, 10:45PM-10:50PM ET",
+   "side": "Y",
+   "entry_price": 0.68,
+   "importo": 5.0,
+   "opened": "2026-12-17T03:47:06"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Bitcoin Up or Down - December 16, 10:45PM-10:50PM ET",
+   "side": "Y",
+   "entry_price": 0.68,
+   "importo": 5.0,
+   "opened": "2026-12-17T03:47:06"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Bitcoin Up or Down - December 16, 10:45PM-10:50PM ET",
+   "side": "Y",
+   "entry_price": 0.68,
+   "importo": 5.0,
+   "opened": "2026-12-17T03:47:06"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+   "side": "Y",
+   "entry_price": 0.534,
+   "importo": 5.0,
+   "opened": "2026-12-17T03:47:05"
+  },
   {
    "rule_id": "96811d443f",
    "market_nome": "Bitcoin Up or Down - December 16, 9:50PM-9:55PM ET",
@@ -627,65 +683,29 @@
    "entry_price": 0.54,
    "importo": 5.0,
    "opened": "2026-12-13T21:40:31"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Basquet Coruna vs. Kosner Baskonia",
-   "side": "N",
-   "entry_price": 0.77,
-   "importo": 5.0,
-   "opened": "2026-12-13T17:49:23"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Falcons vs. Browns",
-   "side": "Y",
-   "entry_price": 0.38,
-   "importo": 5.0,
-   "opened": "2026-12-13T16:53:31"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Taylor Swift pregnant by June 30, 2027?",
-   "side": "N",
-   "entry_price": 0.44,
-   "importo": 5.0,
-   "opened": "2026-12-13T16:53:31"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Chiefs vs. Bengals: O/U 50.5",
-   "side": "N",
-   "entry_price": 0.53,
-   "importo": 5.0,
-   "opened": "2026-12-13T16:53:30"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Titans vs. Lions",
-   "side": "Y",
-   "entry_price": 0.19,
-   "importo": 5.0,
-   "opened": "2026-12-13T16:53:30"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Spread: Chiefs (-2.5)",
-   "side": "N",
-   "entry_price": 0.51,
-   "importo": 5.0,
-   "opened": "2026-12-13T16:17:36"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Texans vs. Commanders: O/U 46.5",
-   "side": "Y",
-   "entry_price": 0.46,
-   "importo": 5.0,
-   "opened": "2026-12-13T16:17:36"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "O/U 2.5 Rounds",
+   "side": "N",
+   "entry_price": 0.3,
+   "exit_price": 1.0,
+   "pnl": 11.6667,
+   "closed": "2026-12-17T04:05:31",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Knicks vs. Heat: O/U 220.5",
+   "side": "N",
+   "entry_price": 0.48,
+   "exit_price": 1.0,
+   "pnl": 5.4167,
+   "closed": "2026-12-17T03:47:05",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Knicks vs. Heat: O/U 220.5",
@@ -1065,26 +1085,6 @@
    "pnl": 1.0976,
    "closed": "2026-12-15T17:03:00",
    "motivo": "risoluzione (candela Binance 1384.99)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be above $44,000 on December 15?",
-   "side": "Y",
-   "entry_price": 0.858,
-   "exit_price": 1.0,
-   "pnl": 0.8275,
-   "closed": "2026-12-15T17:02:59",
-   "motivo": "risoluzione (candela Binance 44995.02)"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be above $44,000 on December 15?",
-   "side": "Y",
-   "entry_price": 0.864,
-   "exit_price": 1.0,
-   "pnl": 0.787,
-   "closed": "2026-12-15T17:02:57",
-   "motivo": "risoluzione (candela Binance 44995.02)"
   }
  ]
 }
