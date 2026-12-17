@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:07:01",
+ "generated_at": "2026-12-17T21:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 592,
-   "aperti": 39,
-   "pnl": -8.78,
-   "rend_medio_pct": -0.3,
-   "t": -0.08,
-   "rend40_pct": -4.59,
-   "t40": -0.27
+   "chiusi": 593,
+   "aperti": 38,
+   "pnl": -7.83,
+   "rend_medio_pct": -0.27,
+   "t": -0.07,
+   "rend40_pct": -1.63,
+   "t40": -0.1
   },
   {
    "id": "d3de059f5c",
@@ -174,7 +174,7 @@
     "pmin": 0.2
    },
    "chiusi": 3,
-   "aperti": 17,
+   "aperti": 18,
    "pnl": 2.92,
    "rend_medio_pct": 19.5,
    "t": 0.4,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will Bitcoin reach $48,000 December 14-20?",
+   "side": "Y",
+   "entry_price": 0.43,
+   "importo": 5.0,
+   "opened": "2026-12-17T21:12:29"
+  },
   {
    "rule_id": "fin_B12",
    "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 19?",
@@ -675,17 +683,19 @@
    "entry_price": 0.809,
    "importo": 5.0,
    "opened": "2026-12-16T18:12:13"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Solana be between $50 and $60 on December 18?",
-   "side": "Y",
-   "entry_price": 0.75,
-   "importo": 5.0,
-   "opened": "2026-12-16T18:06:13"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 415m and 430m?",
+   "side": "N",
+   "entry_price": 0.83,
+   "exit_price": 0.988,
+   "pnl": 0.9518,
+   "closed": "2026-12-17T21:12:29",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "fin_A12",
    "market_nome": "Will the price of Ethereum be above $1,500 on December 17?",
@@ -1074,16 +1084,6 @@
    "exit_price": 1.0,
    "pnl": 5.4167,
    "closed": "2026-12-17T03:47:05",
-   "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Knicks vs. Heat: O/U 220.5",
-   "side": "N",
-   "entry_price": 0.48,
-   "exit_price": 1.0,
-   "pnl": 5.4167,
-   "closed": "2026-12-17T03:28:35",
    "motivo": "risoluzione"
   }
  ]
