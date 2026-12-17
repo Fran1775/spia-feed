@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:07:01",
+ "generated_at": "2026-12-17T09:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 63,
-   "aperti": 11,
+   "aperti": 12,
    "pnl": 11.87,
    "rend_medio_pct": 3.77,
    "t": 0.41,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 17?",
+   "side": "Y",
+   "entry_price": 0.65,
+   "importo": 5.0,
+   "opened": "2026-12-17T09:20:13"
+  },
   {
    "rule_id": "96811d443f",
    "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
@@ -675,14 +683,6 @@
    "entry_price": 0.8,
    "importo": 5.0,
    "opened": "2026-12-16T17:00:17"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Counter-Strike: Eternal Fire vs STATE (BO3) - DraculaN Group F",
-   "side": "N",
-   "entry_price": 0.5,
-   "importo": 5.0,
-   "opened": "2026-12-16T16:56:09"
   }
  ],
  "ultime_chiuse": [
