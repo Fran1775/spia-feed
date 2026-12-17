@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:07:01",
+ "generated_at": "2026-12-17T11:37:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 38,
-   "aperti": 2,
+   "aperti": 3,
    "pnl": 48.2,
    "rend_medio_pct": 25.37,
    "t": 2.16,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 17?",
+   "side": "Y",
+   "entry_price": 0.82,
+   "importo": 5.0,
+   "opened": "2026-12-17T11:22:12"
+  },
   {
    "rule_id": "fin_B12",
    "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 17?",
@@ -675,14 +683,6 @@
    "entry_price": 0.879,
    "importo": 5.0,
    "opened": "2026-12-16T18:10:34"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Solana be between $50 and $60 on December 18?",
-   "side": "Y",
-   "entry_price": 0.75,
-   "importo": 5.0,
-   "opened": "2026-12-16T18:06:13"
   }
  ],
  "ultime_chiuse": [
