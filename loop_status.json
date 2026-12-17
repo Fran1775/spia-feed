@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:37:01",
+ "generated_at": "2026-12-17T23:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 88,
+   "chiusi": 89,
    "aperti": 39,
-   "pnl": 30.54,
-   "rend_medio_pct": 13.32,
-   "t": 1.57,
-   "rend40_pct": 39.39,
-   "t40": 3.14
+   "pnl": 32.31,
+   "rend_medio_pct": 13.57,
+   "t": 1.61,
+   "rend40_pct": 36.58,
+   "t40": 2.98
   },
   {
    "id": "fin_B12",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 40,
-   "aperti": 2,
+   "aperti": 3,
    "pnl": 52.11,
    "rend_medio_pct": 26.05,
    "t": 2.33,
@@ -204,6 +204,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 19?",
+   "side": "N",
+   "entry_price": 0.42,
+   "importo": 5.0,
+   "opened": "2026-12-17T23:02:12"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Loki die in Avengers: Doomsday?",
+   "side": "N",
+   "entry_price": 0.5,
+   "importo": 5.0,
+   "opened": "2026-12-17T22:38:54"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 19?",
@@ -667,25 +683,19 @@
    "entry_price": 0.68,
    "importo": 5.0,
    "opened": "2026-12-16T18:46:13"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $40,000 and $42,000 on December 18?",
-   "side": "Y",
-   "entry_price": 0.196,
-   "importo": 5.0,
-   "opened": "2026-12-16T18:34:13"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,200 and $1,300 on December 18?",
-   "side": "Y",
-   "entry_price": 0.27,
-   "importo": 5.0,
-   "opened": "2026-12-16T18:30:16"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
+   "side": "Y",
+   "entry_price": 0.73,
+   "exit_price": 0.989,
+   "pnl": 1.774,
+   "closed": "2026-12-17T22:38:54",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 415m and 430m?",
@@ -1074,16 +1084,6 @@
    "exit_price": 1.0,
    "pnl": 11.6667,
    "closed": "2026-12-17T04:05:31",
-   "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Knicks vs. Heat: O/U 220.5",
-   "side": "N",
-   "entry_price": 0.48,
-   "exit_price": 1.0,
-   "pnl": 5.4167,
-   "closed": "2026-12-17T03:47:05",
    "motivo": "risoluzione"
   }
  ]
