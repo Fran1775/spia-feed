@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T03:07:01",
+ "generated_at": "2026-12-17T03:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 80,
-   "aperti": 40,
-   "pnl": -5.06,
-   "rend_medio_pct": 5.75,
-   "t": 0.67,
-   "rend40_pct": 22.85,
-   "t40": 1.92
+   "chiusi": 81,
+   "aperti": 39,
+   "pnl": 0.36,
+   "rend_medio_pct": 7.02,
+   "t": 0.82,
+   "rend40_pct": 28.02,
+   "t40": 2.4
   },
   {
    "id": "fin_B12",
@@ -687,6 +687,16 @@
  ],
  "ultime_chiuse": [
   {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Knicks vs. Heat: O/U 220.5",
+   "side": "N",
+   "entry_price": 0.48,
+   "exit_price": 1.0,
+   "pnl": 5.4167,
+   "closed": "2026-12-17T03:28:35",
+   "motivo": "risoluzione"
+  },
+  {
    "rule_id": "a042d572b3",
    "market_nome": "Bitcoin Up or Down - December 12, 5:00PM-6:00PM ET",
    "side": "N",
@@ -1074,16 +1084,6 @@
    "exit_price": 1.0,
    "pnl": 0.787,
    "closed": "2026-12-15T17:02:57",
-   "motivo": "risoluzione (candela Binance 44995.02)"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be above $46,000 on December 15?",
-   "side": "N",
-   "entry_price": 0.77,
-   "exit_price": 1.0,
-   "pnl": 1.4935,
-   "closed": "2026-12-15T17:02:56",
    "motivo": "risoluzione (candela Binance 44995.02)"
   }
  ]
