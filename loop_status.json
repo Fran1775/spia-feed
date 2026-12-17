@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T06:37:01",
+ "generated_at": "2026-12-17T07:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,12 +74,12 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 588,
+   "chiusi": 589,
    "aperti": 40,
-   "pnl": 34.04,
-   "rend_medio_pct": 0.14,
-   "t": 0.04,
-   "rend40_pct": -1.68,
+   "pnl": 29.24,
+   "rend_medio_pct": -0.02,
+   "t": -0.0,
+   "rend40_pct": -1.7,
    "t40": -0.1
   },
   {
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 84,
+   "chiusi": 85,
    "aperti": 40,
-   "pnl": 20.97,
-   "rend_medio_pct": 11.68,
-   "t": 1.32,
-   "rend40_pct": 35.79,
-   "t40": 2.75
+   "pnl": 25.22,
+   "rend_medio_pct": 12.54,
+   "t": 1.43,
+   "rend40_pct": 37.29,
+   "t40": 2.85
   },
   {
    "id": "fin_B12",
@@ -173,9 +173,9 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 0,
+   "chiusi": 1,
    "aperti": 15,
-   "pnl": 0,
+   "pnl": 4.25,
    "rend_medio_pct": 0.0,
    "t": 0.0,
    "rend40_pct": 0.0,
@@ -194,9 +194,9 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 0,
+   "chiusi": 1,
    "aperti": 14,
-   "pnl": 0,
+   "pnl": 4.25,
    "rend_medio_pct": 0.0,
    "t": 0.0,
    "rend40_pct": 0.0,
@@ -205,12 +205,36 @@
  ],
  "aperte": [
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Nonthaburi 4: Hayato Matsuoka vs Max Purcell",
-   "side": "N",
-   "entry_price": 0.24,
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be above $44,000 on December 18?",
+   "side": "Y",
+   "entry_price": 0.77,
    "importo": 5.0,
-   "opened": "2026-12-17T06:16:43"
+   "opened": "2026-12-17T06:54:50"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will the price of Bitcoin be above $44,000 on December 18?",
+   "side": "Y",
+   "entry_price": 0.77,
+   "importo": 5.0,
+   "opened": "2026-12-17T06:54:50"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Will the price of Bitcoin be above $44,000 on December 18?",
+   "side": "Y",
+   "entry_price": 0.77,
+   "importo": 5.0,
+   "opened": "2026-12-17T06:54:50"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the price of Bitcoin be above $44,000 on December 18?",
+   "side": "Y",
+   "entry_price": 0.77,
+   "importo": 5.0,
+   "opened": "2026-12-17T06:54:50"
   },
   {
    "rule_id": "96811d443f",
@@ -347,30 +371,6 @@
    "entry_price": 0.52,
    "importo": 5.0,
    "opened": "2026-12-17T05:00:39"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Nonthaburi 4: Hayato Matsuoka vs Max Purcell",
-   "side": "Y",
-   "entry_price": 0.54,
-   "importo": 5.0,
-   "opened": "2026-12-17T04:42:08"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Nonthaburi 4: Hayato Matsuoka vs Max Purcell",
-   "side": "Y",
-   "entry_price": 0.54,
-   "importo": 5.0,
-   "opened": "2026-12-17T04:42:08"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Nonthaburi 4: Hayato Matsuoka vs Max Purcell",
-   "side": "Y",
-   "entry_price": 0.54,
-   "importo": 5.0,
-   "opened": "2026-12-17T04:42:08"
   },
   {
    "rule_id": "96811d443f",
@@ -686,6 +686,46 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Nonthaburi 4: Hayato Matsuoka vs Max Purcell",
+   "side": "Y",
+   "entry_price": 0.54,
+   "exit_price": 0.999,
+   "pnl": 4.25,
+   "closed": "2026-12-17T06:54:49",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Nonthaburi 4: Hayato Matsuoka vs Max Purcell",
+   "side": "Y",
+   "entry_price": 0.54,
+   "exit_price": 0.999,
+   "pnl": 4.25,
+   "closed": "2026-12-17T06:54:49",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Nonthaburi 4: Hayato Matsuoka vs Max Purcell",
+   "side": "Y",
+   "entry_price": 0.54,
+   "exit_price": 0.999,
+   "pnl": 4.25,
+   "closed": "2026-12-17T06:54:49",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Nonthaburi 4: Hayato Matsuoka vs Max Purcell",
+   "side": "N",
+   "entry_price": 0.24,
+   "exit_price": 0.01,
+   "pnl": -4.7917,
+   "closed": "2026-12-17T06:54:49",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "O/U 2.5 Rounds",
@@ -1045,46 +1085,6 @@
    "pnl": 1.25,
    "closed": "2026-12-16T17:02:03",
    "motivo": "risoluzione (candela Binance 0.723)"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Blumenau: Thiago Cigarran vs Tsz Fu Wong",
-   "side": "N",
-   "entry_price": 0.285,
-   "exit_price": 0.01,
-   "pnl": -4.8246,
-   "closed": "2026-12-16T16:56:09",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-   "side": "N",
-   "entry_price": 0.707,
-   "exit_price": 0.963,
-   "pnl": 1.8104,
-   "closed": "2026-12-16T16:21:21",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the price of Bitcoin be above $44,000 on December 16?",
-   "side": "N",
-   "entry_price": 0.34,
-   "exit_price": 0.98,
-   "pnl": 9.4118,
-   "closed": "2026-12-16T16:03:54",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
-   "side": "Y",
-   "entry_price": 0.27,
-   "exit_price": 0.004,
-   "pnl": -4.9259,
-   "closed": "2026-12-16T05:31:28",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
