@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:07:01",
+ "generated_at": "2026-12-17T08:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 183,
-   "aperti": 40,
-   "pnl": -120.38,
-   "rend_medio_pct": -1.5,
-   "t": -0.23,
-   "rend40_pct": 9.61,
-   "t40": 0.48
+   "chiusi": 184,
+   "aperti": 39,
+   "pnl": -113.47,
+   "rend_medio_pct": -0.74,
+   "t": -0.11,
+   "rend40_pct": 7.76,
+   "t40": 0.39
   },
   {
    "id": "a042d572b3",
@@ -75,7 +75,7 @@
     "exit_h": 24
    },
    "chiusi": 590,
-   "aperti": 39,
+   "aperti": 40,
    "pnl": 30.74,
    "rend_medio_pct": 0.03,
    "t": 0.01,
@@ -173,13 +173,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 1,
+   "chiusi": 2,
    "aperti": 16,
-   "pnl": 4.25,
-   "rend_medio_pct": 0.0,
-   "t": 0.0,
-   "rend40_pct": 0.0,
-   "t40": 0.0
+   "pnl": -0.69,
+   "rend_medio_pct": -6.88,
+   "t": -0.11,
+   "rend40_pct": -6.88,
+   "t40": -0.11
   },
   {
    "id": "c4cdb312b1",
@@ -194,16 +194,40 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 1,
+   "chiusi": 2,
    "aperti": 14,
-   "pnl": 4.25,
-   "rend_medio_pct": 0.0,
-   "t": 0.0,
-   "rend40_pct": 0.0,
-   "t40": 0.0
+   "pnl": -0.69,
+   "rend_medio_pct": -6.88,
+   "t": -0.11,
+   "rend40_pct": -6.88,
+   "t40": -0.11
   }
  ],
  "aperte": [
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
+   "side": "N",
+   "entry_price": 0.75,
+   "importo": 5.0,
+   "opened": "2026-12-17T08:09:23"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
+   "side": "N",
+   "entry_price": 0.75,
+   "importo": 5.0,
+   "opened": "2026-12-17T08:09:23"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
+   "side": "Y",
+   "entry_price": 0.26,
+   "importo": 5.0,
+   "opened": "2026-12-17T08:09:23"
+  },
   {
    "rule_id": "96811d443f",
    "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Jersey vs Canada",
@@ -295,22 +319,6 @@
   {
    "rule_id": "c4cdb312b1",
    "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-   "side": "Y",
-   "entry_price": 0.8,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:57:23"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Nonthaburi 4: Billy Harris vs Ognjen Milic",
-   "side": "Y",
-   "entry_price": 0.8,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:57:23"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Nonthaburi 4: Billy Harris vs Ognjen Milic",
    "side": "Y",
    "entry_price": 0.8,
    "importo": 5.0,
@@ -675,17 +683,39 @@
    "entry_price": 0.5,
    "importo": 5.0,
    "opened": "2026-12-16T16:56:09"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will 4 Jensen Huang affairs be reported by December 31?",
-   "side": "N",
-   "entry_price": 0.7,
-   "importo": 5.0,
-   "opened": "2026-12-16T16:21:21"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Colts vs. Eagles",
+   "side": "Y",
+   "entry_price": 0.42,
+   "exit_price": 1.0,
+   "pnl": 6.9048,
+   "closed": "2026-12-17T08:09:23",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Nonthaburi 4: Billy Harris vs Ognjen Milic",
+   "side": "Y",
+   "entry_price": 0.8,
+   "exit_price": 0.01,
+   "pnl": -4.9375,
+   "closed": "2026-12-17T08:09:23",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Nonthaburi 4: Billy Harris vs Ognjen Milic",
+   "side": "Y",
+   "entry_price": 0.8,
+   "exit_price": 0.01,
+   "pnl": -4.9375,
+   "closed": "2026-12-17T08:09:23",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Charlotte FC be runner-up in the 2026 MLS?",
@@ -1054,36 +1084,6 @@
    "exit_price": 1.0,
    "pnl": 14.9203,
    "closed": "2026-12-16T17:02:08",
-   "motivo": "risoluzione (candela Binance 42883.94)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be above $46,000 on December 16?",
-   "side": "N",
-   "entry_price": 0.74,
-   "exit_price": 1.0,
-   "pnl": 1.7568,
-   "closed": "2026-12-16T17:02:07",
-   "motivo": "risoluzione (candela Binance 42883.94)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 16?",
-   "side": "Y",
-   "entry_price": 0.34,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-16T17:02:06",
-   "motivo": "risoluzione (candela Binance 42883.94)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be above $42,000 on December 16?",
-   "side": "Y",
-   "entry_price": 0.851,
-   "exit_price": 1.0,
-   "pnl": 0.8754,
-   "closed": "2026-12-16T17:02:05",
    "motivo": "risoluzione (candela Binance 42883.94)"
   }
  ]
