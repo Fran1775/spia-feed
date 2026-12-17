@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T06:07:01",
+ "generated_at": "2026-12-17T06:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 587,
+   "chiusi": 588,
    "aperti": 40,
-   "pnl": 26.84,
-   "rend_medio_pct": -0.1,
-   "t": -0.03,
-   "rend40_pct": -7.66,
-   "t40": -0.46
+   "pnl": 34.04,
+   "rend_medio_pct": 0.14,
+   "t": 0.04,
+   "rend40_pct": -1.68,
+   "t40": -0.1
   },
   {
    "id": "d3de059f5c",
@@ -174,7 +174,7 @@
     "pmin": 0.2
    },
    "chiusi": 0,
-   "aperti": 13,
+   "aperti": 15,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -195,7 +195,7 @@
     "pmin": 0.2
    },
    "chiusi": 0,
-   "aperti": 13,
+   "aperti": 14,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -204,6 +204,38 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Nonthaburi 4: Hayato Matsuoka vs Max Purcell",
+   "side": "N",
+   "entry_price": 0.24,
+   "importo": 5.0,
+   "opened": "2026-12-17T06:16:43"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Mark Ruffalo as Hulk?",
+   "side": "N",
+   "entry_price": 0.412,
+   "importo": 5.0,
+   "opened": "2026-12-17T06:16:43"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Mark Ruffalo as Hulk?",
+   "side": "N",
+   "entry_price": 0.412,
+   "importo": 5.0,
+   "opened": "2026-12-17T06:16:43"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will Bitcoin dip to $42,000 December 14-20?",
+   "side": "N",
+   "entry_price": 0.73,
+   "importo": 5.0,
+   "opened": "2026-12-17T06:16:43"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
@@ -651,41 +683,19 @@
    "entry_price": 0.83,
    "importo": 5.0,
    "opened": "2026-12-16T05:31:28"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "OpenAI's Broadcom chip serves a public model before 2028?",
-   "side": "Y",
-   "entry_price": 0.74,
-   "importo": 5.0,
-   "opened": "2026-12-15T20:59:48"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will OpenAI have the best AI model at the end of December 2026?",
-   "side": "Y",
-   "entry_price": 0.757,
-   "importo": 5.0,
-   "opened": "2026-12-15T20:59:47"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will OpenAI have the best AI model at the end of December 2026?",
-   "side": "N",
-   "entry_price": 0.244,
-   "importo": 5.0,
-   "opened": "2026-12-15T20:59:47"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be above $1,500 on December 17?",
-   "side": "Y",
-   "entry_price": 0.09,
-   "importo": 5.0,
-   "opened": "2026-12-15T19:28:11"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "O/U 2.5 Rounds",
+   "side": "N",
+   "entry_price": 0.41,
+   "exit_price": 1.0,
+   "pnl": 7.1951,
+   "closed": "2026-12-17T06:16:43",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "O/U 2.5 Rounds",
@@ -1068,16 +1078,6 @@
   },
   {
    "rule_id": "84fb9952fb",
-   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
-   "side": "Y",
-   "entry_price": 0.27,
-   "exit_price": 0.004,
-   "pnl": -4.9259,
-   "closed": "2026-12-16T05:31:28",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
    "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 445m and 460m?",
    "side": "Y",
    "entry_price": 0.27,
