@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T07:37:01",
+ "generated_at": "2026-12-17T08:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 589,
-   "aperti": 40,
-   "pnl": 29.24,
-   "rend_medio_pct": -0.02,
-   "t": -0.0,
-   "rend40_pct": -1.7,
-   "t40": -0.1
+   "chiusi": 590,
+   "aperti": 39,
+   "pnl": 30.74,
+   "rend_medio_pct": 0.03,
+   "t": 0.01,
+   "rend40_pct": 1.47,
+   "t40": 0.09
   },
   {
    "id": "d3de059f5c",
@@ -174,7 +174,7 @@
     "pmin": 0.2
    },
    "chiusi": 1,
-   "aperti": 15,
+   "aperti": 16,
    "pnl": 4.25,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "ICC Cricket World Cup Qualifiers Playoff: Jersey vs Canada",
+   "side": "Y",
+   "entry_price": 0.58,
+   "importo": 5.0,
+   "opened": "2026-12-17T07:50:53"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Bitcoin dip to $42,000 December 14-20?",
@@ -675,17 +683,19 @@
    "entry_price": 0.7,
    "importo": 5.0,
    "opened": "2026-12-16T16:21:21"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Ethereum dip to $1,300 in December?",
-   "side": "Y",
-   "entry_price": 0.6,
-   "importo": 5.0,
-   "opened": "2026-12-16T05:31:28"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Charlotte FC be runner-up in the 2026 MLS?",
+   "side": "N",
+   "entry_price": 0.77,
+   "exit_price": 1.0,
+   "pnl": 1.4935,
+   "closed": "2026-12-17T07:50:53",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Charlotte FC be runner-up in the 2026 MLS?",
@@ -1075,16 +1085,6 @@
    "pnl": 0.8754,
    "closed": "2026-12-16T17:02:05",
    "motivo": "risoluzione (candela Binance 42883.94)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 16?",
-   "side": "Y",
-   "entry_price": 0.54,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-16T17:02:04",
-   "motivo": "risoluzione (candela Binance 1312.8)"
   }
  ]
 }
