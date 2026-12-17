@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T02:07:01",
+ "generated_at": "2026-12-17T02:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 181,
+   "chiusi": 182,
    "aperti": 40,
-   "pnl": -121.49,
-   "rend_medio_pct": -1.64,
-   "t": -0.25,
-   "rend40_pct": 5.6,
-   "t40": 0.28
+   "pnl": -115.38,
+   "rend_medio_pct": -0.96,
+   "t": -0.14,
+   "rend40_pct": 10.51,
+   "t40": 0.52
   },
   {
    "id": "a042d572b3",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 580,
+   "chiusi": 582,
    "aperti": 40,
-   "pnl": 15.58,
-   "rend_medio_pct": -0.49,
-   "t": -0.12,
-   "rend40_pct": -12.8,
-   "t40": -0.78
+   "pnl": 24.76,
+   "rend_medio_pct": -0.17,
+   "t": -0.04,
+   "rend40_pct": -7.3,
+   "t40": -0.44
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 79,
+   "chiusi": 80,
    "aperti": 40,
-   "pnl": -6.82,
-   "rend_medio_pct": 5.38,
-   "t": 0.62,
-   "rend40_pct": 19.47,
-   "t40": 1.59
+   "pnl": -5.06,
+   "rend_medio_pct": 5.75,
+   "t": 0.67,
+   "rend40_pct": 22.85,
+   "t40": 1.92
   },
   {
    "id": "fin_B12",
@@ -162,6 +162,38 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+   "side": "Y",
+   "entry_price": 0.137,
+   "importo": 5.0,
+   "opened": "2026-12-17T02:33:42"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the match end in a draw?",
+   "side": "Y",
+   "entry_price": 0.46,
+   "importo": 5.0,
+   "opened": "2026-12-17T02:33:42"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Lakers vs. Timberwolves",
+   "side": "N",
+   "entry_price": 0.48,
+   "importo": 5.0,
+   "opened": "2026-12-17T02:15:32"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+   "side": "Y",
+   "entry_price": 0.132,
+   "importo": 5.0,
+   "opened": "2026-12-17T02:15:32"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Lakers vs. Timberwolves",
@@ -609,41 +641,49 @@
    "entry_price": 0.5,
    "importo": 5.0,
    "opened": "2026-12-13T15:22:42"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Chiefs vs. Bengals: O/U 50.5",
-   "side": "Y",
-   "entry_price": 0.49,
-   "importo": 5.0,
-   "opened": "2026-12-13T15:04:06"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Partizan vs. Spartak Subotica",
-   "side": "Y",
-   "entry_price": 0.51,
-   "importo": 5.0,
-   "opened": "2026-12-13T14:08:13"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "KK Crvena Zvezda vs. Borac",
-   "side": "Y",
-   "entry_price": 0.52,
-   "importo": 5.0,
-   "opened": "2026-12-13T13:13:25"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Nottingham Forest FC win on 2026-12-13?",
-   "side": "Y",
-   "entry_price": 0.46,
-   "importo": 5.0,
-   "opened": "2026-12-13T12:54:56"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 12, 5:00PM-6:00PM ET",
+   "side": "Y",
+   "entry_price": 0.74,
+   "exit_price": 1.0,
+   "pnl": 1.7568,
+   "closed": "2026-12-17T02:33:42",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Magic vs. 76ers",
+   "side": "Y",
+   "entry_price": 0.45,
+   "exit_price": 1.0,
+   "pnl": 6.1111,
+   "closed": "2026-12-17T02:33:41",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Predators vs. Kraken",
+   "side": "Y",
+   "entry_price": 0.62,
+   "exit_price": 1.0,
+   "pnl": 3.0645,
+   "closed": "2026-12-17T02:15:32",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Magic vs. 76ers",
+   "side": "Y",
+   "entry_price": 0.45,
+   "exit_price": 1.0,
+   "pnl": 6.1111,
+   "closed": "2026-12-17T02:15:32",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Predators vs. Kraken",
@@ -1002,46 +1042,6 @@
    "exit_price": 1.0,
    "pnl": 2.2464,
    "closed": "2026-12-15T17:02:55",
-   "motivo": "risoluzione (candela Binance 1384.99)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be above $1,300 on December 15?",
-   "side": "Y",
-   "entry_price": 0.879,
-   "exit_price": 1.0,
-   "pnl": 0.6883,
-   "closed": "2026-12-15T17:02:54",
-   "motivo": "risoluzione (candela Binance 1384.99)"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be above $42,000 on December 15?",
-   "side": "Y",
-   "entry_price": 0.809,
-   "exit_price": 1.0,
-   "pnl": 1.1805,
-   "closed": "2026-12-15T17:02:52",
-   "motivo": "risoluzione (candela Binance 44995.02)"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $42,000 and $44,000 on December 15?",
-   "side": "Y",
-   "entry_price": 0.381,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-15T17:02:51",
-   "motivo": "risoluzione (candela Binance 44995.02)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Ethereum be between $1,300 and $1,400 on December 15?",
-   "side": "Y",
-   "entry_price": 0.7,
-   "exit_price": 1.0,
-   "pnl": 2.1429,
-   "closed": "2026-12-15T17:02:50",
    "motivo": "risoluzione (candela Binance 1384.99)"
   }
  ]
