@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T07:07:01",
+ "generated_at": "2026-12-17T07:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 85,
+   "chiusi": 86,
    "aperti": 40,
-   "pnl": 25.22,
-   "rend_medio_pct": 12.54,
-   "t": 1.43,
-   "rend40_pct": 37.29,
-   "t40": 2.85
+   "pnl": 26.72,
+   "rend_medio_pct": 12.74,
+   "t": 1.47,
+   "rend40_pct": 40.5,
+   "t40": 3.21
   },
   {
    "id": "fin_B12",
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin dip to $42,000 December 14-20?",
+   "side": "N",
+   "entry_price": 0.77,
+   "importo": 5.0,
+   "opened": "2026-12-17T07:32:22"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will the price of Bitcoin be above $44,000 on December 18?",
@@ -675,17 +683,19 @@
    "entry_price": 0.6,
    "importo": 5.0,
    "opened": "2026-12-16T05:31:28"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 415m and 430m?",
-   "side": "N",
-   "entry_price": 0.83,
-   "importo": 5.0,
-   "opened": "2026-12-16T05:31:28"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Charlotte FC be runner-up in the 2026 MLS?",
+   "side": "N",
+   "entry_price": 0.77,
+   "exit_price": 1.0,
+   "pnl": 1.4935,
+   "closed": "2026-12-17T07:32:21",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Nonthaburi 4: Hayato Matsuoka vs Max Purcell",
@@ -1075,16 +1085,6 @@
    "pnl": -5.0,
    "closed": "2026-12-16T17:02:04",
    "motivo": "risoluzione (candela Binance 1312.8)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 16?",
-   "side": "Y",
-   "entry_price": 0.8,
-   "exit_price": 1.0,
-   "pnl": 1.25,
-   "closed": "2026-12-16T17:02:03",
-   "motivo": "risoluzione (candela Binance 0.723)"
   }
  ]
 }
