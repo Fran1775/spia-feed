@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T04:37:01",
+ "generated_at": "2026-12-17T05:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 585,
+   "chiusi": 586,
    "aperti": 40,
-   "pnl": 36.84,
-   "rend_medio_pct": 0.24,
-   "t": 0.06,
-   "rend40_pct": -0.62,
-   "t40": -0.04
+   "pnl": 31.84,
+   "rend_medio_pct": 0.07,
+   "t": 0.02,
+   "rend40_pct": -7.56,
+   "t40": -0.45
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 82,
+   "chiusi": 83,
    "aperti": 40,
-   "pnl": 12.02,
-   "rend_medio_pct": 9.78,
-   "t": 1.1,
-   "rend40_pct": 33.02,
-   "t40": 2.59
+   "pnl": 13.78,
+   "rend_medio_pct": 10.09,
+   "t": 1.15,
+   "rend40_pct": 32.78,
+   "t40": 2.57
   },
   {
    "id": "fin_B12",
@@ -174,7 +174,7 @@
     "pmin": 0.2
    },
    "chiusi": 0,
-   "aperti": 6,
+   "aperti": 8,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -195,7 +195,7 @@
     "pmin": 0.2
    },
    "chiusi": 0,
-   "aperti": 6,
+   "aperti": 8,
    "pnl": 0,
    "rend_medio_pct": 0.0,
    "t": 0.0,
@@ -204,6 +204,54 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the match end in a draw?",
+   "side": "Y",
+   "entry_price": 0.52,
+   "importo": 5.0,
+   "opened": "2026-12-17T05:00:39"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Nonthaburi 4: Hayato Matsuoka vs Max Purcell",
+   "side": "Y",
+   "entry_price": 0.54,
+   "importo": 5.0,
+   "opened": "2026-12-17T04:42:08"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Nonthaburi 4: Hayato Matsuoka vs Max Purcell",
+   "side": "Y",
+   "entry_price": 0.54,
+   "importo": 5.0,
+   "opened": "2026-12-17T04:42:08"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Nonthaburi 4: Hayato Matsuoka vs Max Purcell",
+   "side": "Y",
+   "entry_price": 0.54,
+   "importo": 5.0,
+   "opened": "2026-12-17T04:42:08"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Bitcoin Up or Down - December 16, 11:40PM-11:45PM ET",
+   "side": "Y",
+   "entry_price": 0.77,
+   "importo": 5.0,
+   "opened": "2026-12-17T04:42:08"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Bitcoin Up or Down - December 16, 11:40PM-11:45PM ET",
+   "side": "Y",
+   "entry_price": 0.77,
+   "importo": 5.0,
+   "opened": "2026-12-17T04:42:08"
+  },
   {
    "rule_id": "96811d443f",
    "market_nome": "Will Loki die in Avengers: Doomsday?",
@@ -635,57 +683,29 @@
    "entry_price": 0.46,
    "importo": 5.0,
    "opened": "2026-12-14T17:18:22"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Saudi Arabia recognize Israel by December 31, 2027?",
-   "side": "Y",
-   "entry_price": 0.2,
-   "importo": 5.0,
-   "opened": "2026-12-14T17:18:21"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Saudi Arabia recognize Israel by December 31, 2027?",
-   "side": "Y",
-   "entry_price": 0.2,
-   "importo": 5.0,
-   "opened": "2026-12-14T16:41:38"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Anthropic (ANT) 2027 revenue be above $140B?",
-   "side": "N",
-   "entry_price": 0.52,
-   "importo": 5.0,
-   "opened": "2026-12-14T13:53:52"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "US x Iran effective ceasefire continues through December 15, 2026?",
-   "side": "N",
-   "entry_price": 0.36,
-   "importo": 5.0,
-   "opened": "2026-12-14T12:19:05"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down - December 14, 3:15AM-3:30AM ET",
-   "side": "N",
-   "entry_price": 0.84,
-   "importo": 5.0,
-   "opened": "2026-12-14T08:24:00"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bkk Radnicki Belgrade vs. Kk Tamis",
-   "side": "N",
-   "entry_price": 0.51,
-   "importo": 5.0,
-   "opened": "2026-12-14T02:35:07"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin Up or Down - December 12, 4:00PM-8:00PM ET",
+   "side": "Y",
+   "entry_price": 0.27,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-17T05:00:39",
+   "motivo": "risoluzione"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 12, 4:00PM-8:00PM ET",
+   "side": "N",
+   "entry_price": 0.74,
+   "exit_price": 1.0,
+   "pnl": 1.7568,
+   "closed": "2026-12-17T04:42:07",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "O/U 2.5 Rounds",
@@ -1064,26 +1084,6 @@
    "exit_price": 0.994,
    "pnl": 19.76,
    "closed": "2026-12-15T20:59:44",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
-   "side": "Y",
-   "entry_price": 0.725,
-   "exit_price": 0.999,
-   "pnl": 1.8897,
-   "closed": "2026-12-15T19:13:49",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
-   "side": "Y",
-   "entry_price": 0.725,
-   "exit_price": 0.999,
-   "pnl": 1.8897,
-   "closed": "2026-12-15T19:13:49",
    "motivo": "prezzo a fine corsa"
   }
  ]
