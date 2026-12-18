@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:07:01",
+ "generated_at": "2026-12-18T16:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 593,
-   "aperti": 38,
-   "pnl": -7.83,
-   "rend_medio_pct": -0.27,
-   "t": -0.07,
-   "rend40_pct": -1.63,
-   "t40": -0.1
+   "chiusi": 594,
+   "aperti": 40,
+   "pnl": -6.4,
+   "rend_medio_pct": -0.22,
+   "t": -0.06,
+   "rend40_pct": -2.95,
+   "t40": -0.18
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 89,
+   "chiusi": 90,
    "aperti": 39,
-   "pnl": 32.31,
-   "rend_medio_pct": 13.57,
-   "t": 1.61,
-   "rend40_pct": 36.58,
-   "t40": 2.98
+   "pnl": 33.74,
+   "rend_medio_pct": 13.74,
+   "t": 1.65,
+   "rend40_pct": 39.78,
+   "t40": 3.38
   },
   {
    "id": "fin_B12",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 74,
-   "aperti": 22,
+   "aperti": 23,
    "pnl": 5.79,
    "rend_medio_pct": 1.57,
    "t": 0.19,
@@ -173,13 +173,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 3,
-   "aperti": 18,
-   "pnl": 2.92,
-   "rend_medio_pct": 19.5,
-   "t": 0.4,
-   "rend40_pct": 19.5,
-   "t40": 0.4
+   "chiusi": 4,
+   "aperti": 17,
+   "pnl": 4.35,
+   "rend_medio_pct": 21.77,
+   "t": 0.6,
+   "rend40_pct": 21.77,
+   "t40": 0.6
   },
   {
    "id": "c4cdb312b1",
@@ -194,16 +194,56 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 2,
-   "aperti": 14,
-   "pnl": -0.69,
-   "rend_medio_pct": -6.88,
-   "t": -0.11,
-   "rend40_pct": -6.88,
-   "t40": -0.11
+   "chiusi": 3,
+   "aperti": 13,
+   "pnl": 0.74,
+   "rend_medio_pct": 4.94,
+   "t": 0.11,
+   "rend40_pct": 4.94,
+   "t40": 0.11
   }
  ],
  "aperte": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will FC Bayern München win on 2026-12-18?",
+   "side": "Y",
+   "entry_price": 0.73,
+   "importo": 5.0,
+   "opened": "2026-12-18T16:14:58"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Warriors vs. Raptors",
+   "side": "Y",
+   "entry_price": 0.5,
+   "importo": 5.0,
+   "opened": "2026-12-18T16:14:58"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Robert Downey Jr. as Iron Man?",
+   "side": "Y",
+   "entry_price": 0.74,
+   "importo": 5.0,
+   "opened": "2026-12-18T16:14:58"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 19?",
+   "side": "N",
+   "entry_price": 0.77,
+   "importo": 5.0,
+   "opened": "2026-12-18T16:14:58"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 19?",
+   "side": "Y",
+   "entry_price": 0.22,
+   "importo": 5.0,
+   "opened": "2026-12-18T16:08:12"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Bitcoin be between $42,000 and $44,000 on December 19?",
@@ -509,38 +549,6 @@
    "opened": "2026-12-17T07:32:22"
   },
   {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the price of Bitcoin be above $44,000 on December 18?",
-   "side": "Y",
-   "entry_price": 0.77,
-   "importo": 5.0,
-   "opened": "2026-12-17T06:54:50"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Will the price of Bitcoin be above $44,000 on December 18?",
-   "side": "Y",
-   "entry_price": 0.77,
-   "importo": 5.0,
-   "opened": "2026-12-17T06:54:50"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Will the price of Bitcoin be above $44,000 on December 18?",
-   "side": "Y",
-   "entry_price": 0.77,
-   "importo": 5.0,
-   "opened": "2026-12-17T06:54:50"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the price of Bitcoin be above $44,000 on December 18?",
-   "side": "Y",
-   "entry_price": 0.77,
-   "importo": 5.0,
-   "opened": "2026-12-17T06:54:50"
-  },
-  {
    "rule_id": "96811d443f",
    "market_nome": "Mark Ruffalo as Hulk?",
    "side": "N",
@@ -675,17 +683,49 @@
    "entry_price": 0.77,
    "importo": 5.0,
    "opened": "2026-12-17T04:42:08"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Will Loki die in Avengers: Doomsday?",
-   "side": "N",
-   "entry_price": 0.33,
-   "importo": 5.0,
-   "opened": "2026-12-17T04:23:38"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be above $44,000 on December 18?",
+   "side": "Y",
+   "entry_price": 0.77,
+   "exit_price": 0.99,
+   "pnl": 1.4286,
+   "closed": "2026-12-18T16:14:57",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will the price of Bitcoin be above $44,000 on December 18?",
+   "side": "Y",
+   "entry_price": 0.77,
+   "exit_price": 0.99,
+   "pnl": 1.4286,
+   "closed": "2026-12-18T16:14:57",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Will the price of Bitcoin be above $44,000 on December 18?",
+   "side": "Y",
+   "entry_price": 0.77,
+   "exit_price": 0.99,
+   "pnl": 1.4286,
+   "closed": "2026-12-18T16:14:57",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will the price of Bitcoin be above $44,000 on December 18?",
+   "side": "Y",
+   "entry_price": 0.77,
+   "exit_price": 0.99,
+   "pnl": 1.4286,
+   "closed": "2026-12-18T16:14:57",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Spider-Man: Brand New Day be the top grossing movie of 2026?",
@@ -1044,46 +1084,6 @@
    "exit_price": 0.0,
    "pnl": -5.0,
    "closed": "2026-12-17T05:19:26",
-   "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin Up or Down - December 12, 4:00PM-8:00PM ET",
-   "side": "Y",
-   "entry_price": 0.27,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-17T05:00:39",
-   "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down - December 12, 4:00PM-8:00PM ET",
-   "side": "N",
-   "entry_price": 0.74,
-   "exit_price": 1.0,
-   "pnl": 1.7568,
-   "closed": "2026-12-17T04:42:07",
-   "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "O/U 2.5 Rounds",
-   "side": "N",
-   "entry_price": 0.3,
-   "exit_price": 1.0,
-   "pnl": 11.6667,
-   "closed": "2026-12-17T04:23:38",
-   "motivo": "risoluzione"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "O/U 2.5 Rounds",
-   "side": "N",
-   "entry_price": 0.3,
-   "exit_price": 1.0,
-   "pnl": 11.6667,
-   "closed": "2026-12-17T04:05:31",
    "motivo": "risoluzione"
   }
  ]
