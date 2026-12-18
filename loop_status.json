@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T14:37:01",
+ "generated_at": "2026-12-18T15:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 40,
-   "aperti": 4,
+   "aperti": 6,
    "pnl": 52.11,
    "rend_medio_pct": 26.05,
    "t": 2.33,
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 74,
-   "aperti": 14,
+   "aperti": 20,
    "pnl": 5.79,
    "rend_medio_pct": 1.57,
    "t": 0.19,
@@ -153,7 +153,7 @@
     "vol": "A"
    },
    "chiusi": 26,
-   "aperti": 3,
+   "aperti": 6,
    "pnl": -18.15,
    "rend_medio_pct": -13.96,
    "t": -0.91,
@@ -204,6 +204,94 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $42,000 and $44,000 on December 18?",
+   "side": "N",
+   "entry_price": 0.89,
+   "importo": 5.0,
+   "opened": "2026-12-18T14:52:12"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 18?",
+   "side": "N",
+   "entry_price": 0.858,
+   "importo": 5.0,
+   "opened": "2026-12-18T14:50:14"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 18?",
+   "side": "Y",
+   "entry_price": 0.76,
+   "importo": 5.0,
+   "opened": "2026-12-18T14:50:14"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be above $1,500 on December 18?",
+   "side": "N",
+   "entry_price": 0.799,
+   "importo": 5.0,
+   "opened": "2026-12-18T14:50:13"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Ethereum be above $1,500 on December 18?",
+   "side": "N",
+   "entry_price": 0.799,
+   "importo": 5.0,
+   "opened": "2026-12-18T14:50:13"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 18?",
+   "side": "N",
+   "entry_price": 0.834,
+   "importo": 5.0,
+   "opened": "2026-12-18T14:50:13"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 18?",
+   "side": "N",
+   "entry_price": 0.834,
+   "importo": 5.0,
+   "opened": "2026-12-18T14:50:13"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 18?",
+   "side": "N",
+   "entry_price": 0.769,
+   "importo": 5.0,
+   "opened": "2026-12-18T14:48:12"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 18?",
+   "side": "Y",
+   "entry_price": 0.7,
+   "importo": 5.0,
+   "opened": "2026-12-18T14:48:12"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 19?",
+   "side": "N",
+   "entry_price": 0.46,
+   "importo": 5.0,
+   "opened": "2026-12-18T14:46:12"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $44,000 on December 18?",
+   "side": "Y",
+   "entry_price": 0.73,
+   "importo": 5.0,
+   "opened": "2026-12-18T14:38:12"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 18?",
@@ -595,94 +683,6 @@
    "entry_price": 0.71,
    "importo": 5.0,
    "opened": "2026-12-17T04:23:38"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-   "side": "N",
-   "entry_price": 0.571,
-   "importo": 5.0,
-   "opened": "2026-12-17T04:05:31"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-   "side": "N",
-   "entry_price": 0.571,
-   "importo": 5.0,
-   "opened": "2026-12-17T04:05:31"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
-   "side": "N",
-   "entry_price": 0.571,
-   "importo": 5.0,
-   "opened": "2026-12-17T04:05:31"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down - December 16, 10:45PM-10:50PM ET",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 5.0,
-   "opened": "2026-12-17T03:47:06"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Bitcoin Up or Down - December 16, 10:45PM-10:50PM ET",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 5.0,
-   "opened": "2026-12-17T03:47:06"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Bitcoin Up or Down - December 16, 10:45PM-10:50PM ET",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 5.0,
-   "opened": "2026-12-17T03:47:06"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-   "side": "Y",
-   "entry_price": 0.534,
-   "importo": 5.0,
-   "opened": "2026-12-17T03:47:05"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Bitcoin Up or Down - December 16, 9:50PM-9:55PM ET",
-   "side": "N",
-   "entry_price": 0.79,
-   "importo": 5.0,
-   "opened": "2026-12-17T02:52:08"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Bitcoin Up or Down - December 16, 9:50PM-9:55PM ET",
-   "side": "N",
-   "entry_price": 0.79,
-   "importo": 5.0,
-   "opened": "2026-12-17T02:52:08"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the average Ornn H200 rental price in January 2027 be above $5.50?",
-   "side": "N",
-   "entry_price": 0.55,
-   "importo": 5.0,
-   "opened": "2026-12-17T02:52:07"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Will the match end in a draw?",
-   "side": "Y",
-   "entry_price": 0.46,
-   "importo": 5.0,
-   "opened": "2026-12-17T02:52:07"
   }
  ],
  "ultime_chiuse": [
