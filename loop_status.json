@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:07:01",
+ "generated_at": "2026-12-18T19:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 91,
-   "aperti": 39,
+   "aperti": 40,
    "pnl": 28.76,
    "rend_medio_pct": 12.49,
    "t": 1.5,
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 87,
-   "aperti": 24,
+   "aperti": 25,
    "pnl": 12.22,
    "rend_medio_pct": 2.81,
    "t": 0.38,
@@ -174,7 +174,7 @@
     "pmin": 0.2
    },
    "chiusi": 6,
-   "aperti": 16,
+   "aperti": 17,
    "pnl": -5.5,
    "rend_medio_pct": -18.32,
    "t": -0.55,
@@ -204,6 +204,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 19?",
+   "side": "Y",
+   "entry_price": 0.59,
+   "importo": 5.0,
+   "opened": "2026-12-18T19:24:17"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 19?",
+   "side": "Y",
+   "entry_price": 0.59,
+   "importo": 5.0,
+   "opened": "2026-12-18T19:24:17"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of XRP be between $0.80 and $0.90 on December 20?",
+   "side": "Y",
+   "entry_price": 0.16,
+   "importo": 5.0,
+   "opened": "2026-12-18T19:10:15"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
@@ -659,30 +683,6 @@
    "entry_price": 0.8,
    "importo": 5.0,
    "opened": "2026-12-17T05:57:23"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Bitcoin Up or Down - December 17, 12:55AM-1:00AM ET",
-   "side": "Y",
-   "entry_price": 0.73,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:57:23"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Bitcoin Up or Down - December 17, 12:55AM-1:00AM ET",
-   "side": "Y",
-   "entry_price": 0.73,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:57:23"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Taylor Swift pregnant by June 30, 2027?",
-   "side": "N",
-   "entry_price": 0.36,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:38:32"
   }
  ],
  "ultime_chiuse": [
