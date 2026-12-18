@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:07:01",
+ "generated_at": "2026-12-18T09:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 74,
-   "aperti": 12,
+   "aperti": 13,
    "pnl": 5.79,
    "rend_medio_pct": 1.57,
    "t": 0.19,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 18?",
+   "side": "Y",
+   "entry_price": 0.61,
+   "importo": 5.0,
+   "opened": "2026-12-18T09:26:11"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Ethereum be above $1,500 on December 19?",
@@ -675,14 +683,6 @@
    "entry_price": 0.46,
    "importo": 5.0,
    "opened": "2026-12-17T02:33:42"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Lakers vs. Timberwolves",
-   "side": "N",
-   "entry_price": 0.48,
-   "importo": 5.0,
-   "opened": "2026-12-17T02:15:32"
   }
  ],
  "ultime_chiuse": [
