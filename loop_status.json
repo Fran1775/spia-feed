@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T20:37:01",
+ "generated_at": "2026-12-18T21:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 44,
-   "aperti": 8,
+   "aperti": 9,
    "pnl": 59.28,
    "rend_medio_pct": 26.95,
    "t": 2.64,
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 87,
-   "aperti": 25,
+   "aperti": 26,
    "pnl": 12.22,
    "rend_medio_pct": 2.81,
    "t": 0.38,
@@ -204,6 +204,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be above $44,000 on December 19?",
+   "side": "N",
+   "entry_price": 0.06,
+   "importo": 5.0,
+   "opened": "2026-12-18T20:50:13"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Solana be above $55 on December 20?",
+   "side": "N",
+   "entry_price": 0.14,
+   "importo": 5.0,
+   "opened": "2026-12-18T20:40:14"
+  },
   {
    "rule_id": "fin_A12",
    "market_nome": "Will the price of Bitcoin be above $44,000 on December 20?",
@@ -667,22 +683,6 @@
    "entry_price": 0.73,
    "importo": 5.0,
    "opened": "2026-12-17T06:16:43"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-   "side": "Y",
-   "entry_price": 0.8,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:57:23"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
-   "side": "Y",
-   "entry_price": 0.8,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:57:23"
   }
  ],
  "ultime_chiuse": [
