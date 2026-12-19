@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:37:01",
+ "generated_at": "2026-12-19T15:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 92,
+   "chiusi": 93,
    "aperti": 39,
-   "pnl": 23.89,
-   "rend_medio_pct": 11.3,
-   "t": 1.36,
-   "rend40_pct": 33.6,
-   "t40": 2.65
+   "pnl": 18.94,
+   "rend_medio_pct": 10.11,
+   "t": 1.22,
+   "rend40_pct": 30.59,
+   "t40": 2.33
   },
   {
    "id": "fin_B12",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 87,
-   "aperti": 35,
+   "aperti": 36,
    "pnl": 12.22,
    "rend_medio_pct": 2.81,
    "t": 0.38,
@@ -204,6 +204,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Teyonah Parris as Monica Rambeau?",
+   "side": "N",
+   "entry_price": 0.74,
+   "importo": 5.0,
+   "opened": "2026-12-19T14:55:54"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Solana be between $50 and $60 on December 19?",
+   "side": "Y",
+   "entry_price": 0.27,
+   "importo": 5.0,
+   "opened": "2026-12-19T14:38:12"
+  },
   {
    "rule_id": "fin_B12",
    "market_nome": "Will the price of Bitcoin be above $48,000 on December 19?",
@@ -645,14 +661,6 @@
    "opened": "2026-12-18T16:14:58"
   },
   {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the price of Bitcoin be above $46,000 on December 19?",
-   "side": "N",
-   "entry_price": 0.77,
-   "importo": 5.0,
-   "opened": "2026-12-18T16:14:58"
-  },
-  {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Bitcoin be above $46,000 on December 19?",
    "side": "Y",
@@ -675,17 +683,19 @@
    "entry_price": 0.16,
    "importo": 5.0,
    "opened": "2026-12-18T16:04:12"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 19?",
-   "side": "N",
-   "entry_price": 0.41,
-   "importo": 5.0,
-   "opened": "2026-12-18T15:52:11"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 19?",
+   "side": "N",
+   "entry_price": 0.77,
+   "exit_price": 0.008,
+   "pnl": -4.9481,
+   "closed": "2026-12-19T14:55:54",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Bitcoin dip to $40,000 December 14-20?",
@@ -1075,16 +1085,6 @@
    "pnl": 0.8824,
    "closed": "2026-12-17T17:02:16",
    "motivo": "risoluzione (candela Binance 1480.86)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be above $44,000 on December 17?",
-   "side": "Y",
-   "entry_price": 0.914,
-   "exit_price": 1.0,
-   "pnl": 0.4705,
-   "closed": "2026-12-17T17:02:15",
-   "motivo": "risoluzione (candela Binance 45774.96)"
   }
  ]
 }
