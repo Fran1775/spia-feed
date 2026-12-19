@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:37:01",
+ "generated_at": "2026-12-19T06:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 44,
-   "aperti": 15,
+   "aperti": 16,
    "pnl": 59.28,
    "rend_medio_pct": 26.95,
    "t": 2.64,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 20?",
+   "side": "Y",
+   "entry_price": 0.09,
+   "importo": 5.0,
+   "opened": "2026-12-19T05:54:12"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Ethereum be above $1,600 on December 19?",
@@ -675,14 +683,6 @@
    "entry_price": 0.116,
    "importo": 5.0,
    "opened": "2026-12-18T05:38:12"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 19?",
-   "side": "N",
-   "entry_price": 0.36,
-   "importo": 5.0,
-   "opened": "2026-12-18T01:12:12"
   }
  ],
  "ultime_chiuse": [
