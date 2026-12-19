@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:37:01",
+ "generated_at": "2026-12-19T07:07:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 91,
-   "aperti": 40,
-   "pnl": 28.76,
-   "rend_medio_pct": 12.49,
-   "t": 1.5,
-   "rend40_pct": 36.62,
-   "t40": 2.99
+   "chiusi": 92,
+   "aperti": 39,
+   "pnl": 23.89,
+   "rend_medio_pct": 11.3,
+   "t": 1.36,
+   "rend40_pct": 33.6,
+   "t40": 2.65
   },
   {
    "id": "fin_B12",
@@ -153,7 +153,7 @@
     "vol": "A"
    },
    "chiusi": 31,
-   "aperti": 7,
+   "aperti": 8,
    "pnl": -9.33,
    "rend_medio_pct": -6.02,
    "t": -0.45,
@@ -195,7 +195,7 @@
     "pmin": 0.2
    },
    "chiusi": 5,
-   "aperti": 12,
+   "aperti": 13,
    "pnl": -9.11,
    "rend_medio_pct": -36.43,
    "t": -1.04,
@@ -204,6 +204,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 20?",
+   "side": "N",
+   "entry_price": 0.18,
+   "importo": 5.0,
+   "opened": "2026-12-19T07:04:12"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Will Bitcoin reach $48,000 December 14-20?",
+   "side": "Y",
+   "entry_price": 0.56,
+   "importo": 5.0,
+   "opened": "2026-12-19T06:44:54"
+  },
   {
    "rule_id": "fin_B12",
    "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 20?",
@@ -667,25 +683,19 @@
    "entry_price": 0.43,
    "importo": 5.0,
    "opened": "2026-12-18T15:16:19"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 19?",
-   "side": "N",
-   "entry_price": 0.46,
-   "importo": 5.0,
-   "opened": "2026-12-18T14:46:12"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be above $1,500 on December 19?",
-   "side": "Y",
-   "entry_price": 0.116,
-   "importo": 5.0,
-   "opened": "2026-12-18T05:38:12"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin dip to $40,000 December 14-20?",
+   "side": "Y",
+   "entry_price": 0.36,
+   "exit_price": 0.009,
+   "pnl": -4.875,
+   "closed": "2026-12-19T06:44:54",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "96811d443f",
    "market_nome": "Will Loki die in Avengers: Doomsday?",
@@ -1074,16 +1084,6 @@
    "exit_price": 1.0,
    "pnl": 0.4705,
    "closed": "2026-12-17T17:02:15",
-   "motivo": "risoluzione (candela Binance 45774.96)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 17?",
-   "side": "N",
-   "entry_price": 0.822,
-   "exit_price": 1.0,
-   "pnl": 1.0827,
-   "closed": "2026-12-17T17:02:14",
    "motivo": "risoluzione (candela Binance 45774.96)"
   }
  ]
