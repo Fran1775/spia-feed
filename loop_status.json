@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T20:07:01",
+ "generated_at": "2026-12-19T20:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 94,
+   "chiusi": 95,
    "aperti": 39,
-   "pnl": 14.02,
-   "rend_medio_pct": 8.96,
-   "t": 1.08,
-   "rend40_pct": 27.24,
-   "t40": 2.02
+   "pnl": 17.58,
+   "rend_medio_pct": 9.61,
+   "t": 1.17,
+   "rend40_pct": 28.3,
+   "t40": 2.09
   },
   {
    "id": "fin_B12",
@@ -173,13 +173,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 7,
+   "chiusi": 8,
    "aperti": 16,
-   "pnl": -10.41,
-   "rend_medio_pct": -29.74,
-   "t": -0.97,
-   "rend40_pct": -29.74,
-   "t40": -0.97
+   "pnl": -6.86,
+   "rend_medio_pct": -17.14,
+   "t": -0.59,
+   "rend40_pct": -17.14,
+   "t40": -0.59
   },
   {
    "id": "c4cdb312b1",
@@ -194,16 +194,40 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 5,
+   "chiusi": 6,
    "aperti": 14,
-   "pnl": -9.11,
-   "rend_medio_pct": -36.43,
-   "t": -1.04,
-   "rend40_pct": -36.43,
-   "t40": -1.04
+   "pnl": -5.55,
+   "rend_medio_pct": -18.51,
+   "t": -0.55,
+   "rend40_pct": -18.51,
+   "t40": -0.55
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 20?",
+   "side": "Y",
+   "entry_price": 0.79,
+   "importo": 5.0,
+   "opened": "2026-12-19T20:14:57"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 20?",
+   "side": "Y",
+   "entry_price": 0.79,
+   "importo": 5.0,
+   "opened": "2026-12-19T20:14:57"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 20?",
+   "side": "Y",
+   "entry_price": 0.79,
+   "importo": 5.0,
+   "opened": "2026-12-19T20:14:57"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 21?",
@@ -659,33 +683,39 @@
    "entry_price": 0.8,
    "importo": 5.0,
    "opened": "2026-12-17T05:57:23"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Bitcoin Up or Down - December 17, 12:55AM-1:00AM ET",
-   "side": "Y",
-   "entry_price": 0.73,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:57:23"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Bitcoin Up or Down - December 17, 12:55AM-1:00AM ET",
-   "side": "Y",
-   "entry_price": 0.73,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:57:23"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Taylor Swift pregnant by June 30, 2027?",
-   "side": "N",
-   "entry_price": 0.36,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:38:32"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+   "side": "N",
+   "entry_price": 0.571,
+   "exit_price": 0.977,
+   "pnl": 3.5552,
+   "closed": "2026-12-19T20:14:57",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+   "side": "N",
+   "entry_price": 0.571,
+   "exit_price": 0.977,
+   "pnl": 3.5552,
+   "closed": "2026-12-19T20:14:57",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
+   "side": "N",
+   "entry_price": 0.571,
+   "exit_price": 0.977,
+   "pnl": 3.5552,
+   "closed": "2026-12-19T20:14:57",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "fin_A12",
    "market_nome": "Will the price of XRP be above $0.80 on December 19?",
@@ -1054,36 +1084,6 @@
    "exit_price": 0.009,
    "pnl": -4.875,
    "closed": "2026-12-19T06:44:54",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Will Loki die in Avengers: Doomsday?",
-   "side": "N",
-   "entry_price": 0.33,
-   "exit_price": 0.002,
-   "pnl": -4.9697,
-   "closed": "2026-12-18T19:05:39",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Will Loki die in Avengers: Doomsday?",
-   "side": "N",
-   "entry_price": 0.33,
-   "exit_price": 0.002,
-   "pnl": -4.9697,
-   "closed": "2026-12-18T19:05:39",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Loki die in Avengers: Doomsday?",
-   "side": "N",
-   "entry_price": 0.33,
-   "exit_price": 0.002,
-   "pnl": -4.9697,
-   "closed": "2026-12-18T19:05:39",
    "motivo": "prezzo a fine corsa"
   }
  ]
