@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T11:37:02",
+ "generated_at": "2026-12-20T12:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 53,
-   "aperti": 11,
+   "aperti": 12,
    "pnl": 37.82,
    "rend_medio_pct": 14.27,
    "t": 1.32,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 21?",
+   "side": "N",
+   "entry_price": 0.8,
+   "importo": 5.0,
+   "opened": "2026-12-20T11:52:12"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of XRP be above $0.80 on December 21?",
@@ -670,14 +678,6 @@
   },
   {
    "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 20?",
-   "side": "N",
-   "entry_price": 0.54,
-   "importo": 5.0,
-   "opened": "2026-12-18T17:00:17"
-  },
-  {
-   "rule_id": "fin_B08",
    "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 20?",
    "side": "N",
    "entry_price": 0.54,
