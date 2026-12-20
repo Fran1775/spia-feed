@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:37:01",
+ "generated_at": "2026-12-20T01:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 596,
+   "chiusi": 597,
    "aperti": 40,
-   "pnl": -9.62,
-   "rend_medio_pct": -0.33,
-   "t": -0.08,
-   "rend40_pct": -2.91,
-   "t40": -0.18
+   "pnl": -5.35,
+   "rend_medio_pct": -0.19,
+   "t": -0.05,
+   "rend40_pct": -1.34,
+   "t40": -0.08
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 95,
+   "chiusi": 96,
    "aperti": 39,
-   "pnl": 17.58,
-   "rend_medio_pct": 9.61,
-   "t": 1.17,
-   "rend40_pct": 28.3,
-   "t40": 2.09
+   "pnl": 18.76,
+   "rend_medio_pct": 9.76,
+   "t": 1.2,
+   "rend40_pct": 27.23,
+   "t40": 2.02
   },
   {
    "id": "fin_B12",
@@ -173,13 +173,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 8,
+   "chiusi": 9,
    "aperti": 16,
-   "pnl": -6.86,
-   "rend_medio_pct": -17.14,
-   "t": -0.59,
-   "rend40_pct": -17.14,
-   "t40": -0.59
+   "pnl": -5.67,
+   "rend_medio_pct": -12.59,
+   "t": -0.48,
+   "rend40_pct": -12.59,
+   "t40": -0.48
   },
   {
    "id": "c4cdb312b1",
@@ -194,16 +194,48 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 6,
+   "chiusi": 7,
    "aperti": 14,
-   "pnl": -5.55,
-   "rend_medio_pct": -18.51,
-   "t": -0.55,
-   "rend40_pct": -18.51,
-   "t40": -0.55
+   "pnl": -4.36,
+   "rend_medio_pct": -12.47,
+   "t": -0.43,
+   "rend40_pct": -12.47,
+   "t40": -0.43
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "James Cook III: Anytime Touchdown",
+   "side": "Y",
+   "entry_price": 0.65,
+   "importo": 5.0,
+   "opened": "2026-12-20T00:45:39"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "James Cook III: Anytime Touchdown",
+   "side": "Y",
+   "entry_price": 0.65,
+   "importo": 5.0,
+   "opened": "2026-12-20T00:45:39"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "James Cook III: Anytime Touchdown",
+   "side": "Y",
+   "entry_price": 0.65,
+   "importo": 5.0,
+   "opened": "2026-12-20T00:45:39"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Lakers vs. Nuggets",
+   "side": "Y",
+   "entry_price": 0.32,
+   "importo": 5.0,
+   "opened": "2026-12-20T00:45:38"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will the price of Bitcoin be above $46,000 on December 20?",
@@ -651,41 +683,49 @@
    "entry_price": 0.77,
    "importo": 5.0,
    "opened": "2026-12-17T07:32:22"
-  },
+  }
+ ],
+ "ultime_chiuse": [
   {
-   "rule_id": "96811d443f",
-   "market_nome": "Will Bitcoin dip to $42,000 December 14-20?",
-   "side": "N",
-   "entry_price": 0.73,
-   "importo": 5.0,
-   "opened": "2026-12-17T06:16:43"
+   "rule_id": "a042d572b3",
+   "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
+   "side": "Y",
+   "entry_price": 0.534,
+   "exit_price": 0.99,
+   "pnl": 4.2697,
+   "closed": "2026-12-20T00:45:38",
+   "motivo": "prezzo a fine corsa"
   },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
    "side": "Y",
    "entry_price": 0.8,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:57:23"
+   "exit_price": 0.99,
+   "pnl": 1.1875,
+   "closed": "2026-12-20T00:45:38",
+   "motivo": "prezzo a fine corsa"
   },
   {
    "rule_id": "96811d443f",
    "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
    "side": "Y",
    "entry_price": 0.8,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:57:23"
+   "exit_price": 0.99,
+   "pnl": 1.1875,
+   "closed": "2026-12-20T00:45:38",
+   "motivo": "prezzo a fine corsa"
   },
   {
    "rule_id": "c4cdb312b1",
    "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
    "side": "Y",
    "entry_price": 0.8,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:57:23"
-  }
- ],
- "ultime_chiuse": [
+   "exit_price": 0.99,
+   "pnl": 1.1875,
+   "closed": "2026-12-20T00:45:38",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 400m?",
@@ -1045,46 +1085,6 @@
    "pnl": -5.0,
    "closed": "2026-12-19T17:02:03",
    "motivo": "risoluzione (candela Binance 47181.25)"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 19?",
-   "side": "Y",
-   "entry_price": 0.59,
-   "exit_price": 0.01,
-   "pnl": -4.9153,
-   "closed": "2026-12-19T16:08:11",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 19?",
-   "side": "Y",
-   "entry_price": 0.59,
-   "exit_price": 0.01,
-   "pnl": -4.9153,
-   "closed": "2026-12-19T16:08:11",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the price of Bitcoin be above $46,000 on December 19?",
-   "side": "N",
-   "entry_price": 0.77,
-   "exit_price": 0.008,
-   "pnl": -4.9481,
-   "closed": "2026-12-19T14:55:54",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin dip to $40,000 December 14-20?",
-   "side": "Y",
-   "entry_price": 0.36,
-   "exit_price": 0.009,
-   "pnl": -4.875,
-   "closed": "2026-12-19T06:44:54",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
