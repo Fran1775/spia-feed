@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T10:37:01",
+ "generated_at": "2026-12-20T11:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 107,
-   "aperti": 25,
+   "aperti": 27,
    "pnl": 0.03,
    "rend_medio_pct": 0.01,
    "t": 0.0,
@@ -204,6 +204,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of XRP be above $0.80 on December 21?",
+   "side": "N",
+   "entry_price": 0.76,
+   "importo": 5.0,
+   "opened": "2026-12-20T11:06:13"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of XRP be between $0.80 and $0.90 on December 21?",
+   "side": "N",
+   "entry_price": 0.74,
+   "importo": 5.0,
+   "opened": "2026-12-20T10:50:13"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 21?",
@@ -667,22 +683,6 @@
    "entry_price": 0.54,
    "importo": 5.0,
    "opened": "2026-12-18T17:00:17"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be above $1,400 on December 20?",
-   "side": "N",
-   "entry_price": 0.055,
-   "importo": 5.0,
-   "opened": "2026-12-18T17:00:16"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be above $44,000 on December 20?",
-   "side": "N",
-   "entry_price": 0.16,
-   "importo": 5.0,
-   "opened": "2026-12-18T17:00:16"
   }
  ],
  "ultime_chiuse": [
