@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:37:01",
+ "generated_at": "2026-12-20T10:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 97,
+   "chiusi": 98,
    "aperti": 39,
-   "pnl": 13.83,
-   "rend_medio_pct": 8.64,
-   "t": 1.06,
-   "rend40_pct": 27.26,
-   "t40": 2.02
+   "pnl": 15.23,
+   "rend_medio_pct": 8.84,
+   "t": 1.1,
+   "rend40_pct": 25.56,
+   "t40": 1.91
   },
   {
    "id": "fin_B12",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 107,
-   "aperti": 24,
+   "aperti": 25,
    "pnl": 0.03,
    "rend_medio_pct": 0.01,
    "t": 0.0,
@@ -173,13 +173,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 10,
+   "chiusi": 11,
    "aperti": 16,
-   "pnl": -10.58,
-   "rend_medio_pct": -21.16,
-   "t": -0.84,
-   "rend40_pct": -21.16,
-   "t40": -0.84
+   "pnl": -8.83,
+   "rend_medio_pct": -16.06,
+   "t": -0.69,
+   "rend40_pct": -16.06,
+   "t40": -0.69
   },
   {
    "id": "c4cdb312b1",
@@ -204,6 +204,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 21?",
+   "side": "Y",
+   "entry_price": 0.73,
+   "importo": 5.0,
+   "opened": "2026-12-20T10:02:13"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Counter-Strike: Phantom vs GLITCH (BO3) - European Pro League Playoffs",
+   "side": "N",
+   "entry_price": 0.44,
+   "importo": 5.0,
+   "opened": "2026-12-20T09:48:31"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Counter-Strike: Phantom vs GLITCH (BO3) - European Pro League Playoffs",
+   "side": "N",
+   "entry_price": 0.44,
+   "importo": 5.0,
+   "opened": "2026-12-20T09:48:31"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Ethereum be above $1,500 on December 21?",
@@ -659,33 +683,29 @@
    "entry_price": 0.16,
    "importo": 5.0,
    "opened": "2026-12-18T17:00:16"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be above $44,000 on December 20?",
-   "side": "N",
-   "entry_price": 0.16,
-   "importo": 5.0,
-   "opened": "2026-12-18T17:00:16"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will FC Bayern München win on 2026-12-18?",
-   "side": "Y",
-   "entry_price": 0.73,
-   "importo": 5.0,
-   "opened": "2026-12-18T16:14:58"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Warriors vs. Raptors",
-   "side": "Y",
-   "entry_price": 0.5,
-   "importo": 5.0,
-   "opened": "2026-12-18T16:14:58"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will Bitcoin dip to $42,000 December 14-20?",
+   "side": "N",
+   "entry_price": 0.73,
+   "exit_price": 0.985,
+   "pnl": 1.7466,
+   "closed": "2026-12-20T09:48:31",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin dip to $42,000 December 14-20?",
+   "side": "N",
+   "entry_price": 0.77,
+   "exit_price": 0.985,
+   "pnl": 1.3961,
+   "closed": "2026-12-20T09:48:31",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "96811d443f",
    "market_nome": "Teyonah Parris as Monica Rambeau?",
@@ -1064,26 +1084,6 @@
    "exit_price": 0.0,
    "pnl": -5.0,
    "closed": "2026-12-19T17:02:08",
-   "motivo": "risoluzione (candela Binance 1562.39)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 19?",
-   "side": "N",
-   "entry_price": 0.42,
-   "exit_price": 1.0,
-   "pnl": 6.9048,
-   "closed": "2026-12-19T17:02:07",
-   "motivo": "risoluzione (candela Binance 1562.39)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 19?",
-   "side": "N",
-   "entry_price": 0.45,
-   "exit_price": 1.0,
-   "pnl": 6.1111,
-   "closed": "2026-12-19T17:02:06",
    "motivo": "risoluzione (candela Binance 1562.39)"
   }
  ]
