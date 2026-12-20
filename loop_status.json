@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T02:37:02",
+ "generated_at": "2026-12-20T03:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,12 +95,12 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 96,
-   "aperti": 39,
-   "pnl": 18.76,
-   "rend_medio_pct": 9.76,
-   "t": 1.2,
-   "rend40_pct": 27.23,
+   "chiusi": 97,
+   "aperti": 38,
+   "pnl": 13.83,
+   "rend_medio_pct": 8.64,
+   "t": 1.06,
+   "rend40_pct": 27.26,
    "t40": 2.02
   },
   {
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 107,
-   "aperti": 20,
+   "aperti": 22,
    "pnl": 0.03,
    "rend_medio_pct": 0.01,
    "t": 0.0,
@@ -173,13 +173,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 9,
-   "aperti": 16,
-   "pnl": -5.67,
-   "rend_medio_pct": -12.59,
-   "t": -0.48,
-   "rend40_pct": -12.59,
-   "t40": -0.48
+   "chiusi": 10,
+   "aperti": 15,
+   "pnl": -10.58,
+   "rend_medio_pct": -21.16,
+   "t": -0.84,
+   "rend40_pct": -21.16,
+   "t40": -0.84
   },
   {
    "id": "c4cdb312b1",
@@ -194,16 +194,32 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 7,
-   "aperti": 14,
-   "pnl": -4.36,
-   "rend_medio_pct": -12.47,
-   "t": -0.43,
-   "rend40_pct": -12.47,
-   "t40": -0.43
+   "chiusi": 8,
+   "aperti": 13,
+   "pnl": -9.28,
+   "rend_medio_pct": -23.19,
+   "t": -0.85,
+   "rend40_pct": -23.19,
+   "t40": -0.85
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be above $1,600 on December 21?",
+   "side": "N",
+   "entry_price": 0.78,
+   "importo": 5.0,
+   "opened": "2026-12-20T03:06:12"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $44,000 on December 21?",
+   "side": "Y",
+   "entry_price": 0.89,
+   "importo": 5.0,
+   "opened": "2026-12-20T03:04:12"
+  },
   {
    "rule_id": "fin_B12",
    "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 21?",
@@ -299,14 +315,6 @@
    "entry_price": 0.643,
    "importo": 5.0,
    "opened": "2026-12-19T16:08:11"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Teyonah Parris as Monica Rambeau?",
-   "side": "N",
-   "entry_price": 0.74,
-   "importo": 5.0,
-   "opened": "2026-12-19T14:55:54"
   },
   {
    "rule_id": "fin_A12",
@@ -675,17 +683,39 @@
    "entry_price": 0.75,
    "importo": 5.0,
    "opened": "2026-12-17T08:09:23"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
-   "side": "N",
-   "entry_price": 0.75,
-   "importo": 5.0,
-   "opened": "2026-12-17T08:09:23"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Teyonah Parris as Monica Rambeau?",
+   "side": "N",
+   "entry_price": 0.57,
+   "exit_price": 0.01,
+   "pnl": -4.9123,
+   "closed": "2026-12-20T03:03:38",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Teyonah Parris as Monica Rambeau?",
+   "side": "N",
+   "entry_price": 0.57,
+   "exit_price": 0.01,
+   "pnl": -4.9123,
+   "closed": "2026-12-20T03:03:38",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Teyonah Parris as Monica Rambeau?",
+   "side": "N",
+   "entry_price": 0.74,
+   "exit_price": 0.01,
+   "pnl": -4.9324,
+   "closed": "2026-12-20T03:03:38",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be less than 400m?",
@@ -1055,36 +1085,6 @@
    "pnl": 6.1111,
    "closed": "2026-12-19T17:02:06",
    "motivo": "risoluzione (candela Binance 1562.39)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 19?",
-   "side": "N",
-   "entry_price": 0.514,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-19T17:02:05",
-   "motivo": "risoluzione (candela Binance 1562.39)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 19?",
-   "side": "N",
-   "entry_price": 0.546,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-19T17:02:04",
-   "motivo": "risoluzione (candela Binance 1562.39)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 19?",
-   "side": "N",
-   "entry_price": 0.62,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-19T17:02:03",
-   "motivo": "risoluzione (candela Binance 47181.25)"
   }
  ]
 }
