@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:07:01",
+ "generated_at": "2026-12-22T09:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 138,
-   "aperti": 12,
+   "aperti": 13,
    "pnl": -57.56,
    "rend_medio_pct": -8.34,
    "t": -0.93,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 23?",
+   "side": "Y",
+   "entry_price": 0.53,
+   "importo": 5.0,
+   "opened": "2026-12-22T09:28:19"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Boxing: Jake Paul vs. Cédric Doumbé",
@@ -675,14 +683,6 @@
    "entry_price": 0.71,
    "importo": 5.0,
    "opened": "2026-12-17T04:23:38"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down - December 16, 10:45PM-10:50PM ET",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 5.0,
-   "opened": "2026-12-17T03:47:06"
   }
  ],
  "ultime_chiuse": [
