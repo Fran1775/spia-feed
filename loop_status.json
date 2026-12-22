@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:07:01",
+ "generated_at": "2026-12-22T07:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,12 +56,12 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 184,
+   "chiusi": 185,
    "aperti": 40,
-   "pnl": -113.47,
-   "rend_medio_pct": -0.74,
-   "t": -0.11,
-   "rend40_pct": 7.76,
+   "pnl": -118.47,
+   "rend_medio_pct": -1.28,
+   "t": -0.19,
+   "rend40_pct": 7.74,
    "t40": 0.39
   },
   {
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Boxing: Jake Paul vs. Cédric Doumbé",
+   "side": "Y",
+   "entry_price": 0.69,
+   "importo": 5.0,
+   "opened": "2026-12-22T07:18:27"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Boxing: Jake Paul vs. Cédric Doumbé",
@@ -675,17 +683,19 @@
    "entry_price": 0.68,
    "importo": 5.0,
    "opened": "2026-12-17T03:47:06"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Bitcoin Up or Down - December 16, 10:45PM-10:50PM ET",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 5.0,
-   "opened": "2026-12-17T03:47:06"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Rams vs. 49ers",
+   "side": "Y",
+   "entry_price": 0.31,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-22T07:18:27",
+   "motivo": "risoluzione"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Colts vs. Eagles",
@@ -1075,16 +1085,6 @@
    "pnl": -5.0,
    "closed": "2026-12-20T17:02:23",
    "motivo": "risoluzione (candela Binance 0.784)"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 20?",
-   "side": "N",
-   "entry_price": 0.57,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-20T17:02:22",
-   "motivo": "risoluzione (candela Binance 46756.63)"
   }
  ]
 }
