@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T10:07:01",
+ "generated_at": "2026-12-22T10:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 138,
-   "aperti": 13,
+   "aperti": 14,
    "pnl": -57.56,
    "rend_medio_pct": -8.34,
    "t": -0.93,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $42,000 and $44,000 on December 22?",
+   "side": "N",
+   "entry_price": 0.9,
+   "importo": 5.0,
+   "opened": "2026-12-22T10:22:11"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 23?",
@@ -670,14 +678,6 @@
   },
   {
    "rule_id": "96811d443f",
-   "market_nome": "Bitcoin Up or Down - December 16, 11:20PM-11:25PM ET",
-   "side": "Y",
-   "entry_price": 0.71,
-   "importo": 5.0,
-   "opened": "2026-12-17T04:23:38"
-  },
-  {
-   "rule_id": "c4cdb312b1",
    "market_nome": "Bitcoin Up or Down - December 16, 11:20PM-11:25PM ET",
    "side": "Y",
    "entry_price": 0.71,
