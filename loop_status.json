@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:07:01",
+ "generated_at": "2026-12-22T21:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 103,
-   "aperti": 39,
-   "pnl": 23.65,
-   "rend_medio_pct": 10.04,
-   "t": 1.28,
-   "rend40_pct": 27.39,
-   "t40": 2.03
+   "chiusi": 104,
+   "aperti": 38,
+   "pnl": 18.76,
+   "rend_medio_pct": 9.01,
+   "t": 1.15,
+   "rend40_pct": 24.02,
+   "t40": 1.73
   },
   {
    "id": "fin_B12",
@@ -174,7 +174,7 @@
     "pmin": 0.2
    },
    "chiusi": 13,
-   "aperti": 16,
+   "aperti": 17,
    "pnl": -12.46,
    "rend_medio_pct": -19.17,
    "t": -0.92,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will Bitcoin reach $50,000 in December?",
+   "side": "Y",
+   "entry_price": 0.64,
+   "importo": 5.0,
+   "opened": "2026-12-22T21:30:19"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will the New England Patriots make the 2027 NFL Playoffs?",
@@ -259,14 +267,6 @@
    "entry_price": 0.8,
    "importo": 5.0,
    "opened": "2026-12-21T20:04:11"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin reach $47,500 in December?",
-   "side": "N",
-   "entry_price": 0.446,
-   "importo": 5.0,
-   "opened": "2026-12-21T19:43:22"
   },
   {
    "rule_id": "fin_B08",
@@ -687,6 +687,16 @@
  ],
  "ultime_chiuse": [
   {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin reach $47,500 in December?",
+   "side": "N",
+   "entry_price": 0.446,
+   "exit_price": 0.01,
+   "pnl": -4.8879,
+   "closed": "2026-12-22T21:30:19",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
    "rule_id": "fin_B12",
    "market_nome": "Will the price of Ethereum be above $1,500 on December 22?",
    "side": "N",
@@ -1074,16 +1084,6 @@
    "exit_price": 1.0,
    "pnl": 1.7568,
    "closed": "2026-12-21T17:02:12",
-   "motivo": "risoluzione (candela Binance 0.7553)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 21?",
-   "side": "Y",
-   "entry_price": 0.73,
-   "exit_price": 1.0,
-   "pnl": 1.8493,
-   "closed": "2026-12-21T17:02:11",
    "motivo": "risoluzione (candela Binance 0.7553)"
   }
  ]
