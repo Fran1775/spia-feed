@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T11:37:01",
+ "generated_at": "2026-12-22T12:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 101,
+   "chiusi": 102,
    "aperti": 39,
-   "pnl": 22.56,
-   "rend_medio_pct": 10.03,
-   "t": 1.28,
-   "rend40_pct": 25.05,
-   "t40": 1.88
+   "pnl": 28.55,
+   "rend_medio_pct": 11.1,
+   "t": 1.41,
+   "rend40_pct": 27.35,
+   "t40": 2.02
   },
   {
    "id": "fin_B12",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 138,
-   "aperti": 14,
+   "aperti": 15,
    "pnl": -57.56,
    "rend_medio_pct": -8.34,
    "t": -0.93,
@@ -153,7 +153,7 @@
     "vol": "A"
    },
    "chiusi": 41,
-   "aperti": 0,
+   "aperti": 1,
    "pnl": -16.46,
    "rend_medio_pct": -8.03,
    "t": -0.61,
@@ -204,6 +204,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 22?",
+   "side": "Y",
+   "entry_price": 0.69,
+   "importo": 5.0,
+   "opened": "2026-12-22T12:00:18"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 22?",
+   "side": "N",
+   "entry_price": 0.78,
+   "importo": 5.0,
+   "opened": "2026-12-22T11:56:12"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Elon Musk post 320-339 tweets from December 15 to December 22, 2026?",
+   "side": "Y",
+   "entry_price": 0.52,
+   "importo": 5.0,
+   "opened": "2026-12-22T11:37:35"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Bitcoin be between $42,000 and $44,000 on December 22?",
@@ -659,33 +683,19 @@
    "entry_price": 0.52,
    "importo": 5.0,
    "opened": "2026-12-17T05:00:39"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Bitcoin Up or Down - December 16, 11:40PM-11:45PM ET",
-   "side": "Y",
-   "entry_price": 0.77,
-   "importo": 5.0,
-   "opened": "2026-12-17T04:42:08"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Bitcoin Up or Down - December 16, 11:40PM-11:45PM ET",
-   "side": "Y",
-   "entry_price": 0.77,
-   "importo": 5.0,
-   "opened": "2026-12-17T04:42:08"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Bitcoin Up or Down - December 16, 11:20PM-11:25PM ET",
-   "side": "Y",
-   "entry_price": 0.71,
-   "importo": 5.0,
-   "opened": "2026-12-17T04:23:38"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+   "side": "N",
+   "entry_price": 0.45,
+   "exit_price": 0.989,
+   "pnl": 5.9889,
+   "closed": "2026-12-22T11:37:32",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Rams vs. 49ers",
@@ -1074,16 +1084,6 @@
    "exit_price": 0.0,
    "pnl": -5.0,
    "closed": "2026-12-20T17:02:24",
-   "motivo": "risoluzione (candela Binance 0.784)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be above $0.80 on December 20?",
-   "side": "Y",
-   "entry_price": 0.15,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-20T17:02:23",
    "motivo": "risoluzione (candela Binance 0.784)"
   }
  ]
