@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:07:01",
+ "generated_at": "2026-12-22T14:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 70,
-   "aperti": 4,
+   "aperti": 7,
    "pnl": 2.65,
    "rend_medio_pct": 0.76,
    "t": 0.08,
@@ -204,6 +204,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 22?",
+   "side": "N",
+   "entry_price": 0.82,
+   "importo": 5.0,
+   "opened": "2026-12-22T14:30:16"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 22?",
+   "side": "N",
+   "entry_price": 0.83,
+   "importo": 5.0,
+   "opened": "2026-12-22T14:30:16"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 22?",
+   "side": "N",
+   "entry_price": 0.82,
+   "importo": 5.0,
+   "opened": "2026-12-22T14:10:14"
+  },
   {
    "rule_id": "fin_B12",
    "market_nome": "Will the price of Bitcoin be above $44,000 on December 22?",
@@ -659,30 +683,6 @@
    "entry_price": 0.73,
    "importo": 5.0,
    "opened": "2026-12-17T05:57:23"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Taylor Swift pregnant by June 30, 2027?",
-   "side": "N",
-   "entry_price": 0.36,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:38:32"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 17?",
-   "side": "Y",
-   "entry_price": 0.64,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:19:27"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 17?",
-   "side": "Y",
-   "entry_price": 0.64,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:19:27"
   }
  ],
  "ultime_chiuse": [
