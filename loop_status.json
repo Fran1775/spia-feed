@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:07:01",
+ "generated_at": "2026-12-23T18:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 78,
-   "aperti": 3,
+   "aperti": 4,
    "pnl": 20.46,
    "rend_medio_pct": 5.25,
    "t": 0.59,
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 156,
-   "aperti": 12,
+   "aperti": 14,
    "pnl": -47.76,
    "rend_medio_pct": -6.12,
    "t": -0.75,
@@ -204,6 +204,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of XRP be above $0.80 on December 24?",
+   "side": "Y",
+   "entry_price": 0.123,
+   "importo": 5.0,
+   "opened": "2026-12-23T18:32:12"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be above $1,600 on December 25?",
+   "side": "Y",
+   "entry_price": 0.09,
+   "importo": 5.0,
+   "opened": "2026-12-23T18:18:14"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 25?",
+   "side": "N",
+   "entry_price": 0.19,
+   "importo": 5.0,
+   "opened": "2026-12-23T18:08:12"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 24?",
@@ -659,30 +683,6 @@
    "entry_price": 0.64,
    "importo": 5.0,
    "opened": "2026-12-17T05:19:27"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 17?",
-   "side": "Y",
-   "entry_price": 0.64,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:19:27"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn B200 rental price in March 2027 be above $10.00?",
-   "side": "Y",
-   "entry_price": 0.25,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:19:26"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will the match end in a draw?",
-   "side": "Y",
-   "entry_price": 0.52,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:00:39"
   }
  ],
  "ultime_chiuse": [
