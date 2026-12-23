@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:37:01",
+ "generated_at": "2026-12-23T17:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 78,
-   "aperti": 1,
+   "aperti": 2,
    "pnl": 20.46,
    "rend_medio_pct": 5.25,
    "t": 0.59,
@@ -133,13 +133,13 @@
     "type": "MODEL",
     "vol": "B"
    },
-   "chiusi": 149,
-   "aperti": 11,
-   "pnl": -39.92,
-   "rend_medio_pct": -5.36,
-   "t": -0.64,
-   "rend40_pct": -14.98,
-   "t40": -1.22
+   "chiusi": 156,
+   "aperti": 8,
+   "pnl": -47.76,
+   "rend_medio_pct": -6.12,
+   "t": -0.75,
+   "rend40_pct": -10.83,
+   "t40": -0.93
   },
   {
    "id": "fin_A12",
@@ -152,13 +152,13 @@
     "type": "MODEL",
     "vol": "A"
    },
-   "chiusi": 42,
-   "aperti": 1,
-   "pnl": -14.21,
-   "rend_medio_pct": -6.77,
-   "t": -0.52,
-   "rend40_pct": -2.1,
-   "t40": -0.16
+   "chiusi": 43,
+   "aperti": 0,
+   "pnl": -12.36,
+   "rend_medio_pct": -5.75,
+   "t": -0.45,
+   "rend40_pct": 1.32,
+   "t40": 0.1
   },
   {
    "id": "96811d443f",
@@ -206,19 +206,51 @@
  "aperte": [
   {
    "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 25?",
+   "side": "N",
+   "entry_price": 0.56,
+   "importo": 5.0,
+   "opened": "2026-12-23T17:04:12"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $44,000 on December 25?",
+   "side": "N",
+   "entry_price": 0.09,
+   "importo": 5.0,
+   "opened": "2026-12-23T17:00:36"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $46,000 on December 25?",
+   "side": "N",
+   "entry_price": 0.33,
+   "importo": 5.0,
+   "opened": "2026-12-23T17:00:36"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 25?",
+   "side": "N",
+   "entry_price": 0.56,
+   "importo": 5.0,
+   "opened": "2026-12-23T17:00:36"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 25?",
+   "side": "N",
+   "entry_price": 0.56,
+   "importo": 5.0,
+   "opened": "2026-12-23T17:00:36"
+  },
+  {
+   "rule_id": "fin_B08",
    "market_nome": "Will the price of Bitcoin be above $48,000 on December 24?",
    "side": "Y",
    "entry_price": 0.15,
    "importo": 5.0,
    "opened": "2026-12-23T14:38:13"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 23?",
-   "side": "Y",
-   "entry_price": 0.73,
-   "importo": 5.0,
-   "opened": "2026-12-23T13:34:12"
   },
   {
    "rule_id": "a042d572b3",
@@ -235,14 +267,6 @@
    "entry_price": 0.21,
    "importo": 5.0,
    "opened": "2026-12-23T07:30:14"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 23?",
-   "side": "N",
-   "entry_price": 0.43,
-   "importo": 5.0,
-   "opened": "2026-12-23T04:56:12"
   },
   {
    "rule_id": "fin_B12",
@@ -285,14 +309,6 @@
    "opened": "2026-12-22T23:44:03"
   },
   {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 23?",
-   "side": "Y",
-   "entry_price": 0.58,
-   "importo": 5.0,
-   "opened": "2026-12-22T21:54:13"
-  },
-  {
    "rule_id": "96811d443f",
    "market_nome": "Will Bitcoin reach $50,000 in December?",
    "side": "Y",
@@ -317,22 +333,6 @@
    "opened": "2026-12-22T14:48:47"
   },
   {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 23?",
-   "side": "Y",
-   "entry_price": 0.45,
-   "importo": 5.0,
-   "opened": "2026-12-22T12:46:19"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 23?",
-   "side": "Y",
-   "entry_price": 0.53,
-   "importo": 5.0,
-   "opened": "2026-12-22T09:28:19"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Boxing: Jake Paul vs. Cédric Doumbé",
    "side": "Y",
@@ -347,30 +347,6 @@
    "entry_price": 0.32,
    "importo": 5.0,
    "opened": "2026-12-22T06:58:28"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be above $60 on December 23?",
-   "side": "N",
-   "entry_price": 0.8,
-   "importo": 5.0,
-   "opened": "2026-12-21T20:04:11"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be between $50 and $60 on December 23?",
-   "side": "Y",
-   "entry_price": 0.78,
-   "importo": 5.0,
-   "opened": "2026-12-21T17:36:13"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 23?",
-   "side": "Y",
-   "entry_price": 0.85,
-   "importo": 5.0,
-   "opened": "2026-12-21T17:00:18"
   },
   {
    "rule_id": "d3de059f5c",
@@ -683,9 +659,113 @@
    "entry_price": 0.77,
    "importo": 5.0,
    "opened": "2026-12-17T04:42:08"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Bitcoin Up or Down - December 16, 11:20PM-11:25PM ET",
+   "side": "Y",
+   "entry_price": 0.71,
+   "importo": 5.0,
+   "opened": "2026-12-17T04:23:38"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Bitcoin Up or Down - December 16, 11:20PM-11:25PM ET",
+   "side": "Y",
+   "entry_price": 0.71,
+   "importo": 5.0,
+   "opened": "2026-12-17T04:23:38"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down - December 16, 10:45PM-10:50PM ET",
+   "side": "Y",
+   "entry_price": 0.68,
+   "importo": 5.0,
+   "opened": "2026-12-17T03:47:06"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 23?",
+   "side": "Y",
+   "entry_price": 0.73,
+   "exit_price": 1.0,
+   "pnl": 1.8493,
+   "closed": "2026-12-23T17:02:10",
+   "motivo": "risoluzione (candela Binance 46752.08)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 23?",
+   "side": "N",
+   "entry_price": 0.43,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-23T17:02:09",
+   "motivo": "risoluzione (candela Binance 46752.08)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 23?",
+   "side": "Y",
+   "entry_price": 0.58,
+   "exit_price": 1.0,
+   "pnl": 3.6207,
+   "closed": "2026-12-23T17:02:08",
+   "motivo": "risoluzione (candela Binance 1502.69)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 23?",
+   "side": "Y",
+   "entry_price": 0.45,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-23T17:02:07",
+   "motivo": "risoluzione (candela Binance 46752.08)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 23?",
+   "side": "Y",
+   "entry_price": 0.53,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-23T17:02:06",
+   "motivo": "risoluzione (candela Binance 1502.69)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Solana be above $60 on December 23?",
+   "side": "N",
+   "entry_price": 0.8,
+   "exit_price": 1.0,
+   "pnl": 1.25,
+   "closed": "2026-12-23T17:02:05",
+   "motivo": "risoluzione (candela Binance 58.61)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Solana be between $50 and $60 on December 23?",
+   "side": "Y",
+   "entry_price": 0.78,
+   "exit_price": 1.0,
+   "pnl": 1.4103,
+   "closed": "2026-12-23T17:02:04",
+   "motivo": "risoluzione (candela Binance 58.61)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 23?",
+   "side": "Y",
+   "entry_price": 0.85,
+   "exit_price": 1.0,
+   "pnl": 0.8824,
+   "closed": "2026-12-23T17:02:03",
+   "motivo": "risoluzione (candela Binance 0.7623)"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Will Jumper launch a token by December 31, 2026?",
@@ -1005,86 +1085,6 @@
    "pnl": 1.7568,
    "closed": "2026-12-21T17:02:23",
    "motivo": "risoluzione (candela Binance 1484.45)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 21?",
-   "side": "Y",
-   "entry_price": 0.67,
-   "exit_price": 1.0,
-   "pnl": 2.4627,
-   "closed": "2026-12-21T17:02:22",
-   "motivo": "risoluzione (candela Binance 1484.45)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 21?",
-   "side": "Y",
-   "entry_price": 0.71,
-   "exit_price": 1.0,
-   "pnl": 2.0423,
-   "closed": "2026-12-21T17:02:21",
-   "motivo": "risoluzione (candela Binance 1484.45)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be above $46,000 on December 21?",
-   "side": "N",
-   "entry_price": 0.83,
-   "exit_price": 1.0,
-   "pnl": 1.0241,
-   "closed": "2026-12-21T17:02:20",
-   "motivo": "risoluzione (candela Binance 45240.12)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be above $46,000 on December 21?",
-   "side": "N",
-   "entry_price": 0.82,
-   "exit_price": 1.0,
-   "pnl": 1.0976,
-   "closed": "2026-12-21T17:02:19",
-   "motivo": "risoluzione (candela Binance 45240.12)"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 21?",
-   "side": "Y",
-   "entry_price": 0.68,
-   "exit_price": 1.0,
-   "pnl": 2.3529,
-   "closed": "2026-12-21T17:02:18",
-   "motivo": "risoluzione (candela Binance 45240.12)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $42,000 and $44,000 on December 21?",
-   "side": "N",
-   "entry_price": 0.857,
-   "exit_price": 1.0,
-   "pnl": 0.8343,
-   "closed": "2026-12-21T17:02:17",
-   "motivo": "risoluzione (candela Binance 45240.12)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 21?",
-   "side": "Y",
-   "entry_price": 0.61,
-   "exit_price": 1.0,
-   "pnl": 3.1967,
-   "closed": "2026-12-21T17:02:16",
-   "motivo": "risoluzione (candela Binance 45240.12)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 21?",
-   "side": "Y",
-   "entry_price": 0.5,
-   "exit_price": 1.0,
-   "pnl": 5.0,
-   "closed": "2026-12-21T17:02:15",
-   "motivo": "risoluzione (candela Binance 45240.12)"
   }
  ]
 }
