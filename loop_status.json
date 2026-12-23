@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T13:07:02",
+ "generated_at": "2026-12-23T13:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 598,
+   "chiusi": 599,
    "aperti": 40,
-   "pnl": 1.56,
-   "rend_medio_pct": 0.05,
-   "t": 0.01,
-   "rend40_pct": 4.59,
-   "t40": 0.27
+   "pnl": 7.5,
+   "rend_medio_pct": 0.1,
+   "t": 0.02,
+   "rend40_pct": 7.82,
+   "t40": 0.47
   },
   {
    "id": "d3de059f5c",
@@ -153,7 +153,7 @@
     "vol": "A"
    },
    "chiusi": 42,
-   "aperti": 0,
+   "aperti": 1,
    "pnl": -14.21,
    "rend_medio_pct": -6.77,
    "t": -0.52,
@@ -204,6 +204,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 23?",
+   "side": "Y",
+   "entry_price": 0.73,
+   "importo": 5.0,
+   "opened": "2026-12-23T13:34:12"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin reach $50,000 in December?",
+   "side": "Y",
+   "entry_price": 0.52,
+   "importo": 5.0,
+   "opened": "2026-12-23T13:20:31"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Bitcoin be above $46,000 on December 24?",
@@ -667,25 +683,19 @@
    "entry_price": 0.71,
    "importo": 5.0,
    "opened": "2026-12-17T04:23:38"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Bitcoin Up or Down - December 16, 11:20PM-11:25PM ET",
-   "side": "Y",
-   "entry_price": 0.71,
-   "importo": 5.0,
-   "opened": "2026-12-17T04:23:38"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down - December 16, 10:45PM-10:50PM ET",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 5.0,
-   "opened": "2026-12-17T03:47:06"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Jumper launch a token by December 31, 2026?",
+   "side": "N",
+   "entry_price": 0.77,
+   "exit_price": 0.999,
+   "pnl": 5.948,
+   "closed": "2026-12-23T13:20:27",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Jugoslav Gašić be the next Prime Minister of Serbia?",
@@ -1074,16 +1084,6 @@
    "exit_price": 1.0,
    "pnl": 5.0,
    "closed": "2026-12-21T17:02:15",
-   "motivo": "risoluzione (candela Binance 45240.12)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be above $48,000 on December 21?",
-   "side": "N",
-   "entry_price": 0.8,
-   "exit_price": 1.0,
-   "pnl": 1.25,
-   "closed": "2026-12-21T17:02:14",
    "motivo": "risoluzione (candela Binance 45240.12)"
   }
  ]
