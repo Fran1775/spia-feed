@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T10:07:01",
+ "generated_at": "2026-12-24T10:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 156,
-   "aperti": 14,
+   "aperti": 16,
    "pnl": -47.76,
    "rend_medio_pct": -6.12,
    "t": -0.75,
@@ -204,6 +204,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 24?",
+   "side": "Y",
+   "entry_price": 0.589,
+   "importo": 5.0,
+   "opened": "2026-12-24T10:28:18"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be above $1,600 on December 24?",
+   "side": "N",
+   "entry_price": 0.83,
+   "importo": 5.0,
+   "opened": "2026-12-24T10:20:20"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Israel x Iran ceasefire continues through January 31, 2027?",
@@ -665,22 +681,6 @@
    "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
    "side": "N",
    "entry_price": 0.75,
-   "importo": 5.0,
-   "opened": "2026-12-17T08:09:23"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
-   "side": "N",
-   "entry_price": 0.75,
-   "importo": 5.0,
-   "opened": "2026-12-17T08:09:23"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
-   "side": "Y",
-   "entry_price": 0.26,
    "importo": 5.0,
    "opened": "2026-12-17T08:09:23"
   }
