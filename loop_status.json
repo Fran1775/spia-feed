@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:37:01",
+ "generated_at": "2026-12-24T14:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 156,
-   "aperti": 17,
+   "aperti": 18,
    "pnl": -47.76,
    "rend_medio_pct": -6.12,
    "t": -0.75,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $50,000 on December 24?",
+   "side": "N",
+   "entry_price": 0.911,
+   "importo": 5.0,
+   "opened": "2026-12-24T13:46:12"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Ethereum be between $1,600 and $1,700 on December 24?",
@@ -675,14 +683,6 @@
    "entry_price": 0.5,
    "importo": 5.0,
    "opened": "2026-12-18T16:14:58"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "49ers vs. Chargers",
-   "side": "N",
-   "entry_price": 0.16,
-   "importo": 5.0,
-   "opened": "2026-12-17T12:08:08"
   }
  ],
  "ultime_chiuse": [
