@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T04:07:01",
+ "generated_at": "2026-12-24T04:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 187,
+   "chiusi": 188,
    "aperti": 40,
-   "pnl": -111.25,
-   "rend_medio_pct": -1.48,
-   "t": -0.22,
-   "rend40_pct": 7.1,
-   "t40": 0.36
+   "pnl": -109.11,
+   "rend_medio_pct": -1.24,
+   "t": -0.19,
+   "rend40_pct": 7.7,
+   "t40": 0.39
   },
   {
    "id": "a042d572b3",
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Israel x Iran ceasefire continues through January 31, 2027?",
+   "side": "Y",
+   "entry_price": 0.84,
+   "importo": 5.0,
+   "opened": "2026-12-24T04:36:24"
+  },
   {
    "rule_id": "fin_A12",
    "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 25?",
@@ -419,14 +427,6 @@
    "entry_price": 0.805,
    "importo": 5.0,
    "opened": "2026-12-22T16:43:03"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will Avengers: Doomsday have the best domestic opening week in 2026?",
-   "side": "Y",
-   "entry_price": 0.693,
-   "importo": 5.0,
-   "opened": "2026-12-22T14:48:47"
   },
   {
    "rule_id": "84fb9952fb",
@@ -686,6 +686,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Avengers: Doomsday have the best domestic opening week in 2026?",
+   "side": "Y",
+   "entry_price": 0.693,
+   "exit_price": 0.989,
+   "pnl": 2.1356,
+   "closed": "2026-12-24T04:36:24",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "fin_A12",
    "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 23?",
@@ -1075,16 +1085,6 @@
    "pnl": 0.8824,
    "closed": "2026-12-21T17:02:24",
    "motivo": "risoluzione (candela Binance 45240.12)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Ethereum be above $1,500 on December 21?",
-   "side": "N",
-   "entry_price": 0.74,
-   "exit_price": 1.0,
-   "pnl": 1.7568,
-   "closed": "2026-12-21T17:02:23",
-   "motivo": "risoluzione (candela Binance 1484.45)"
   }
  ]
 }
