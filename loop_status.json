@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:37:01",
+ "generated_at": "2026-12-25T21:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 178,
-   "aperti": 13,
+   "aperti": 14,
    "pnl": 74.4,
    "rend_medio_pct": 8.36,
    "t": 0.77,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $50,000 on December 26?",
+   "side": "Y",
+   "entry_price": 0.246,
+   "importo": 5.0,
+   "opened": "2026-12-25T20:46:12"
+  },
   {
    "rule_id": "fin_A12",
    "market_nome": "Will the price of Bitcoin be above $48,000 on December 27?",
@@ -675,14 +683,6 @@
    "entry_price": 0.431,
    "importo": 5.0,
    "opened": "2026-12-17T12:08:08"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "side": "N",
-   "entry_price": 0.682,
-   "importo": 5.0,
-   "opened": "2026-12-17T11:50:31"
   }
  ],
  "ultime_chiuse": [
