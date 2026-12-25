@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:37:01",
+ "generated_at": "2026-12-25T22:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 178,
-   "aperti": 14,
+   "aperti": 15,
    "pnl": 74.4,
    "rend_medio_pct": 8.36,
    "t": 0.77,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $50,000 and $52,000 on December 27?",
+   "side": "N",
+   "entry_price": 0.558,
+   "importo": 5.0,
+   "opened": "2026-12-25T22:06:13"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Bitcoin be above $50,000 on December 26?",
@@ -673,14 +681,6 @@
    "market_nome": "49ers vs. Chargers",
    "side": "N",
    "entry_price": 0.16,
-   "importo": 5.0,
-   "opened": "2026-12-17T12:08:08"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Will Bitcoin dip to $42,500 in December?",
-   "side": "N",
-   "entry_price": 0.431,
    "importo": 5.0,
    "opened": "2026-12-17T12:08:08"
   }
