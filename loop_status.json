@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:37:01",
+ "generated_at": "2026-12-25T10:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 83,
-   "aperti": 6,
+   "aperti": 7,
    "pnl": 23.78,
    "rend_medio_pct": 5.73,
    "t": 0.67,
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 169,
-   "aperti": 17,
+   "aperti": 18,
    "pnl": 68.52,
    "rend_medio_pct": 8.11,
    "t": 0.73,
@@ -204,6 +204,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $52,000 on December 26?",
+   "side": "Y",
+   "entry_price": 0.127,
+   "importo": 5.0,
+   "opened": "2026-12-25T10:06:13"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be between $50,000 and $52,000 on December 26?",
+   "side": "N",
+   "entry_price": 0.529,
+   "importo": 5.0,
+   "opened": "2026-12-25T10:00:22"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will AI-chip export licensing become law this year?",
@@ -667,22 +683,6 @@
    "entry_price": 0.73,
    "importo": 5.0,
    "opened": "2026-12-18T16:14:58"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Warriors vs. Raptors",
-   "side": "Y",
-   "entry_price": 0.5,
-   "importo": 5.0,
-   "opened": "2026-12-18T16:14:58"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "49ers vs. Chargers",
-   "side": "N",
-   "entry_price": 0.16,
-   "importo": 5.0,
-   "opened": "2026-12-17T12:08:08"
   }
  ],
  "ultime_chiuse": [
