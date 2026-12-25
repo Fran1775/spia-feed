@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:37:02",
+ "generated_at": "2026-12-25T08:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 189,
-   "aperti": 39,
+   "aperti": 40,
    "pnl": -114.04,
    "rend_medio_pct": -1.76,
    "t": -0.27,
@@ -74,13 +74,13 @@
     "dir": "RANDOM",
     "exit_h": 24
    },
-   "chiusi": 600,
-   "aperti": 39,
-   "pnl": 17.97,
-   "rend_medio_pct": 0.44,
-   "t": 0.11,
-   "rend40_pct": 7.58,
-   "t40": 0.46
+   "chiusi": 601,
+   "aperti": 40,
+   "pnl": 22.58,
+   "rend_medio_pct": 0.6,
+   "t": 0.15,
+   "rend40_pct": 12.38,
+   "t40": 0.76
   },
   {
    "id": "d3de059f5c",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 105,
-   "aperti": 38,
-   "pnl": -1.16,
-   "rend_medio_pct": 7.97,
-   "t": 1.02,
-   "rend40_pct": 20.01,
-   "t40": 1.41
+   "chiusi": 107,
+   "aperti": 37,
+   "pnl": -2.89,
+   "rend_medio_pct": 7.5,
+   "t": 0.96,
+   "rend40_pct": 24.03,
+   "t40": 1.73
   },
   {
    "id": "fin_B12",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 169,
-   "aperti": 16,
+   "aperti": 17,
    "pnl": 68.52,
    "rend_medio_pct": 8.11,
    "t": 0.73,
@@ -173,13 +173,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 13,
-   "aperti": 18,
-   "pnl": -12.46,
-   "rend_medio_pct": -19.17,
-   "t": -0.92,
-   "rend40_pct": -19.17,
-   "t40": -0.92
+   "chiusi": 15,
+   "aperti": 17,
+   "pnl": -6.47,
+   "rend_medio_pct": -8.62,
+   "t": -0.44,
+   "rend40_pct": -8.62,
+   "t40": -0.44
   },
   {
    "id": "c4cdb312b1",
@@ -194,16 +194,72 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 10,
+   "chiusi": 11,
    "aperti": 15,
-   "pnl": -12.93,
-   "rend_medio_pct": -25.85,
-   "t": -1.09,
-   "rend40_pct": -25.85,
-   "t40": -1.09
+   "pnl": -10.58,
+   "rend_medio_pct": -19.24,
+   "t": -0.86,
+   "rend40_pct": -19.24,
+   "t40": -0.86
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will AI-chip export licensing become law this year?",
+   "side": "Y",
+   "entry_price": 0.636,
+   "importo": 5.0,
+   "opened": "2026-12-25T08:03:30"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will AI-chip export licensing become law this year?",
+   "side": "Y",
+   "entry_price": 0.636,
+   "importo": 5.0,
+   "opened": "2026-12-25T08:03:30"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Will AI-chip export licensing become law this year?",
+   "side": "Y",
+   "entry_price": 0.636,
+   "importo": 5.0,
+   "opened": "2026-12-25T08:03:30"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "76ers vs. Lakers",
+   "side": "Y",
+   "entry_price": 0.51,
+   "importo": 5.0,
+   "opened": "2026-12-25T08:03:29"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "76ers vs. Lakers",
+   "side": "N",
+   "entry_price": 0.5,
+   "importo": 5.0,
+   "opened": "2026-12-25T08:03:29"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Spurs vs. Knicks",
+   "side": "Y",
+   "entry_price": 0.65,
+   "importo": 5.0,
+   "opened": "2026-12-25T08:03:29"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $50,000 and $52,000 on December 26?",
+   "side": "N",
+   "entry_price": 0.588,
+   "importo": 5.0,
+   "opened": "2026-12-25T07:54:13"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Ethereum be above $1,600 on December 26?",
@@ -219,22 +275,6 @@
    "entry_price": 0.13,
    "importo": 5.0,
    "opened": "2026-12-25T01:08:12"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin reach $50,000 December 21-27?",
-   "side": "Y",
-   "entry_price": 0.61,
-   "importo": 5.0,
-   "opened": "2026-12-24T22:46:24"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Will Bitcoin reach $50,000 December 21-27?",
-   "side": "Y",
-   "entry_price": 0.61,
-   "importo": 5.0,
-   "opened": "2026-12-24T22:46:24"
   },
   {
    "rule_id": "fin_B08",
@@ -437,36 +477,12 @@
    "opened": "2026-12-23T17:00:36"
   },
   {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will Bitcoin reach $50,000 in December?",
-   "side": "Y",
-   "entry_price": 0.52,
-   "importo": 5.0,
-   "opened": "2026-12-23T13:20:31"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Will Bitcoin reach $50,000 in December?",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 5.0,
-   "opened": "2026-12-23T00:02:40"
-  },
-  {
    "rule_id": "84fb9952fb",
    "market_nome": "Mavericks vs. Warriors",
    "side": "Y",
    "entry_price": 0.59,
    "importo": 5.0,
    "opened": "2026-12-22T23:44:03"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Will Bitcoin reach $50,000 in December?",
-   "side": "Y",
-   "entry_price": 0.64,
-   "importo": 5.0,
-   "opened": "2026-12-22T21:30:19"
   },
   {
    "rule_id": "d3de059f5c",
@@ -667,25 +683,69 @@
    "entry_price": 0.16,
    "importo": 5.0,
    "opened": "2026-12-17T12:08:08"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Will Bitcoin dip to $42,500 in December?",
-   "side": "N",
-   "entry_price": 0.431,
-   "importo": 5.0,
-   "opened": "2026-12-17T12:08:08"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Will Bitcoin dip to $40,000 by December 31, 2026?",
-   "side": "N",
-   "entry_price": 0.682,
-   "importo": 5.0,
-   "opened": "2026-12-17T11:50:31"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin reach $50,000 in December?",
+   "side": "N",
+   "entry_price": 0.6,
+   "exit_price": 0.01,
+   "pnl": -4.9167,
+   "closed": "2026-12-25T08:03:29",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will Bitcoin reach $50,000 in December?",
+   "side": "Y",
+   "entry_price": 0.64,
+   "exit_price": 0.999,
+   "pnl": 2.8047,
+   "closed": "2026-12-25T08:03:29",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Will Bitcoin reach $50,000 in December?",
+   "side": "Y",
+   "entry_price": 0.68,
+   "exit_price": 0.999,
+   "pnl": 2.3455,
+   "closed": "2026-12-25T08:03:29",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will Bitcoin reach $50,000 in December?",
+   "side": "Y",
+   "entry_price": 0.52,
+   "exit_price": 0.999,
+   "pnl": 4.6058,
+   "closed": "2026-12-25T08:03:29",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin reach $50,000 December 21-27?",
+   "side": "Y",
+   "entry_price": 0.61,
+   "exit_price": 0.999,
+   "pnl": 3.1885,
+   "closed": "2026-12-25T08:03:29",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will Bitcoin reach $50,000 December 21-27?",
+   "side": "Y",
+   "entry_price": 0.61,
+   "exit_price": 0.999,
+   "pnl": 3.1885,
+   "closed": "2026-12-25T08:03:29",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "a042d572b3",
    "market_nome": "Boxing: Jake Paul vs. Cédric Doumbé",
@@ -1025,66 +1085,6 @@
    "pnl": -4.8879,
    "closed": "2026-12-22T21:30:19",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Ethereum be above $1,500 on December 22?",
-   "side": "N",
-   "entry_price": 0.84,
-   "exit_price": 1.0,
-   "pnl": 0.9524,
-   "closed": "2026-12-22T17:02:23",
-   "motivo": "risoluzione (candela Binance 1470.05)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 22?",
-   "side": "N",
-   "entry_price": 0.83,
-   "exit_price": 1.0,
-   "pnl": 1.0241,
-   "closed": "2026-12-22T17:02:22",
-   "motivo": "risoluzione (candela Binance 1470.05)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 22?",
-   "side": "N",
-   "entry_price": 0.82,
-   "exit_price": 1.0,
-   "pnl": 1.0976,
-   "closed": "2026-12-22T17:02:21",
-   "motivo": "risoluzione (candela Binance 45370.63)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be above $46,000 on December 22?",
-   "side": "N",
-   "entry_price": 0.82,
-   "exit_price": 1.0,
-   "pnl": 1.0976,
-   "closed": "2026-12-22T17:02:20",
-   "motivo": "risoluzione (candela Binance 45370.63)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be above $44,000 on December 22?",
-   "side": "Y",
-   "entry_price": 0.87,
-   "exit_price": 1.0,
-   "pnl": 0.7471,
-   "closed": "2026-12-22T17:02:19",
-   "motivo": "risoluzione (candela Binance 45370.63)"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $44,000 and $46,000 on December 22?",
-   "side": "Y",
-   "entry_price": 0.69,
-   "exit_price": 1.0,
-   "pnl": 2.2464,
-   "closed": "2026-12-22T17:02:17",
-   "motivo": "risoluzione (candela Binance 45370.63)"
   }
  ]
 }
