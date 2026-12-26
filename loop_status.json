@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T21:07:01",
+ "generated_at": "2026-12-26T21:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 188,
-   "aperti": 6,
+   "aperti": 7,
    "pnl": 32.91,
    "rend_medio_pct": 3.5,
    "t": 0.34,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 28?",
+   "side": "Y",
+   "entry_price": 0.58,
+   "importo": 5.0,
+   "opened": "2026-12-26T21:30:14"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "US strike on Cuba by December 31?",
@@ -675,14 +683,6 @@
    "entry_price": 0.64,
    "importo": 5.0,
    "opened": "2026-12-17T05:19:27"
-  },
-  {
-   "rule_id": "84fb9952fb",
-   "market_nome": "Will the average Ornn B200 rental price in March 2027 be above $10.00?",
-   "side": "Y",
-   "entry_price": 0.25,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:19:26"
   }
  ],
  "ultime_chiuse": [
