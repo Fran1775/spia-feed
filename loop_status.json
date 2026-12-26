@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T05:07:01",
+ "generated_at": "2026-12-26T05:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -14,13 +14,13 @@
     "pmax": 0.95,
     "pmin": 0.8
    },
-   "chiusi": 225,
-   "aperti": 1,
-   "pnl": -132.51,
-   "rend_medio_pct": -2.94,
-   "t": -1.08,
-   "rend40_pct": -10.77,
-   "t40": -1.41
+   "chiusi": 226,
+   "aperti": 0,
+   "pnl": -130.44,
+   "rend_medio_pct": -2.89,
+   "t": -1.07,
+   "rend40_pct": -8.04,
+   "t40": -1.1
   },
   {
    "id": "924891e0f0",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 190,
-   "aperti": 39,
+   "aperti": 40,
    "pnl": -118.62,
    "rend_medio_pct": -2.23,
    "t": -0.34,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "US strike on Cuba by December 31?",
+   "side": "Y",
+   "entry_price": 0.184,
+   "importo": 5.0,
+   "opened": "2026-12-26T05:29:31"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Bitcoin be above $50,000 on December 27?",
@@ -675,17 +683,19 @@
    "entry_price": 0.17,
    "importo": 5.0,
    "opened": "2026-12-18T19:05:39"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Will FC Bayern München win on 2026-12-18?",
-   "side": "Y",
-   "entry_price": 0.73,
-   "importo": 5.0,
-   "opened": "2026-12-18T16:14:58"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "2a906fe26e",
+   "market_nome": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
+   "side": "Y",
+   "entry_price": 0.89,
+   "exit_price": 0.982,
+   "pnl": 2.0674,
+   "closed": "2026-12-26T05:29:27",
+   "motivo": "time stop 30 giorni"
+  },
   {
    "rule_id": "fin_A12",
    "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 25?",
@@ -1074,16 +1084,6 @@
    "exit_price": 1.0,
    "pnl": 35.6504,
    "closed": "2026-12-24T17:02:09",
-   "motivo": "risoluzione (candela Binance 0.8186)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 24?",
-   "side": "N",
-   "entry_price": 0.09,
-   "exit_price": 1.0,
-   "pnl": 50.5556,
-   "closed": "2026-12-24T17:02:08",
    "motivo": "risoluzione (candela Binance 0.8186)"
   }
  ]
