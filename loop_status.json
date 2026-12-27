@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T16:07:01",
+ "generated_at": "2026-12-27T16:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -153,7 +153,7 @@
     "vol": "A"
    },
    "chiusi": 50,
-   "aperti": 5,
+   "aperti": 9,
    "pnl": -20.91,
    "rend_medio_pct": -8.36,
    "t": -0.7,
@@ -204,6 +204,38 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Ethereum be above $1,600 on December 27?",
+   "side": "Y",
+   "entry_price": 0.14,
+   "importo": 5.0,
+   "opened": "2026-12-27T16:32:12"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Ethereum be between $1,600 and $1,700 on December 27?",
+   "side": "Y",
+   "entry_price": 0.13,
+   "importo": 5.0,
+   "opened": "2026-12-27T16:32:12"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of XRP be above $0.80 on December 27?",
+   "side": "N",
+   "entry_price": 0.179,
+   "importo": 5.0,
+   "opened": "2026-12-27T16:30:14"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 27?",
+   "side": "Y",
+   "entry_price": 0.07,
+   "importo": 5.0,
+   "opened": "2026-12-27T16:26:12"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Solana be above $60 on December 28?",
@@ -651,38 +683,6 @@
    "entry_price": 0.73,
    "importo": 5.0,
    "opened": "2026-12-21T01:24:16"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Bitcoin Up or Down on December 21?",
-   "side": "N",
-   "entry_price": 0.73,
-   "importo": 5.0,
-   "opened": "2026-12-21T01:24:16"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Bitcoin Up or Down on December 21?",
-   "side": "N",
-   "entry_price": 0.73,
-   "importo": 5.0,
-   "opened": "2026-12-21T01:24:16"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Bitcoin Up or Down - December 20, 11:45AM-11:50AM ET",
-   "side": "N",
-   "entry_price": 0.74,
-   "importo": 5.0,
-   "opened": "2026-12-20T16:48:14"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Bitcoin Up or Down - December 20, 11:45AM-11:50AM ET",
-   "side": "N",
-   "entry_price": 0.74,
-   "importo": 5.0,
-   "opened": "2026-12-20T16:48:14"
   }
  ],
  "ultime_chiuse": [
