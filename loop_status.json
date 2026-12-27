@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:07:01",
+ "generated_at": "2026-12-27T19:37:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 94,
-   "aperti": 9,
+   "aperti": 10,
    "pnl": 13.48,
    "rend_medio_pct": 2.87,
    "t": 0.31,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Ethereum be between $1,600 and $1,700 on December 29?",
+   "side": "Y",
+   "entry_price": 0.44,
+   "importo": 5.0,
+   "opened": "2026-12-27T19:24:13"
+  },
   {
    "rule_id": "fin_B12",
    "market_nome": "Will the price of Solana be between $60 and $70 on December 28?",
@@ -675,14 +683,6 @@
    "entry_price": 0.81,
    "importo": 5.0,
    "opened": "2026-12-20T03:23:02"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "James Cook III: Anytime Touchdown",
-   "side": "Y",
-   "entry_price": 0.65,
-   "importo": 5.0,
-   "opened": "2026-12-20T00:45:39"
   }
  ],
  "ultime_chiuse": [
