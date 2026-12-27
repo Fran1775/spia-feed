@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:37:01",
+ "generated_at": "2026-12-27T12:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 90,
-   "aperti": 5,
+   "aperti": 7,
    "pnl": 33.48,
    "rend_medio_pct": 7.44,
    "t": 0.78,
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 188,
-   "aperti": 18,
+   "aperti": 21,
    "pnl": 32.91,
    "rend_medio_pct": 3.5,
    "t": 0.34,
@@ -204,6 +204,46 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be between $50,000 and $52,000 on December 28?",
+   "side": "Y",
+   "entry_price": 0.39,
+   "importo": 5.0,
+   "opened": "2026-12-27T11:56:20"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Solana be between $60 and $70 on December 28?",
+   "side": "Y",
+   "entry_price": 0.63,
+   "importo": 5.0,
+   "opened": "2026-12-27T11:56:20"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be above $52,000 on December 28?",
+   "side": "N",
+   "entry_price": 0.869,
+   "importo": 5.0,
+   "opened": "2026-12-27T11:54:12"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $52,000 and $54,000 on December 28?",
+   "side": "N",
+   "entry_price": 0.906,
+   "importo": 5.0,
+   "opened": "2026-12-27T11:54:12"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $50,000 and $52,000 on December 28?",
+   "side": "Y",
+   "entry_price": 0.382,
+   "importo": 5.0,
+   "opened": "2026-12-27T11:52:13"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Ethereum be above $1,600 on December 27?",
@@ -643,46 +683,6 @@
    "entry_price": 0.643,
    "importo": 5.0,
    "opened": "2026-12-19T16:08:11"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
-   "side": "N",
-   "entry_price": 0.54,
-   "importo": 5.0,
-   "opened": "2026-12-18T19:05:40"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
-   "side": "N",
-   "entry_price": 0.54,
-   "importo": 5.0,
-   "opened": "2026-12-18T19:05:40"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
-   "side": "N",
-   "entry_price": 0.54,
-   "importo": 5.0,
-   "opened": "2026-12-18T19:05:40"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Cincinnati vs. Alabama",
-   "side": "Y",
-   "entry_price": 0.18,
-   "importo": 5.0,
-   "opened": "2026-12-18T19:05:39"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Seahawks vs. Eagles",
-   "side": "N",
-   "entry_price": 0.17,
-   "importo": 5.0,
-   "opened": "2026-12-18T19:05:39"
   }
  ],
  "ultime_chiuse": [
