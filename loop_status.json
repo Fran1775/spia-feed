@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:07:01",
+ "generated_at": "2026-12-27T13:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 90,
-   "aperti": 7,
+   "aperti": 10,
    "pnl": 33.48,
    "rend_medio_pct": 7.44,
    "t": 0.78,
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 188,
-   "aperti": 21,
+   "aperti": 25,
    "pnl": 32.91,
    "rend_medio_pct": 3.5,
    "t": 0.34,
@@ -204,6 +204,62 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be above $1,500 on December 28?",
+   "side": "Y",
+   "entry_price": 0.91,
+   "importo": 5.0,
+   "opened": "2026-12-27T13:36:12"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Solana be above $60 on December 27?",
+   "side": "N",
+   "entry_price": 0.49,
+   "importo": 5.0,
+   "opened": "2026-12-27T13:34:13"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of XRP be above $0.80 on December 27?",
+   "side": "N",
+   "entry_price": 0.59,
+   "importo": 5.0,
+   "opened": "2026-12-27T13:34:13"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of XRP be above $0.80 on December 27?",
+   "side": "N",
+   "entry_price": 0.59,
+   "importo": 5.0,
+   "opened": "2026-12-27T13:34:13"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 27?",
+   "side": "Y",
+   "entry_price": 0.59,
+   "importo": 5.0,
+   "opened": "2026-12-27T13:34:13"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 27?",
+   "side": "Y",
+   "entry_price": 0.59,
+   "importo": 5.0,
+   "opened": "2026-12-27T13:34:13"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Ethereum be above $1,600 on December 28?",
+   "side": "N",
+   "entry_price": 0.68,
+   "importo": 5.0,
+   "opened": "2026-12-27T13:34:12"
+  },
   {
    "rule_id": "fin_B12",
    "market_nome": "Will the price of Bitcoin be between $50,000 and $52,000 on December 28?",
@@ -627,62 +683,6 @@
    "entry_price": 0.81,
    "importo": 5.0,
    "opened": "2026-12-20T03:23:02"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Bitcoin Up or Down on December 20?",
-   "side": "N",
-   "entry_price": 0.81,
-   "importo": 5.0,
-   "opened": "2026-12-20T03:23:02"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Bitcoin Up or Down on December 20?",
-   "side": "N",
-   "entry_price": 0.81,
-   "importo": 5.0,
-   "opened": "2026-12-20T03:23:02"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "James Cook III: Anytime Touchdown",
-   "side": "Y",
-   "entry_price": 0.65,
-   "importo": 5.0,
-   "opened": "2026-12-20T00:45:39"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "James Cook III: Anytime Touchdown",
-   "side": "Y",
-   "entry_price": 0.65,
-   "importo": 5.0,
-   "opened": "2026-12-20T00:45:39"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "James Cook III: Anytime Touchdown",
-   "side": "Y",
-   "entry_price": 0.65,
-   "importo": 5.0,
-   "opened": "2026-12-20T00:45:39"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Lakers vs. Nuggets",
-   "side": "Y",
-   "entry_price": 0.32,
-   "importo": 5.0,
-   "opened": "2026-12-20T00:45:38"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Will Bitcoin dip to $42,500 in December?",
-   "side": "N",
-   "entry_price": 0.643,
-   "importo": 5.0,
-   "opened": "2026-12-19T16:08:11"
   }
  ],
  "ultime_chiuse": [
