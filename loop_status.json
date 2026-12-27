@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T04:07:01",
+ "generated_at": "2026-12-27T04:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 90,
-   "aperti": 4,
+   "aperti": 5,
    "pnl": 33.48,
    "rend_medio_pct": 7.44,
    "t": 0.78,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 28?",
+   "side": "Y",
+   "entry_price": 0.79,
+   "importo": 5.0,
+   "opened": "2026-12-27T04:08:12"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Bitcoin be above $52,000 on December 28?",
@@ -675,14 +683,6 @@
    "entry_price": 0.85,
    "importo": 5.0,
    "opened": "2026-12-17T09:42:08"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
-   "side": "N",
-   "entry_price": 0.75,
-   "importo": 5.0,
-   "opened": "2026-12-17T08:09:23"
   }
  ],
  "ultime_chiuse": [
