@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:07:01",
+ "generated_at": "2026-12-27T18:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 94,
-   "aperti": 7,
+   "aperti": 8,
    "pnl": 13.48,
    "rend_medio_pct": 2.87,
    "t": 0.31,
@@ -134,7 +134,7 @@
     "vol": "B"
    },
    "chiusi": 200,
-   "aperti": 25,
+   "aperti": 27,
    "pnl": 3.43,
    "rend_medio_pct": 0.34,
    "t": 0.03,
@@ -204,6 +204,30 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be above $52,000 on December 29?",
+   "side": "N",
+   "entry_price": 0.788,
+   "importo": 5.0,
+   "opened": "2026-12-27T18:18:12"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Solana be above $65 on December 29?",
+   "side": "N",
+   "entry_price": 0.9,
+   "importo": 5.0,
+   "opened": "2026-12-27T18:10:31"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Solana be above $60 on December 29?",
+   "side": "Y",
+   "entry_price": 0.63,
+   "importo": 5.0,
+   "opened": "2026-12-27T18:08:13"
+  },
   {
    "rule_id": "fin_B08",
    "market_nome": "Will the price of Ethereum be between $1,600 and $1,700 on December 28?",
@@ -659,30 +683,6 @@
    "entry_price": 0.65,
    "importo": 5.0,
    "opened": "2026-12-20T00:45:39"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "James Cook III: Anytime Touchdown",
-   "side": "Y",
-   "entry_price": 0.65,
-   "importo": 5.0,
-   "opened": "2026-12-20T00:45:39"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Lakers vs. Nuggets",
-   "side": "Y",
-   "entry_price": 0.32,
-   "importo": 5.0,
-   "opened": "2026-12-20T00:45:38"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Will Bitcoin dip to $42,500 in December?",
-   "side": "N",
-   "entry_price": 0.643,
-   "importo": 5.0,
-   "opened": "2026-12-19T16:08:11"
   }
  ],
  "ultime_chiuse": [
