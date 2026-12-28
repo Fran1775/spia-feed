@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:07:01",
+ "generated_at": "2026-12-28T07:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 190,
-   "aperti": 40,
-   "pnl": -118.62,
-   "rend_medio_pct": -2.23,
-   "t": -0.34,
-   "rend40_pct": 3.22,
-   "t40": 0.16
+   "chiusi": 191,
+   "aperti": 39,
+   "pnl": -96.72,
+   "rend_medio_pct": 0.08,
+   "t": 0.01,
+   "rend40_pct": 12.37,
+   "t40": 0.54
   },
   {
    "id": "a042d572b3",
@@ -96,7 +96,7 @@
     "pmin": 0.2
    },
    "chiusi": 109,
-   "aperti": 37,
+   "aperti": 38,
    "pnl": -12.78,
    "rend_medio_pct": 5.55,
    "t": 0.72,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Elon Musk post 320-339 tweets from December 22 to December 29, 2026?",
+   "side": "Y",
+   "entry_price": 0.269,
+   "importo": 5.0,
+   "opened": "2026-12-28T07:14:45"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Pacers vs. Nuggets: O/U 233.5",
@@ -565,14 +573,6 @@
    "opened": "2026-12-26T21:30:14"
   },
   {
-   "rule_id": "84fb9952fb",
-   "market_nome": "US strike on Cuba by December 31?",
-   "side": "Y",
-   "entry_price": 0.184,
-   "importo": 5.0,
-   "opened": "2026-12-26T05:29:31"
-  },
-  {
    "rule_id": "96811d443f",
    "market_nome": "Will Bitcoin reach $52,500 in December?",
    "side": "Y",
@@ -686,6 +686,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "US strike on Cuba by December 31?",
+   "side": "Y",
+   "entry_price": 0.184,
+   "exit_price": 0.99,
+   "pnl": 21.9022,
+   "closed": "2026-12-28T07:14:44",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
@@ -1074,16 +1084,6 @@
    "exit_price": 0.0,
    "pnl": -5.0,
    "closed": "2026-12-26T17:02:10",
-   "motivo": "risoluzione (candela Binance 49363.49)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 26?",
-   "side": "N",
-   "entry_price": 0.53,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-26T17:02:09",
    "motivo": "risoluzione (candela Binance 49363.49)"
   }
  ]
