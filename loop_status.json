@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:37:01",
+ "generated_at": "2026-12-28T17:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -114,13 +114,13 @@
     "type": "MODEL",
     "vol": "B"
    },
-   "chiusi": 94,
-   "aperti": 13,
-   "pnl": 13.48,
-   "rend_medio_pct": 2.87,
-   "t": 0.31,
-   "rend40_pct": -9.67,
-   "t40": -0.59
+   "chiusi": 102,
+   "aperti": 5,
+   "pnl": 12.75,
+   "rend_medio_pct": 2.5,
+   "t": 0.28,
+   "rend40_pct": 5.34,
+   "t40": 0.34
   },
   {
    "id": "fin_B08",
@@ -133,13 +133,13 @@
     "type": "MODEL",
     "vol": "B"
    },
-   "chiusi": 200,
-   "aperti": 28,
-   "pnl": 3.43,
-   "rend_medio_pct": 0.34,
-   "t": 0.03,
-   "rend40_pct": 14.89,
-   "t40": 0.42
+   "chiusi": 217,
+   "aperti": 11,
+   "pnl": -17.83,
+   "rend_medio_pct": -1.64,
+   "t": -0.18,
+   "rend40_pct": -48.62,
+   "t40": -4.24
   },
   {
    "id": "fin_A12",
@@ -152,13 +152,13 @@
     "type": "MODEL",
     "vol": "A"
    },
-   "chiusi": 59,
-   "aperti": 1,
-   "pnl": -56.77,
-   "rend_medio_pct": -19.24,
-   "t": -1.75,
-   "rend40_pct": -10.83,
-   "t40": -0.79
+   "chiusi": 60,
+   "aperti": 0,
+   "pnl": -55.19,
+   "rend_medio_pct": -18.4,
+   "t": -1.69,
+   "rend40_pct": -10.92,
+   "t40": -0.8
   },
   {
    "id": "96811d443f",
@@ -204,14 +204,6 @@
   }
  ],
  "aperte": [
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 28?",
-   "side": "Y",
-   "entry_price": 0.76,
-   "importo": 5.0,
-   "opened": "2026-12-28T13:38:12"
-  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Elon Musk post 320-339 tweets from December 22 to December 29, 2026?",
@@ -278,27 +270,11 @@
   },
   {
    "rule_id": "fin_B12",
-   "market_nome": "Will the price of Solana be above $60 on December 28?",
-   "side": "Y",
-   "entry_price": 0.71,
-   "importo": 5.0,
-   "opened": "2026-12-27T19:52:12"
-  },
-  {
-   "rule_id": "fin_B12",
    "market_nome": "Will the price of Ethereum be between $1,600 and $1,700 on December 29?",
    "side": "Y",
    "entry_price": 0.44,
    "importo": 5.0,
    "opened": "2026-12-27T19:24:13"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Solana be between $60 and $70 on December 28?",
-   "side": "Y",
-   "entry_price": 0.71,
-   "importo": 5.0,
-   "opened": "2026-12-27T19:06:12"
   },
   {
    "rule_id": "fin_B12",
@@ -323,14 +299,6 @@
    "entry_price": 0.63,
    "importo": 5.0,
    "opened": "2026-12-27T18:08:13"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,600 and $1,700 on December 28?",
-   "side": "Y",
-   "entry_price": 0.49,
-   "importo": 5.0,
-   "opened": "2026-12-27T18:02:13"
   },
   {
    "rule_id": "fin_B12",
@@ -403,182 +371,6 @@
    "entry_price": 0.9,
    "importo": 5.0,
    "opened": "2026-12-27T17:00:16"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be above $60 on December 28?",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 5.0,
-   "opened": "2026-12-27T16:04:12"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be between $50 and $60 on December 28?",
-   "side": "N",
-   "entry_price": 0.69,
-   "importo": 5.0,
-   "opened": "2026-12-27T16:04:12"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be above $1,500 on December 28?",
-   "side": "Y",
-   "entry_price": 0.91,
-   "importo": 5.0,
-   "opened": "2026-12-27T13:36:12"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Ethereum be above $1,600 on December 28?",
-   "side": "N",
-   "entry_price": 0.68,
-   "importo": 5.0,
-   "opened": "2026-12-27T13:34:12"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be between $50,000 and $52,000 on December 28?",
-   "side": "Y",
-   "entry_price": 0.39,
-   "importo": 5.0,
-   "opened": "2026-12-27T11:56:20"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be between $60 and $70 on December 28?",
-   "side": "Y",
-   "entry_price": 0.63,
-   "importo": 5.0,
-   "opened": "2026-12-27T11:56:20"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be above $52,000 on December 28?",
-   "side": "N",
-   "entry_price": 0.869,
-   "importo": 5.0,
-   "opened": "2026-12-27T11:54:12"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $52,000 and $54,000 on December 28?",
-   "side": "N",
-   "entry_price": 0.906,
-   "importo": 5.0,
-   "opened": "2026-12-27T11:54:12"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $50,000 and $52,000 on December 28?",
-   "side": "Y",
-   "entry_price": 0.382,
-   "importo": 5.0,
-   "opened": "2026-12-27T11:52:13"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 28?",
-   "side": "N",
-   "entry_price": 0.64,
-   "importo": 5.0,
-   "opened": "2026-12-27T08:52:12"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be between $0.80 and $0.90 on December 28?",
-   "side": "Y",
-   "entry_price": 0.61,
-   "importo": 5.0,
-   "opened": "2026-12-27T08:46:11"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be above $0.80 on December 28?",
-   "side": "Y",
-   "entry_price": 0.62,
-   "importo": 5.0,
-   "opened": "2026-12-27T08:40:13"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 28?",
-   "side": "N",
-   "entry_price": 0.82,
-   "importo": 5.0,
-   "opened": "2026-12-27T05:12:12"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be above $48,000 on December 28?",
-   "side": "Y",
-   "entry_price": 0.79,
-   "importo": 5.0,
-   "opened": "2026-12-27T04:08:12"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be above $52,000 on December 28?",
-   "side": "N",
-   "entry_price": 0.915,
-   "importo": 5.0,
-   "opened": "2026-12-27T04:00:18"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be above $50,000 on December 28?",
-   "side": "N",
-   "entry_price": 0.68,
-   "importo": 5.0,
-   "opened": "2026-12-27T03:28:12"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be above $1,600 on December 28?",
-   "side": "N",
-   "entry_price": 0.66,
-   "importo": 5.0,
-   "opened": "2026-12-27T02:56:12"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be above $48,000 on December 28?",
-   "side": "Y",
-   "entry_price": 0.8,
-   "importo": 5.0,
-   "opened": "2026-12-27T00:22:11"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 28?",
-   "side": "Y",
-   "entry_price": 0.44,
-   "importo": 5.0,
-   "opened": "2026-12-26T22:32:12"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 28?",
-   "side": "Y",
-   "entry_price": 0.59,
-   "importo": 5.0,
-   "opened": "2026-12-26T22:32:12"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 28?",
-   "side": "Y",
-   "entry_price": 0.44,
-   "importo": 5.0,
-   "opened": "2026-12-26T22:00:34"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 28?",
-   "side": "Y",
-   "entry_price": 0.58,
-   "importo": 5.0,
-   "opened": "2026-12-26T21:30:14"
   },
   {
    "rule_id": "96811d443f",
@@ -683,9 +475,477 @@
    "entry_price": 0.74,
    "importo": 5.0,
    "opened": "2026-12-20T16:48:14"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Bitcoin Up or Down - December 20, 11:45AM-11:50AM ET",
+   "side": "N",
+   "entry_price": 0.74,
+   "importo": 5.0,
+   "opened": "2026-12-20T16:48:14"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Counter-Strike: Phantom vs GLITCH (BO3) - European Pro League Playoffs",
+   "side": "N",
+   "entry_price": 0.44,
+   "importo": 5.0,
+   "opened": "2026-12-20T09:48:31"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Counter-Strike: Phantom vs GLITCH (BO3) - European Pro League Playoffs",
+   "side": "N",
+   "entry_price": 0.44,
+   "importo": 5.0,
+   "opened": "2026-12-20T09:48:31"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Bitcoin Up or Down on December 20?",
+   "side": "N",
+   "entry_price": 0.81,
+   "importo": 5.0,
+   "opened": "2026-12-20T03:23:02"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Bitcoin Up or Down on December 20?",
+   "side": "N",
+   "entry_price": 0.81,
+   "importo": 5.0,
+   "opened": "2026-12-20T03:23:02"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Bitcoin Up or Down on December 20?",
+   "side": "N",
+   "entry_price": 0.81,
+   "importo": 5.0,
+   "opened": "2026-12-20T03:23:02"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "James Cook III: Anytime Touchdown",
+   "side": "Y",
+   "entry_price": 0.65,
+   "importo": 5.0,
+   "opened": "2026-12-20T00:45:39"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "James Cook III: Anytime Touchdown",
+   "side": "Y",
+   "entry_price": 0.65,
+   "importo": 5.0,
+   "opened": "2026-12-20T00:45:39"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "James Cook III: Anytime Touchdown",
+   "side": "Y",
+   "entry_price": 0.65,
+   "importo": 5.0,
+   "opened": "2026-12-20T00:45:39"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Lakers vs. Nuggets",
+   "side": "Y",
+   "entry_price": 0.32,
+   "importo": 5.0,
+   "opened": "2026-12-20T00:45:38"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Will Bitcoin dip to $42,500 in December?",
+   "side": "N",
+   "entry_price": 0.643,
+   "importo": 5.0,
+   "opened": "2026-12-19T16:08:11"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
+   "side": "N",
+   "entry_price": 0.54,
+   "importo": 5.0,
+   "opened": "2026-12-18T19:05:40"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
+   "side": "N",
+   "entry_price": 0.54,
+   "importo": 5.0,
+   "opened": "2026-12-18T19:05:40"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
+   "side": "N",
+   "entry_price": 0.54,
+   "importo": 5.0,
+   "opened": "2026-12-18T19:05:40"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Cincinnati vs. Alabama",
+   "side": "Y",
+   "entry_price": 0.18,
+   "importo": 5.0,
+   "opened": "2026-12-18T19:05:39"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Seahawks vs. Eagles",
+   "side": "N",
+   "entry_price": 0.17,
+   "importo": 5.0,
+   "opened": "2026-12-18T19:05:39"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Will FC Bayern München win on 2026-12-18?",
+   "side": "Y",
+   "entry_price": 0.73,
+   "importo": 5.0,
+   "opened": "2026-12-18T16:14:58"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Warriors vs. Raptors",
+   "side": "Y",
+   "entry_price": 0.5,
+   "importo": 5.0,
+   "opened": "2026-12-18T16:14:58"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "49ers vs. Chargers",
+   "side": "N",
+   "entry_price": 0.16,
+   "importo": 5.0,
+   "opened": "2026-12-17T12:08:08"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will Bitcoin dip to $42,500 in December?",
+   "side": "N",
+   "entry_price": 0.431,
+   "importo": 5.0,
+   "opened": "2026-12-17T12:08:08"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+   "side": "N",
+   "entry_price": 0.682,
+   "importo": 5.0,
+   "opened": "2026-12-17T11:50:31"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "49ers vs. Chargers",
+   "side": "Y",
+   "entry_price": 0.85,
+   "importo": 5.0,
+   "opened": "2026-12-17T09:42:08"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
+   "side": "N",
+   "entry_price": 0.75,
+   "importo": 5.0,
+   "opened": "2026-12-17T08:09:23"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
+   "side": "N",
+   "entry_price": 0.75,
+   "importo": 5.0,
+   "opened": "2026-12-17T08:09:23"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
+   "side": "Y",
+   "entry_price": 0.26,
+   "importo": 5.0,
+   "opened": "2026-12-17T08:09:23"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Bitcoin Up or Down - December 17, 12:55AM-1:00AM ET",
+   "side": "Y",
+   "entry_price": 0.73,
+   "importo": 5.0,
+   "opened": "2026-12-17T05:57:23"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 28?",
+   "side": "Y",
+   "entry_price": 0.76,
+   "exit_price": 1.0,
+   "pnl": 1.5789,
+   "closed": "2026-12-28T17:02:28",
+   "motivo": "risoluzione (candela Binance 48651.32)"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Solana be above $60 on December 28?",
+   "side": "Y",
+   "entry_price": 0.71,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-28T17:02:27",
+   "motivo": "risoluzione (candela Binance 59.15)"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Solana be between $60 and $70 on December 28?",
+   "side": "Y",
+   "entry_price": 0.71,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-28T17:02:26",
+   "motivo": "risoluzione (candela Binance 59.15)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be between $1,600 and $1,700 on December 28?",
+   "side": "Y",
+   "entry_price": 0.49,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-28T17:02:25",
+   "motivo": "risoluzione (candela Binance 1548.08)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Solana be between $50 and $60 on December 28?",
+   "side": "N",
+   "entry_price": 0.69,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-28T17:02:24",
+   "motivo": "risoluzione (candela Binance 59.15)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Solana be above $60 on December 28?",
+   "side": "Y",
+   "entry_price": 0.68,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-28T17:02:23",
+   "motivo": "risoluzione (candela Binance 59.15)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be above $1,500 on December 28?",
+   "side": "Y",
+   "entry_price": 0.91,
+   "exit_price": 1.0,
+   "pnl": 0.4945,
+   "closed": "2026-12-28T17:02:22",
+   "motivo": "risoluzione (candela Binance 1548.08)"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Ethereum be above $1,600 on December 28?",
+   "side": "N",
+   "entry_price": 0.68,
+   "exit_price": 1.0,
+   "pnl": 2.3529,
+   "closed": "2026-12-28T17:02:21",
+   "motivo": "risoluzione (candela Binance 1548.08)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Solana be between $60 and $70 on December 28?",
+   "side": "Y",
+   "entry_price": 0.63,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-28T17:02:20",
+   "motivo": "risoluzione (candela Binance 59.15)"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be between $50,000 and $52,000 on December 28?",
+   "side": "Y",
+   "entry_price": 0.39,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-28T17:02:19",
+   "motivo": "risoluzione (candela Binance 48651.32)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $52,000 and $54,000 on December 28?",
+   "side": "N",
+   "entry_price": 0.906,
+   "exit_price": 1.0,
+   "pnl": 0.5188,
+   "closed": "2026-12-28T17:02:18",
+   "motivo": "risoluzione (candela Binance 48651.32)"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be above $52,000 on December 28?",
+   "side": "N",
+   "entry_price": 0.869,
+   "exit_price": 1.0,
+   "pnl": 0.7537,
+   "closed": "2026-12-28T17:02:17",
+   "motivo": "risoluzione (candela Binance 48651.32)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $50,000 and $52,000 on December 28?",
+   "side": "Y",
+   "entry_price": 0.382,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-28T17:02:16",
+   "motivo": "risoluzione (candela Binance 48651.32)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of XRP be between $0.70 and $0.80 on December 28?",
+   "side": "N",
+   "entry_price": 0.64,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-28T17:02:15",
+   "motivo": "risoluzione (candela Binance 0.7616)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of XRP be between $0.80 and $0.90 on December 28?",
+   "side": "Y",
+   "entry_price": 0.61,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-28T17:02:14",
+   "motivo": "risoluzione (candela Binance 0.7616)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of XRP be above $0.80 on December 28?",
+   "side": "Y",
+   "entry_price": 0.62,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2026-12-28T17:02:13",
+   "motivo": "risoluzione (candela Binance 0.7616)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 28?",
+   "side": "N",
+   "entry_price": 0.82,
+   "exit_price": 1.0,
+   "pnl": 1.0976,
+   "closed": "2026-12-28T17:02:12",
+   "motivo": "risoluzione (candela Binance 48651.32)"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 28?",
+   "side": "Y",
+   "entry_price": 0.79,
+   "exit_price": 1.0,
+   "pnl": 1.3291,
+   "closed": "2026-12-28T17:02:11",
+   "motivo": "risoluzione (candela Binance 48651.32)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $52,000 on December 28?",
+   "side": "N",
+   "entry_price": 0.915,
+   "exit_price": 1.0,
+   "pnl": 0.4645,
+   "closed": "2026-12-28T17:02:10",
+   "motivo": "risoluzione (candela Binance 48651.32)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $50,000 on December 28?",
+   "side": "N",
+   "entry_price": 0.68,
+   "exit_price": 1.0,
+   "pnl": 2.3529,
+   "closed": "2026-12-28T17:02:09",
+   "motivo": "risoluzione (candela Binance 48651.32)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be above $1,600 on December 28?",
+   "side": "N",
+   "entry_price": 0.66,
+   "exit_price": 1.0,
+   "pnl": 2.5758,
+   "closed": "2026-12-28T17:02:08",
+   "motivo": "risoluzione (candela Binance 1548.08)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 28?",
+   "side": "Y",
+   "entry_price": 0.8,
+   "exit_price": 1.0,
+   "pnl": 1.25,
+   "closed": "2026-12-28T17:02:07",
+   "motivo": "risoluzione (candela Binance 48651.32)"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 28?",
+   "side": "Y",
+   "entry_price": 0.59,
+   "exit_price": 1.0,
+   "pnl": 3.4746,
+   "closed": "2026-12-28T17:02:06",
+   "motivo": "risoluzione (candela Binance 1548.08)"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 28?",
+   "side": "Y",
+   "entry_price": 0.44,
+   "exit_price": 1.0,
+   "pnl": 6.3636,
+   "closed": "2026-12-28T17:02:05",
+   "motivo": "risoluzione (candela Binance 48651.32)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 28?",
+   "side": "Y",
+   "entry_price": 0.44,
+   "exit_price": 1.0,
+   "pnl": 6.3636,
+   "closed": "2026-12-28T17:02:04",
+   "motivo": "risoluzione (candela Binance 48651.32)"
+  },
+  {
+   "rule_id": "fin_B08",
+   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 28?",
+   "side": "Y",
+   "entry_price": 0.58,
+   "exit_price": 1.0,
+   "pnl": 3.6207,
+   "closed": "2026-12-28T17:02:03",
+   "motivo": "risoluzione (candela Binance 1548.08)"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "US strike on Cuba by December 31?",
@@ -825,266 +1085,6 @@
    "pnl": -5.0,
    "closed": "2026-12-27T17:02:19",
    "motivo": "risoluzione (candela Binance 0.8021)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of XRP be above $0.80 on December 27?",
-   "side": "N",
-   "entry_price": 0.59,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-27T17:02:18",
-   "motivo": "risoluzione (candela Binance 0.8021)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be above $60 on December 27?",
-   "side": "N",
-   "entry_price": 0.49,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-27T17:02:17",
-   "motivo": "risoluzione (candela Binance 60.62)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,600 and $1,700 on December 27?",
-   "side": "N",
-   "entry_price": 0.72,
-   "exit_price": 1.0,
-   "pnl": 1.9444,
-   "closed": "2026-12-27T17:02:16",
-   "motivo": "risoluzione (candela Binance 1595.28)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be above $1,600 on December 27?",
-   "side": "N",
-   "entry_price": 0.71,
-   "exit_price": 1.0,
-   "pnl": 2.0423,
-   "closed": "2026-12-27T17:02:15",
-   "motivo": "risoluzione (candela Binance 1595.28)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be above $50,000 on December 27?",
-   "side": "Y",
-   "entry_price": 0.192,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-27T17:02:14",
-   "motivo": "risoluzione (candela Binance 49893.84)"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $50,000 and $52,000 on December 27?",
-   "side": "N",
-   "entry_price": 0.547,
-   "exit_price": 1.0,
-   "pnl": 4.1408,
-   "closed": "2026-12-27T17:02:13",
-   "motivo": "risoluzione (candela Binance 49893.84)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $50,000 and $52,000 on December 27?",
-   "side": "N",
-   "entry_price": 0.558,
-   "exit_price": 1.0,
-   "pnl": 3.9606,
-   "closed": "2026-12-27T17:02:12",
-   "motivo": "risoluzione (candela Binance 49893.84)"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be above $48,000 on December 27?",
-   "side": "N",
-   "entry_price": 0.13,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-27T17:02:11",
-   "motivo": "risoluzione (candela Binance 49893.84)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 27?",
-   "side": "Y",
-   "entry_price": 0.12,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-27T17:02:10",
-   "motivo": "risoluzione (candela Binance 49893.84)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 27?",
-   "side": "N",
-   "entry_price": 0.35,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-27T17:02:09",
-   "motivo": "risoluzione (candela Binance 1595.28)"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 27?",
-   "side": "N",
-   "entry_price": 0.41,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-27T17:02:08",
-   "motivo": "risoluzione (candela Binance 1595.28)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 27?",
-   "side": "N",
-   "entry_price": 0.41,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-27T17:02:07",
-   "motivo": "risoluzione (candela Binance 1595.28)"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 27?",
-   "side": "N",
-   "entry_price": 0.53,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-27T17:02:06",
-   "motivo": "risoluzione (candela Binance 49893.84)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 27?",
-   "side": "N",
-   "entry_price": 0.53,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-27T17:02:05",
-   "motivo": "risoluzione (candela Binance 49893.84)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 27?",
-   "side": "N",
-   "entry_price": 0.53,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-27T17:02:04",
-   "motivo": "risoluzione (candela Binance 49893.84)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be above $48,000 on December 27?",
-   "side": "N",
-   "entry_price": 0.16,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-27T17:02:03",
-   "motivo": "risoluzione (candela Binance 49893.84)"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Solana be between $50 and $60 on December 26?",
-   "side": "Y",
-   "entry_price": 0.25,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-26T17:02:21",
-   "motivo": "risoluzione (candela Binance 60.13)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be above $50,000 on December 26?",
-   "side": "Y",
-   "entry_price": 0.246,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-26T17:02:19",
-   "motivo": "risoluzione (candela Binance 49363.49)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be above $52,000 on December 26?",
-   "side": "Y",
-   "entry_price": 0.127,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-26T17:02:18",
-   "motivo": "risoluzione (candela Binance 49363.49)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be between $50,000 and $52,000 on December 26?",
-   "side": "N",
-   "entry_price": 0.529,
-   "exit_price": 1.0,
-   "pnl": 4.4518,
-   "closed": "2026-12-26T17:02:17",
-   "motivo": "risoluzione (candela Binance 49363.49)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $50,000 and $52,000 on December 26?",
-   "side": "N",
-   "entry_price": 0.588,
-   "exit_price": 1.0,
-   "pnl": 3.5034,
-   "closed": "2026-12-26T17:02:16",
-   "motivo": "risoluzione (candela Binance 49363.49)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be above $1,600 on December 26?",
-   "side": "Y",
-   "entry_price": 0.21,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-26T17:02:15",
-   "motivo": "risoluzione (candela Binance 1577.16)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 26?",
-   "side": "Y",
-   "entry_price": 0.13,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-26T17:02:13",
-   "motivo": "risoluzione (candela Binance 49363.49)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be above $1,500 on December 26?",
-   "side": "N",
-   "entry_price": 0.16,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-26T17:02:12",
-   "motivo": "risoluzione (candela Binance 1577.16)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,400 and $1,500 on December 26?",
-   "side": "Y",
-   "entry_price": 0.14,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-26T17:02:11",
-   "motivo": "risoluzione (candela Binance 1577.16)"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 26?",
-   "side": "N",
-   "entry_price": 0.53,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-26T17:02:10",
-   "motivo": "risoluzione (candela Binance 49363.49)"
   }
  ]
 }
