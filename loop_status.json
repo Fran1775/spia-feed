@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T04:37:01",
+ "generated_at": "2026-12-29T05:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 109,
+   "chiusi": 110,
    "aperti": 38,
-   "pnl": -12.78,
-   "rend_medio_pct": 5.55,
-   "t": 0.72,
-   "rend40_pct": 15.39,
-   "t40": 1.07
+   "pnl": -17.6,
+   "rend_medio_pct": 4.62,
+   "t": 0.6,
+   "rend40_pct": 8.98,
+   "t40": 0.64
   },
   {
    "id": "fin_B12",
@@ -206,11 +206,11 @@
  "aperte": [
   {
    "rule_id": "d3de059f5c",
-   "market_nome": "Will Elon Musk post 320-339 tweets from December 22 to December 29, 2026?",
-   "side": "Y",
-   "entry_price": 0.269,
+   "market_nome": "Will Bitcoin dip to $47,500 in December?",
+   "side": "N",
+   "entry_price": 0.57,
    "importo": 5.0,
-   "opened": "2026-12-28T07:14:45"
+   "opened": "2026-12-29T04:58:15"
   },
   {
    "rule_id": "d3de059f5c",
@@ -687,6 +687,16 @@
  ],
  "ultime_chiuse": [
   {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Elon Musk post 320-339 tweets from December 22 to December 29, 2026?",
+   "side": "Y",
+   "entry_price": 0.269,
+   "exit_price": 0.01,
+   "pnl": -4.8141,
+   "closed": "2026-12-29T04:58:15",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
    "rule_id": "fin_A12",
    "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 28?",
    "side": "Y",
@@ -1074,16 +1084,6 @@
    "exit_price": 0.0,
    "pnl": -5.0,
    "closed": "2026-12-27T17:02:20",
-   "motivo": "risoluzione (candela Binance 0.8021)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be above $0.80 on December 27?",
-   "side": "N",
-   "entry_price": 0.59,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-27T17:02:19",
    "motivo": "risoluzione (candela Binance 0.8021)"
   }
  ]
