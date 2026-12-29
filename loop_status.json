@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:37:01",
+ "generated_at": "2026-12-29T15:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -115,7 +115,7 @@
     "vol": "B"
    },
    "chiusi": 102,
-   "aperti": 5,
+   "aperti": 6,
    "pnl": 12.75,
    "rend_medio_pct": 2.5,
    "t": 0.28,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be above $48,000 on December 29?",
+   "side": "Y",
+   "entry_price": 0.8,
+   "importo": 5.0,
+   "opened": "2026-12-29T14:54:18"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Will Manchester City FC win on 2026-12-29?",
@@ -670,14 +678,6 @@
   },
   {
    "rule_id": "96811d443f",
-   "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
-   "side": "N",
-   "entry_price": 0.75,
-   "importo": 5.0,
-   "opened": "2026-12-17T08:09:23"
-  },
-  {
-   "rule_id": "c4cdb312b1",
    "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
    "side": "N",
    "entry_price": 0.75,
