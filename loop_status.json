@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:07:01",
+ "generated_at": "2026-12-29T07:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -57,7 +57,7 @@
     "pmin": 0.1
    },
    "chiusi": 191,
-   "aperti": 39,
+   "aperti": 40,
    "pnl": -96.72,
    "rend_medio_pct": 0.08,
    "t": 0.01,
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 111,
-   "aperti": 37,
-   "pnl": -12.26,
-   "rend_medio_pct": 4.82,
-   "t": 0.63,
-   "rend40_pct": 8.99,
-   "t40": 0.64
+   "chiusi": 112,
+   "aperti": 36,
+   "pnl": -31.79,
+   "rend_medio_pct": 3.91,
+   "t": 0.51,
+   "rend40_pct": 8.97,
+   "t40": 0.63
   },
   {
    "id": "fin_B12",
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will Manchester City FC win on 2026-12-29?",
+   "side": "Y",
+   "entry_price": 0.61,
+   "importo": 5.0,
+   "opened": "2026-12-29T07:13:12"
+  },
   {
    "rule_id": "96811d443f",
    "market_nome": "Will Bitcoin dip to $47,500 in December?",
@@ -675,17 +683,19 @@
    "entry_price": 0.75,
    "importo": 5.0,
    "opened": "2026-12-17T08:09:23"
-  },
-  {
-   "rule_id": "a042d572b3",
-   "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
-   "side": "Y",
-   "entry_price": 0.26,
-   "importo": 5.0,
-   "opened": "2026-12-17T08:09:23"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin reach $57,500 in December?",
+   "side": "Y",
+   "entry_price": 0.42,
+   "exit_price": 0.01,
+   "pnl": -19.5238,
+   "closed": "2026-12-29T07:13:07",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "96811d443f",
    "market_nome": "Will Bitcoin dip to $40,000 by December 31, 2026?",
@@ -1074,16 +1084,6 @@
    "exit_price": 0.0,
    "pnl": -5.0,
    "closed": "2026-12-27T17:02:23",
-   "motivo": "risoluzione (candela Binance 0.8021)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of XRP be between $0.80 and $0.90 on December 27?",
-   "side": "Y",
-   "entry_price": 0.66,
-   "exit_price": 1.0,
-   "pnl": 2.5758,
-   "closed": "2026-12-27T17:02:22",
    "motivo": "risoluzione (candela Binance 0.8021)"
   }
  ]
