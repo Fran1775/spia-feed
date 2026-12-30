@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:37:01",
+ "generated_at": "2026-12-30T20:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,12 +56,12 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 191,
+   "chiusi": 192,
    "aperti": 40,
-   "pnl": -96.72,
-   "rend_medio_pct": 0.08,
-   "t": 0.01,
-   "rend40_pct": 12.37,
+   "pnl": -116.64,
+   "rend_medio_pct": -0.44,
+   "t": -0.06,
+   "rend40_pct": 12.35,
    "t40": 0.54
   },
   {
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "US x Cuba effective ceasefire continues through January 15, 2027?",
+   "side": "Y",
+   "entry_price": 0.72,
+   "importo": 5.0,
+   "opened": "2026-12-30T20:01:15"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Bitcoin reach $50,000 in December?",
@@ -675,17 +683,19 @@
    "entry_price": 0.68,
    "importo": 5.0,
    "opened": "2026-12-17T03:47:06"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Bitcoin Up or Down - December 16, 10:45PM-10:50PM ET",
-   "side": "Y",
-   "entry_price": 0.68,
-   "importo": 5.0,
-   "opened": "2026-12-17T03:47:06"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+   "side": "Y",
+   "entry_price": 0.78,
+   "exit_price": 0.003,
+   "pnl": -19.9231,
+   "closed": "2026-12-30T20:01:10",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Bitcoin dip to $40,000 in December?",
@@ -1074,16 +1084,6 @@
    "exit_price": 1.0,
    "pnl": 1.0976,
    "closed": "2026-12-28T17:02:12",
-   "motivo": "risoluzione (candela Binance 48651.32)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be above $48,000 on December 28?",
-   "side": "Y",
-   "entry_price": 0.79,
-   "exit_price": 1.0,
-   "pnl": 1.3291,
-   "closed": "2026-12-28T17:02:11",
    "motivo": "risoluzione (candela Binance 48651.32)"
   }
  ]
