@@ -1,18 +1,6 @@
 {
- "generated_at": "2026-12-31T11:02:02.013769+00:00",
+ "generated_at": "2026-12-31T11:17:02.110792+00:00",
  "snapshots": [
-  {
-   "ts": "2026-12-31T06:15:02+00:00",
-   "yes": 0.0055,
-   "no": 0.9945,
-   "vol24h": 0.0,
-   "vol_total": 1319.881388,
-   "liquidity": 247.29529,
-   "spread": 0.007,
-   "one_day_change": 0.0,
-   "closed": false,
-   "active": true
-  },
   {
    "ts": "2026-12-31T06:30:02+00:00",
    "yes": 0.0055,
@@ -236,6 +224,18 @@
    "vol24h": 0.0,
    "vol_total": 1319.881388,
    "liquidity": 240.99098,
+   "spread": 0.007,
+   "one_day_change": 0.0,
+   "closed": false,
+   "active": true
+  },
+  {
+   "ts": "2026-12-31T11:15:02+00:00",
+   "yes": 0.0055,
+   "no": 0.9945,
+   "vol24h": 0.0,
+   "vol_total": 1319.881388,
+   "liquidity": 240.91898,
    "spread": 0.007,
    "one_day_change": 0.0,
    "closed": false,
