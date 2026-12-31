@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:07:01",
+ "generated_at": "2026-12-31T23:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 119,
+   "chiusi": 120,
    "aperti": 35,
-   "pnl": -27.1,
-   "rend_medio_pct": 2.6,
-   "t": 0.35,
-   "rend40_pct": -2.9,
-   "t40": -0.21
+   "pnl": -46.93,
+   "rend_medio_pct": 1.75,
+   "t": 0.24,
+   "rend40_pct": -6.26,
+   "t40": -0.45
   },
   {
    "id": "fin_B12",
@@ -173,13 +173,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 18,
+   "chiusi": 19,
    "aperti": 19,
-   "pnl": -2.62,
-   "rend_medio_pct": -2.91,
-   "t": -0.15,
-   "rend40_pct": -2.91,
-   "t40": -0.15
+   "pnl": -7.55,
+   "rend_medio_pct": -7.95,
+   "t": -0.43,
+   "rend40_pct": -7.95,
+   "t40": -0.43
   },
   {
    "id": "c4cdb312b1",
@@ -194,16 +194,40 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 13,
+   "chiusi": 14,
    "aperti": 16,
-   "pnl": -12.77,
-   "rend_medio_pct": -19.65,
-   "t": -0.95,
-   "rend40_pct": -19.65,
-   "t40": -0.95
+   "pnl": -17.71,
+   "rend_medio_pct": -25.29,
+   "t": -1.26,
+   "rend40_pct": -25.29,
+   "t40": -1.26
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin reach $52,000 December 28-January 3?",
+   "side": "N",
+   "entry_price": 0.77,
+   "importo": 5.0,
+   "opened": "2026-12-31T23:15:15"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will Bitcoin reach $52,000 December 28-January 3?",
+   "side": "N",
+   "entry_price": 0.77,
+   "importo": 5.0,
+   "opened": "2026-12-31T23:15:15"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Will Bitcoin reach $52,000 December 28-January 3?",
+   "side": "N",
+   "entry_price": 0.77,
+   "importo": 5.0,
+   "opened": "2026-12-31T23:15:15"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "US x Cuba effective ceasefire continues through January 31, 2027?",
@@ -387,22 +411,6 @@
    "entry_price": 0.4,
    "importo": 5.0,
    "opened": "2026-12-27T22:01:45"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Will Bitcoin reach $52,500 in December?",
-   "side": "Y",
-   "entry_price": 0.52,
-   "importo": 5.0,
-   "opened": "2026-12-25T11:42:06"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Will Bitcoin reach $52,500 in December?",
-   "side": "Y",
-   "entry_price": 0.52,
-   "importo": 5.0,
-   "opened": "2026-12-25T11:42:06"
   },
   {
    "rule_id": "84fb9952fb",
@@ -675,17 +683,39 @@
    "entry_price": 0.73,
    "importo": 5.0,
    "opened": "2026-12-17T05:57:23"
-  },
-  {
-   "rule_id": "c4cdb312b1",
-   "market_nome": "Bitcoin Up or Down - December 17, 12:55AM-1:00AM ET",
-   "side": "Y",
-   "entry_price": 0.73,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:57:23"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will Bitcoin reach $52,500 in December?",
+   "side": "Y",
+   "entry_price": 0.52,
+   "exit_price": 0.007,
+   "pnl": -4.9327,
+   "closed": "2026-12-31T23:15:14",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Will Bitcoin reach $52,500 in December?",
+   "side": "Y",
+   "entry_price": 0.52,
+   "exit_price": 0.007,
+   "pnl": -4.9327,
+   "closed": "2026-12-31T23:15:14",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin reach $52,500 in December?",
+   "side": "Y",
+   "entry_price": 0.81,
+   "exit_price": 0.007,
+   "pnl": -19.8272,
+   "closed": "2026-12-31T23:15:09",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "US x Iran effective ceasefire continues through January 8, 2027?",
@@ -1055,36 +1085,6 @@
    "pnl": -4.8141,
    "closed": "2026-12-29T04:58:15",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 28?",
-   "side": "Y",
-   "entry_price": 0.76,
-   "exit_price": 1.0,
-   "pnl": 1.5789,
-   "closed": "2026-12-28T17:02:28",
-   "motivo": "risoluzione (candela Binance 48651.32)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Solana be above $60 on December 28?",
-   "side": "Y",
-   "entry_price": 0.71,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-28T17:02:27",
-   "motivo": "risoluzione (candela Binance 59.15)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Solana be between $60 and $70 on December 28?",
-   "side": "Y",
-   "entry_price": 0.71,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-28T17:02:26",
-   "motivo": "risoluzione (candela Binance 59.15)"
   }
  ]
 }
