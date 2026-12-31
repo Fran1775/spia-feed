@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:37:01",
+ "generated_at": "2026-12-31T00:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 113,
+   "chiusi": 114,
    "aperti": 36,
-   "pnl": -26.57,
-   "rend_medio_pct": 4.1,
-   "t": 0.54,
-   "rend40_pct": 8.63,
-   "t40": 0.61
+   "pnl": -31.5,
+   "rend_medio_pct": 3.2,
+   "t": 0.42,
+   "rend40_pct": 5.11,
+   "t40": 0.36
   },
   {
    "id": "fin_B12",
@@ -205,20 +205,20 @@
  ],
  "aperte": [
   {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will the price of Bitcoin be above $50,000 on December 31?",
+   "side": "Y",
+   "entry_price": 0.51,
+   "importo": 5.0,
+   "opened": "2026-12-30T23:49:39"
+  },
+  {
    "rule_id": "84fb9952fb",
    "market_nome": "US x Cuba effective ceasefire continues through January 15, 2027?",
    "side": "Y",
    "entry_price": 0.72,
    "importo": 5.0,
    "opened": "2026-12-30T20:01:15"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin reach $50,000 in December?",
-   "side": "N",
-   "entry_price": 0.71,
-   "importo": 5.0,
-   "opened": "2026-12-29T18:35:19"
   },
   {
    "rule_id": "84fb9952fb",
@@ -687,6 +687,16 @@
  ],
  "ultime_chiuse": [
   {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin reach $50,000 in December?",
+   "side": "N",
+   "entry_price": 0.71,
+   "exit_price": 0.01,
+   "pnl": -4.9296,
+   "closed": "2026-12-30T23:49:38",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
    "rule_id": "84fb9952fb",
    "market_nome": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
    "side": "Y",
@@ -1075,16 +1085,6 @@
    "pnl": -5.0,
    "closed": "2026-12-28T17:02:13",
    "motivo": "risoluzione (candela Binance 0.7616)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on December 28?",
-   "side": "N",
-   "entry_price": 0.82,
-   "exit_price": 1.0,
-   "pnl": 1.0976,
-   "closed": "2026-12-28T17:02:12",
-   "motivo": "risoluzione (candela Binance 48651.32)"
   }
  ]
 }
