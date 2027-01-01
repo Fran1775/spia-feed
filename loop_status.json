@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:07:01",
+ "generated_at": "2027-01-01T03:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 121,
+   "chiusi": 122,
    "aperti": 35,
-   "pnl": -43.24,
-   "rend_medio_pct": 2.34,
-   "t": 0.32,
-   "rend40_pct": -7.12,
-   "t40": -0.52
+   "pnl": -48.19,
+   "rend_medio_pct": 1.51,
+   "t": 0.21,
+   "rend40_pct": -15.43,
+   "t40": -1.24
   },
   {
    "id": "fin_B12",
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Elon Musk post 320-339 tweets from December 25 to January 1, 2027?",
+   "side": "Y",
+   "entry_price": 0.497,
+   "importo": 5.0,
+   "opened": "2027-01-01T03:22:55"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will the price of Bitcoin be above $50,000 on January 1?",
@@ -675,17 +683,19 @@
    "entry_price": 0.26,
    "importo": 5.0,
    "opened": "2026-12-17T08:09:23"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Bitcoin Up or Down - December 17, 12:55AM-1:00AM ET",
-   "side": "Y",
-   "entry_price": 0.73,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:57:23"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will 4 Jensen Huang affairs be reported by December 31?",
+   "side": "N",
+   "entry_price": 0.7,
+   "exit_price": 0.007,
+   "pnl": -4.95,
+   "closed": "2027-01-01T03:22:55",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Bitcoin dip to $47,500 in December?",
@@ -1075,16 +1085,6 @@
    "pnl": 1.0976,
    "closed": "2026-12-29T17:02:02",
    "motivo": "risoluzione (candela Binance 48199.63)"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin reach $57,500 in December?",
-   "side": "Y",
-   "entry_price": 0.42,
-   "exit_price": 0.01,
-   "pnl": -19.5238,
-   "closed": "2026-12-29T07:13:07",
-   "motivo": "prezzo a fine corsa"
   }
  ]
 }
