@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:07:01",
+ "generated_at": "2027-01-01T17:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -153,7 +153,7 @@
     "vol": "A"
    },
    "chiusi": 61,
-   "aperti": 2,
+   "aperti": 3,
    "pnl": -60.19,
    "rend_medio_pct": -19.73,
    "t": -1.83,
@@ -204,6 +204,14 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Ethereum be between $1,600 and $1,700 on January 3?",
+   "side": "N",
+   "entry_price": 0.42,
+   "importo": 5.0,
+   "opened": "2027-01-01T17:16:11"
+  },
   {
    "rule_id": "fin_A12",
    "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on January 3?",
@@ -675,14 +683,6 @@
    "entry_price": 0.26,
    "importo": 5.0,
    "opened": "2026-12-17T08:09:23"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Bitcoin Up or Down - December 17, 12:55AM-1:00AM ET",
-   "side": "Y",
-   "entry_price": 0.73,
-   "importo": 5.0,
-   "opened": "2026-12-17T05:57:23"
   }
  ],
  "ultime_chiuse": [
