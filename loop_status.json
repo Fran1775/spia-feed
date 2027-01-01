@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:07:01",
+ "generated_at": "2027-01-01T21:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 124,
+   "chiusi": 125,
    "aperti": 35,
-   "pnl": -51.49,
-   "rend_medio_pct": 0.96,
-   "t": 0.13,
-   "rend40_pct": -21.55,
-   "t40": -1.81
+   "pnl": -56.38,
+   "rend_medio_pct": 0.17,
+   "t": 0.02,
+   "rend40_pct": -26.13,
+   "t40": -2.22
   },
   {
    "id": "fin_B12",
@@ -205,6 +205,14 @@
  ],
  "aperte": [
   {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Israel x Iran ceasefire continues through January 3, 2027?",
+   "side": "N",
+   "entry_price": 0.69,
+   "importo": 5.0,
+   "opened": "2027-01-01T21:26:31"
+  },
+  {
    "rule_id": "fin_A12",
    "market_nome": "Will the price of Bitcoin be above $50,000 on January 2?",
    "side": "Y",
@@ -297,14 +305,6 @@
    "market_nome": "US x Cuba effective ceasefire continues through January 31, 2027?",
    "side": "N",
    "entry_price": 0.44,
-   "importo": 5.0,
-   "opened": "2026-12-31T20:04:00"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin dip to $48,000 December 28-January 3?",
-   "side": "N",
-   "entry_price": 0.47,
    "importo": 5.0,
    "opened": "2026-12-31T20:04:00"
   },
@@ -686,6 +686,16 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin dip to $48,000 December 28-January 3?",
+   "side": "N",
+   "entry_price": 0.47,
+   "exit_price": 0.01,
+   "pnl": -4.8936,
+   "closed": "2027-01-01T21:26:31",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "fin_A12",
    "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on January 1?",
@@ -1075,16 +1085,6 @@
    "pnl": -5.0,
    "closed": "2026-12-29T17:02:09",
    "motivo": "risoluzione (candela Binance 1543.22)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be between $60 and $70 on December 29?",
-   "side": "Y",
-   "entry_price": 0.56,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-29T17:02:08",
-   "motivo": "risoluzione (candela Binance 59.56)"
   }
  ]
 }
