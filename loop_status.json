@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:37:01",
+ "generated_at": "2027-01-01T23:07:02",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -56,13 +56,13 @@
     "pmax": 0.9,
     "pmin": 0.1
    },
-   "chiusi": 194,
-   "aperti": 40,
-   "pnl": -134.3,
-   "rend_medio_pct": -0.89,
-   "t": -0.13,
-   "rend40_pct": 12.96,
-   "t40": 0.57
+   "chiusi": 195,
+   "aperti": 39,
+   "pnl": -139.24,
+   "rend_medio_pct": -1.4,
+   "t": -0.21,
+   "rend40_pct": 6.08,
+   "t40": 0.27
   },
   {
    "id": "a042d572b3",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 125,
+   "chiusi": 126,
    "aperti": 35,
-   "pnl": -56.38,
-   "rend_medio_pct": 0.17,
-   "t": 0.02,
-   "rend40_pct": -26.13,
-   "t40": -2.22
+   "pnl": -54.14,
+   "rend_medio_pct": 0.52,
+   "t": 0.07,
+   "rend40_pct": -25.75,
+   "t40": -2.18
   },
   {
    "id": "fin_B12",
@@ -174,7 +174,7 @@
     "pmin": 0.2
    },
    "chiusi": 21,
-   "aperti": 19,
+   "aperti": 20,
    "pnl": -2.26,
    "rend_medio_pct": -2.15,
    "t": -0.12,
@@ -206,11 +206,19 @@
  "aperte": [
   {
    "rule_id": "d3de059f5c",
-   "market_nome": "Israel x Iran ceasefire continues through January 3, 2027?",
-   "side": "N",
-   "entry_price": 0.69,
+   "market_nome": "Iran leadership change by January 31, 2027?",
+   "side": "Y",
+   "entry_price": 0.401,
    "importo": 5.0,
-   "opened": "2027-01-01T21:26:31"
+   "opened": "2027-01-01T23:05:26"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Iran leadership change by January 31, 2027?",
+   "side": "Y",
+   "entry_price": 0.401,
+   "importo": 5.0,
+   "opened": "2027-01-01T23:05:26"
   },
   {
    "rule_id": "fin_A12",
@@ -454,14 +462,6 @@
   },
   {
    "rule_id": "84fb9952fb",
-   "market_nome": "Israel x Iran ceasefire continues through January 31, 2027?",
-   "side": "Y",
-   "entry_price": 0.84,
-   "importo": 5.0,
-   "opened": "2026-12-24T04:36:24"
-  },
-  {
-   "rule_id": "84fb9952fb",
    "market_nome": "Mavericks vs. Warriors",
    "side": "Y",
    "entry_price": 0.59,
@@ -686,6 +686,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "Israel x Iran ceasefire continues through January 31, 2027?",
+   "side": "Y",
+   "entry_price": 0.84,
+   "exit_price": 0.01,
+   "pnl": -4.9405,
+   "closed": "2027-01-01T23:05:26",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Israel x Iran ceasefire continues through January 3, 2027?",
+   "side": "N",
+   "entry_price": 0.69,
+   "exit_price": 0.999,
+   "pnl": 2.2392,
+   "closed": "2027-01-01T23:05:26",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Bitcoin dip to $48,000 December 28-January 3?",
@@ -1065,26 +1085,6 @@
    "pnl": -5.0,
    "closed": "2026-12-29T17:02:11",
    "motivo": "risoluzione (candela Binance 59.56)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be between $50,000 and $52,000 on December 29?",
-   "side": "Y",
-   "entry_price": 0.33,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-29T17:02:10",
-   "motivo": "risoluzione (candela Binance 48199.63)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Ethereum be between $1,600 and $1,700 on December 29?",
-   "side": "Y",
-   "entry_price": 0.41,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-29T17:02:09",
-   "motivo": "risoluzione (candela Binance 1543.22)"
   }
  ]
 }
