@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T16:37:01",
+ "generated_at": "2027-01-02T17:07:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -114,12 +114,12 @@
     "type": "MODEL",
     "vol": "B"
    },
-   "chiusi": 110,
-   "aperti": 2,
-   "pnl": 7.77,
-   "rend_medio_pct": 1.41,
-   "t": 0.16,
-   "rend40_pct": 2.56,
+   "chiusi": 112,
+   "aperti": 0,
+   "pnl": 16.46,
+   "rend_medio_pct": 2.94,
+   "t": 0.34,
+   "rend40_pct": 2.5,
    "t40": 0.15
   },
   {
@@ -152,13 +152,13 @@
     "type": "MODEL",
     "vol": "A"
    },
-   "chiusi": 61,
-   "aperti": 6,
-   "pnl": -60.19,
-   "rend_medio_pct": -19.73,
-   "t": -1.83,
-   "rend40_pct": -16.68,
-   "t40": -1.25
+   "chiusi": 63,
+   "aperti": 4,
+   "pnl": -60.57,
+   "rend_medio_pct": -19.23,
+   "t": -1.8,
+   "rend40_pct": -18.63,
+   "t40": -1.36
   },
   {
    "id": "96811d443f",
@@ -261,14 +261,6 @@
    "opened": "2027-01-02T00:04:13"
   },
   {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on January 2?",
-   "side": "Y",
-   "entry_price": 0.521,
-   "importo": 5.0,
-   "opened": "2027-01-01T23:10:14"
-  },
-  {
    "rule_id": "d3de059f5c",
    "market_nome": "Iran leadership change by January 31, 2027?",
    "side": "Y",
@@ -283,14 +275,6 @@
    "entry_price": 0.401,
    "importo": 5.0,
    "opened": "2027-01-01T23:05:26"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be above $50,000 on January 2?",
-   "side": "Y",
-   "entry_price": 0.13,
-   "importo": 5.0,
-   "opened": "2027-01-01T19:58:11"
   },
   {
    "rule_id": "fin_A12",
@@ -355,22 +339,6 @@
    "entry_price": 0.44,
    "importo": 5.0,
    "opened": "2026-12-31T20:04:00"
-  },
-  {
-   "rule_id": "fin_A12",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on January 2?",
-   "side": "N",
-   "entry_price": 0.52,
-   "importo": 5.0,
-   "opened": "2026-12-31T18:10:13"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on January 2?",
-   "side": "N",
-   "entry_price": 0.55,
-   "importo": 5.0,
-   "opened": "2026-12-31T17:00:18"
   },
   {
    "rule_id": "84fb9952fb",
@@ -683,9 +651,81 @@
    "entry_price": 0.16,
    "importo": 5.0,
    "opened": "2026-12-17T12:08:08"
+  },
+  {
+   "rule_id": "84fb9952fb",
+   "market_nome": "49ers vs. Chargers",
+   "side": "Y",
+   "entry_price": 0.85,
+   "importo": 5.0,
+   "opened": "2026-12-17T09:42:08"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
+   "side": "N",
+   "entry_price": 0.75,
+   "importo": 5.0,
+   "opened": "2026-12-17T08:09:23"
+  },
+  {
+   "rule_id": "c4cdb312b1",
+   "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
+   "side": "N",
+   "entry_price": 0.75,
+   "importo": 5.0,
+   "opened": "2026-12-17T08:09:23"
+  },
+  {
+   "rule_id": "a042d572b3",
+   "market_nome": "Bitcoin Up or Down - December 17, 3:05AM-3:10AM ET",
+   "side": "Y",
+   "entry_price": 0.26,
+   "importo": 5.0,
+   "opened": "2026-12-17T08:09:23"
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on January 2?",
+   "side": "Y",
+   "entry_price": 0.521,
+   "exit_price": 1.0,
+   "pnl": 4.5969,
+   "closed": "2027-01-02T17:02:07",
+   "motivo": "risoluzione (candela Binance 46740.74)"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be above $50,000 on January 2?",
+   "side": "Y",
+   "entry_price": 0.13,
+   "exit_price": 0.0,
+   "pnl": -5.0,
+   "closed": "2027-01-02T17:02:06",
+   "motivo": "risoluzione (candela Binance 46740.74)"
+  },
+  {
+   "rule_id": "fin_A12",
+   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on January 2?",
+   "side": "N",
+   "entry_price": 0.52,
+   "exit_price": 1.0,
+   "pnl": 4.6154,
+   "closed": "2027-01-02T17:02:05",
+   "motivo": "risoluzione (candela Binance 46740.74)"
+  },
+  {
+   "rule_id": "fin_B12",
+   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on January 2?",
+   "side": "N",
+   "entry_price": 0.55,
+   "exit_price": 1.0,
+   "pnl": 4.0909,
+   "closed": "2027-01-02T17:02:03",
+   "motivo": "risoluzione (candela Binance 46740.74)"
+  },
   {
    "rule_id": "d3de059f5c",
    "market_nome": "Will Bitcoin reach $52,000 December 28-January 3?",
@@ -1045,46 +1085,6 @@
    "pnl": -19.9231,
    "closed": "2026-12-30T20:01:10",
    "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin dip to $40,000 in December?",
-   "side": "N",
-   "entry_price": 0.782,
-   "exit_price": 0.986,
-   "pnl": 5.2173,
-   "closed": "2026-12-29T18:35:14",
-   "motivo": "prezzo a fine corsa"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be above $48,000 on December 29?",
-   "side": "Y",
-   "entry_price": 0.8,
-   "exit_price": 1.0,
-   "pnl": 1.25,
-   "closed": "2026-12-29T17:02:18",
-   "motivo": "risoluzione (candela Binance 48199.63)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Ethereum be between $1,500 and $1,600 on December 29?",
-   "side": "Y",
-   "entry_price": 0.54,
-   "exit_price": 1.0,
-   "pnl": 4.2593,
-   "closed": "2026-12-29T17:02:17",
-   "motivo": "risoluzione (candela Binance 1543.22)"
-  },
-  {
-   "rule_id": "fin_B12",
-   "market_nome": "Will the price of Bitcoin be between $48,000 and $50,000 on December 29?",
-   "side": "Y",
-   "entry_price": 0.38,
-   "exit_price": 1.0,
-   "pnl": 8.1579,
-   "closed": "2026-12-29T17:02:16",
-   "motivo": "risoluzione (candela Binance 48199.63)"
   }
  ]
 }
