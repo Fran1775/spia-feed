@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T15:07:02",
+ "generated_at": "2027-01-02T15:37:01",
  "regole": [
   {
    "id": "2a906fe26e",
@@ -95,13 +95,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 126,
+   "chiusi": 127,
    "aperti": 35,
-   "pnl": -54.14,
-   "rend_medio_pct": 0.52,
-   "t": 0.07,
-   "rend40_pct": -25.75,
-   "t40": -2.18
+   "pnl": -59.1,
+   "rend_medio_pct": -0.26,
+   "t": -0.04,
+   "rend40_pct": -29.17,
+   "t40": -2.47
   },
   {
    "id": "fin_B12",
@@ -173,13 +173,13 @@
     "pmax": 0.8,
     "pmin": 0.2
    },
-   "chiusi": 21,
+   "chiusi": 22,
    "aperti": 20,
-   "pnl": -2.26,
-   "rend_medio_pct": -2.15,
-   "t": -0.12,
-   "rend40_pct": -2.15,
-   "t40": -0.12
+   "pnl": -7.21,
+   "rend_medio_pct": -6.56,
+   "t": -0.39,
+   "rend40_pct": -6.56,
+   "t40": -0.39
   },
   {
    "id": "c4cdb312b1",
@@ -204,6 +204,22 @@
   }
  ],
  "aperte": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Iran leadership change by February 28, 2027?",
+   "side": "Y",
+   "entry_price": 0.76,
+   "importo": 5.0,
+   "opened": "2027-01-02T15:11:56"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Iran leadership change by February 28, 2027?",
+   "side": "Y",
+   "entry_price": 0.76,
+   "importo": 5.0,
+   "opened": "2027-01-02T15:11:56"
+  },
   {
    "rule_id": "fin_A12",
    "market_nome": "Will the price of Bitcoin be between $46,000 and $48,000 on January 3?",
@@ -369,22 +385,6 @@
    "market_nome": "Will Bitcoin hit $150k by December 31, 2027?",
    "side": "Y",
    "entry_price": 0.09,
-   "importo": 5.0,
-   "opened": "2026-12-31T06:30:23"
-  },
-  {
-   "rule_id": "d3de059f5c",
-   "market_nome": "Will Bitcoin reach $54,000 December 28-January 3?",
-   "side": "Y",
-   "entry_price": 0.35,
-   "importo": 5.0,
-   "opened": "2026-12-31T06:30:23"
-  },
-  {
-   "rule_id": "96811d443f",
-   "market_nome": "Will Bitcoin reach $54,000 December 28-January 3?",
-   "side": "Y",
-   "entry_price": 0.35,
    "importo": 5.0,
    "opened": "2026-12-31T06:30:23"
   },
@@ -686,6 +686,26 @@
   }
  ],
  "ultime_chiuse": [
+  {
+   "rule_id": "d3de059f5c",
+   "market_nome": "Will Bitcoin reach $54,000 December 28-January 3?",
+   "side": "Y",
+   "entry_price": 0.35,
+   "exit_price": 0.003,
+   "pnl": -4.9571,
+   "closed": "2027-01-02T15:11:56",
+   "motivo": "prezzo a fine corsa"
+  },
+  {
+   "rule_id": "96811d443f",
+   "market_nome": "Will Bitcoin reach $54,000 December 28-January 3?",
+   "side": "Y",
+   "entry_price": 0.35,
+   "exit_price": 0.003,
+   "pnl": -4.9571,
+   "closed": "2027-01-02T15:11:56",
+   "motivo": "prezzo a fine corsa"
+  },
   {
    "rule_id": "84fb9952fb",
    "market_nome": "Israel x Iran ceasefire continues through January 31, 2027?",
@@ -1065,26 +1085,6 @@
    "pnl": 1.3452,
    "closed": "2026-12-29T17:02:13",
    "motivo": "risoluzione (candela Binance 48199.63)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be above $65 on December 29?",
-   "side": "N",
-   "entry_price": 0.9,
-   "exit_price": 1.0,
-   "pnl": 0.5556,
-   "closed": "2026-12-29T17:02:12",
-   "motivo": "risoluzione (candela Binance 59.56)"
-  },
-  {
-   "rule_id": "fin_B08",
-   "market_nome": "Will the price of Solana be above $60 on December 29?",
-   "side": "Y",
-   "entry_price": 0.63,
-   "exit_price": 0.0,
-   "pnl": -5.0,
-   "closed": "2026-12-29T17:02:11",
-   "motivo": "risoluzione (candela Binance 59.56)"
   }
  ]
 }
